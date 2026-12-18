@@ -1,0 +1,1519 @@
+Incident_ID,Timestamp,Attack_Type,Severity,Source_Country,Target_System,Protocol,Port,Packets_Sent,Bytes_Transferred,Duration_Sec,Failed_Logins,Detection_Method,Response_Time_Min,Attack_Blocked,Data_Exfiltrated_MB
+INC1001,2026-01-01 15:45:53,Phishing,Low,China,Employee Workstation,HTTP,80,64,42432,15,0.0,Firewall,20.2,Yes,0.0
+INC1002,2026-01-02 01:46:14,Zero-Day Exploit,High,Germany,Web Server,TCP,1433,1232,1370122,174,4.0,SIEM,4.5,Yes,0.0
+INC1003,2026-01-02 07:25:46,Man-in-the-Middle,Low,Russia,Employee Workstation,HTTP,80,1146,729775,196,2.0,Firewall,10.8,Yes,0.0
+INC1004,2026-01-02 16:02:18, Malware,High,China,Web Server,HTTPS,443,2812,2093984,209,1.0,IDS,6.7,No,68.67
+INC1005,2026-01-02 18:16:00,SQL Injection,Medium,Iran,Database Server,HTTP,80,898,451044,58,5.0,Antivirus,9.0,Yes,0.0
+INC1006,2026-01-03 13:43:20,SQL Injection,High,India,Web Server,HTTPS,443,547,264372,83,0.0,SIEM,9.4,Yes,0.0
+INC1007,2026-01-03 21:22:37,DDoS,High,China,Application Server,UDP,53,60580,4581392,2633,3.0,Antivirus,12.7,Yes,0.0
+INC1008,2026-01-04 01:22:40,DDoS,Critical,India,Application Server,HTTP,80,205635,14422090,1263,0.0,Manual Review,65.3,No,0.0
+INC1009,2026-01-04 03:49:36,Brute Force,High,China,VPN Gateway,SSH,22,1523,315438,1833,110.0,Anomaly Detection (ML),4.8,Yes,0.0
+INC1010,2026-01-04 23:27:59,DDoS,High,China,Application Server,TCP,1433,99596,7785389,1970,0.0,IDS,7.9,Yes,0.0
+INC1011,2026-01-05 05:47:17,Malware,Medium,Germany,Employee Workstation,TCP,8080,394,168356,114,2.0,IDS,7.7,Yes,0.0
+INC1012,2026-01-05 09:33:58,Phishing,Low,USA,Employee Workstation,SMTP,25,186,161014,9,2.0,SIEM,6.5,Yes,0.0
+INC1013,2026-01-05 19:31:46,Malware,High,USA,Employee Workstation,HTTPS,443,1492,1059177,345,0.0,Anomaly Detection (ML),2.3,Yes,0.0
+INC1014,2026-01-06 11:55:39,Phishing,Low,China,Email Server,SMTP,25,102,71413,14,3.0,IDS,7.3,No,49.29
+INC1015,2026-01-06 15:14:15,Phishing,Low,Vietnam,Employee Workstation,HTTP,80,49,35222,32,0.0,SIEM,4.7,Yes,0.0
+INC1016,2026-01-06 21:04:23,DDoS,High,China,Application Server,UDP,53,88810,7150970,2086,0.0,IDS,21.8,Yes,0.0
+INC1017,2026-01-06 21:43:20,DDoS,Critical,India,Application Server,ICMP,0,88811,9499260,904,2.0,Firewall,16.8,No,0.0
+INC1018,2026-01-07 05:42:48,Brute Force,Medium,China,Employee Workstation,SSH,22,13524,1568055,318,122.0,IDS,19.0,No,27.35
+INC1019,2026-01-08 03:12:18,Malware,High,Vietnam,Employee Workstation,HTTPS,443,984,643723,391,3.0,IDS,19.4,Yes,0.0
+INC1020,2026-01-08 04:08:29,Malware,High,North Korea,Application Server,HTTPS,443,502,398876,416,2.0,Firewall,12.4,No,24.89
+INC1021,2026-01-08 16:08:45,Malware,Low,Brazil,Employee Workstation,TCP,445,809,621413,150,1.0,Anomaly Detection (ML),1.9,Yes,0.0
+INC1022,2026-01-08 20:56:29,DDoS,High,Nigeria,Application Server,ICMP,0,104947,12932917,1607,3.0,Antivirus,6.1,Yes,0.0
+INC1023,2026-01-08 21:28:09,DDoS,Medium,Iran,Application Server,HTTPS,443,459025,49545513,2295,,,8.7,Yes,0.0
+INC1024,2026-01-09 02:22:47,Brute Force,Medium,Nigeria,IoT Devices,TCP,1433,2770,367598,2018,121.0,Firewall,15.7,Yes,0.0
+INC1025,2026-01-09 04:19:44,Brute Force,Medium,USA,Employee Workstation,SSH,22,4836,512301,259,143.0,Anomaly Detection (ML),2.8,Yes,0.0
+INC1026,2026-01-09 08:44:07,Man-in-the-Middle,Low,India,Email Server,TCP,8080,1010,722761,584,1.0,IDS,3.2,Yes,0.0
+INC1027,2026-01-09 16:24:04,Malware,Medium,China,Employee Workstation,HTTPS,443,3292,2666813,478,1.0,IDS,34.4,No,24.27
+INC1028,2026-01-09 19:03:32,Malware,Low,Vietnam,Employee Workstation,HTTPS,443,3196,1887897,84,1.0,Manual Review,44.2,Yes,0.0
+INC1029,2026-01-10 22:20:16,DDoS,High,North Korea,IoT Devices,HTTP,80,113435,7083401,2901,4.0,SIEM,2.4,No,0.0
+INC1030,2026-01-11 01:53:12,SQL Injection,Medium,USA,Database Server,HTTPS,443,647,565664,40,3.0,SIEM,,No,177.15
+INC1031,2026-01-11 01:54:30,Malware,Critical,North Korea,Employee Workstation,TCP,1433,2489,901981,194,3.0,,6.0,Yes,0.0
+INC1032,2026-01-11 19:12:02,DDoS,Medium,China,Web Server,UDP,53,90892,6492817,1249,2.0,Firewall,9.2,Yes,0.0
+INC1033,2026-01-12 01:54:58,SQL Injection,Medium,India,Web Server,HTTPS,443,839,647938,33,5.0,IDS,9.3,No,41.11
+INC1034,2026-01-12 02:56:05,Malware,Medium,China,Employee Workstation,TCP,3389,1247,853142,408,0.0,Firewall,2.6,No,21.02
+INC1035,2026-01-12 08:16:03,Phishing,High,China,Email Server,HTTPS,443,111,54477,15,0.0,Anomaly Detection (ML),8.0,Yes,0.0
+INC1036,2026-01-12 21:35:18,DDoS,High,Vietnam,Database Server,TCP,1433,43627,4898773,2572,0.0,Anomaly Detection (ML),4.9,Yes,0.0
+INC1037,2026-01-14 06:51:03,Man-in-the-Middle,Medium,,VPN Gateway,HTTPS,443,1828,602651,632,0.0,IDS,23.7,No,30.57
+INC1038,2026-01-15 15:28:47,SQL Injection,Critical,Nigeria,Web Server,HTTP,80,219,242563,140,0.0,SIEM,5.0,Yes,0.0
+INC1039,2026-01-16 08:18:13,Man-in-the-Middle,High,China,VPN Gateway,HTTPS,443,3283,1697159,425,0.0,SIEM,4.6,Yes,0.0
+INC1040,2026-01-16 14:59:27,Phishing,High,Germany,Email Server,SMTP,25,81,48697,27,3.0,IDS,,No,4.26
+INC1041,2026-01-16 17:35:25,Malware,Medium,Iran,Email Server,HTTPS,443,3227,1507716,190,1.0,Antivirus,10.7,Yes,0.0
+INC1042,2026-01-16 17:49:25,Phishing,Low,Brazil,Cloud Storage,SMTP,25,105,79446,6,0.0,Firewall,6.5,Yes,0.0
+INC1043,2026-01-16 19:11:11,DDoS,High,India,Application Server,ICMP,0,96190,6962030,871,0.0,Manual Review,43.3,No,0.0
+INC1044,2026-01-16 20:43:55,Zero-Day Exploit,High,China,Cloud Storage,HTTPS,443,826,578244,158,2.0,SIEM,7.3,No,346.25
+INC1045,2026-01-17 03:52:29,Zero-Day Exploit,High,Iran,Database Server,UDP,123,1203,1406831,133,5.0,SIEM,2.8,No,550.44
+INC1046,2026-01-17 21:37:13,Zero-Day Exploit,Critical,India,Database Server,HTTP,80,232,141852,144,4.0,SIEM,2.4,No,707.92
+INC1047,2026-01-18 12:40:08,DDoS,Critical,Brazil,Web Server,TCP,1433,247731,19991431,685,1.0,Antivirus,25.5,Yes,0.0
+INC1048,2026-01-18 12:56:47,Man-in-the-Middle,High,Russia,Employee Workstation,HTTPS,443,3478,2586689,400,4.0,SIEM,7.0,Yes,0.0
+INC1049,2026-01-18 21:27:32,Zero-Day Exploit,Critical,Vietnam,Cloud Storage,TCP,3389,799,888135,78,1.0,IDS,14.2,Yes,0.0
+INC1050,2026-01-19 14:08:51,Phishing,Medium,Vietnam,Email Server,SMTP,25,86,64256,21,0.0,Anomaly Detection (ML),4.0,Yes,0.0
+INC1051,2026-01-19 17:04:54,Man-in-the-Middle,Medium,Brazil,Employee Workstation,TCP,3389,1610,943553,517,3.0,SIEM,3.7,Yes,0.0
+INC1052,2026-01-20 06:06:45,Phishing,Low,Russia,Employee Workstation,SMTP,25,224,135960,27,1.0,SIEM,9.7,No,57.92
+INC1053,2026-01-20 10:30:22,Malware,High,Brazil,Email Server,HTTP,80,3434,2469264,373,0.0,Antivirus,6.4,Yes,0.0
+INC1054,2026-01-20 10:36:00,Malware,Medium,Russia,Web Server,TCP,8080,1994,1420379,88,4.0,IDS,9.3,No,15.36
+INC1055,2026-01-20 22:44:02,Malware,Medium,Russia,Cloud Storage,TCP,445,916,624203,197,1.0,IDS,29.7,Yes,0.0
+INC1056,2026-01-21 16:35:37,Phishing,Medium,Russia,Email Server,HTTPS,443,84,70024,26,2.0,IDS,15.3,Yes,0.0
+INC1057,2026-01-22 07:01:23,Brute Force,Medium,Brazil,VPN Gateway,TCP,445,15942,1997752,403,133.0,SIEM,14.9,Yes,0.0
+INC1058,2026-01-23 00:12:26,Brute Force,High,Iran,VPN Gateway,SSH,22,2978,495331,1129,129.0,IDS,13.0,Yes,0.0
+INC1059,2026-01-23 22:16:07,DDoS,Medium,India,Web Server,HTTPS,443,150301,9465713,3520,1.0,Antivirus,6.0,Yes,0.0
+INC1060,2026-01-24 01:30:26,DDoS,Critical,Brazil,Application Server,ICMP,0,41704,4985681,685,2.0,IDS,12.2,Yes,0.0
+INC1061,2026-01-24 02:09:49,Ransomware,Critical,China,Employee Workstation,TCP,8080,9288,11936562,816,2.0,Firewall,2.8,No,704.88
+INC1062,2026-01-24 04:31:45,Ransomware,High,Iran,Database Server,SSH,22,5046,6830266,908,3.0,IDS,14.7,No,423.25
+INC1063,2026-01-24 04:58:03,SQL Injection,Medium,Germany,Database Server,HTTPS,443,662,780937,94,2.0,Antivirus,26.9,Yes,0.0
+INC1064,2026-01-24 09:40:21,Phishing,Medium,Brazil,Email Server,SMTP,25,336,310157,24,5.0,IDS,26.1,No,2.06
+INC1065,2026-01-24 19:32:56,DDoS,High,China,VPN Gateway,TCP,445,59076,4069247,1082,1.0,Anomaly Detection (ML),14.4,Yes,0.0
+INC1066,2026-01-24 22:47:52,DDoS,Low,Russia,Web Server,TCP,445,54677,6163394,2655,2.0,SIEM,9.3,Yes,0.0
+INC1067,2026-01-25 04:58:57,Brute Force,Medium,Russia,VPN Gateway,SSH,22,7325,781776,210,140.0,Anomaly Detection (ML),5.1,Yes,0.0
+INC1068,2026-01-25 18:48:21,Brute Force,Medium,USA,VPN Gateway,SSH,22,4408,397519,415,104.0,Anomaly Detection (ML),2.2,Yes,0.0
+INC1069,2026-01-25 21:58:57,Ransomware,Critical,China,Cloud Storage,TCP,1433,7109,9668248,2177,4.0,Firewall,7.9,Yes,0.0
+INC1070,2026-01-26 02:33:05,Brute Force,High,USA,VPN Gateway,SSH,22,10919,1239814,1419,136.0,IDS,14.1,Yes,0.0
+INC1071,2026-01-26 04:48:38,Brute Force,Medium,China,VPN Gateway,SSH,22,7348,889365,362,113.0,Antivirus,14.2,No,36.97
+INC1072,2026-01-26 17:12:06,Phishing,Low,North Korea,Employee Workstation,SMTP,25,86,57938,6,0.0,IDS,7.2,Yes,0.0
+INC1073,2026-01-26 18:26:59,Phishing,High,Vietnam,Email Server,SMTP,25,48,44325,4,0.0,SIEM,2.5,Yes,0.0
+INC1074,2026-01-27 13:27:47,Malware,High,China,Employee Workstation,HTTPS,443,2039,1360990,249,1.0,Anomaly Detection (ML),4.2,No,49.93
+INC1075,2026-01-27 21:23:32,SQL Injection,Critical,Russia,Application Server,HTTPS,443,323,407307,130,3.0,Manual Review,86.6,Yes,0.0
+INC1076,2026-01-28 07:19:20,Phishing,Medium,China,Email Server,SMTP,25,56,44111,35,1.0,Manual Review,51.4,No,28.37
+INC1077,2026-01-29 09:29:33,Phishing,Medium,Russia,Email Server,SMTP,25,91,80383,13,1.0,Antivirus,6.8,No,2.74
+INC1078,2026-01-31 06:50:33,Brute Force,Medium,Iran,Employee Workstation,SSH,22,1988,311115,486,151.0,,14.9,Yes,0.0
+INC1079,2026-01-31 18:38:29,DDoS,Medium,Russia,IoT Devices,TCP,8080,64618,6861318,1349,3.0,SIEM,4.9,Yes,0.0
+INC1080,2026-02-01 21:22:39,DDoS,High,Brazil,Application Server,HTTP,80,152466,10487735,1606,0.0,IDS,18.9,Yes,0.0
+INC1081,2026-02-02 01:35:21,DDoS,Medium,China,Database Server,TCP,445,162327,14546424,3383,0.0,IDS,12.7,No,0.0
+INC1082,2026-02-02 07:06:00,Malware,High,China,Application Server,HTTPS,443,4706,2797242,139,1.0,Anomaly Detection (ML),4.2,Yes,0.0
+INC1083,2026-02-02 12:20:28,Malware,Medium,Iran,IoT Devices,HTTP,80,948,406484,206,2.0,IDS,7.7,Yes,0.0
+INC1084,2026-02-02 17:13:53,DDoS  ,Medium,North Korea,Web Server,UDP,1900,44834,4256365,2039,4.0,Manual Review,72.7,No,0.0
+INC1085,2026-02-02 22:13:45,DDoS,High,USA,Web Server,HTTP,80,87681,8795516,4061,0.0,Firewall,7.3,Yes,0.0
+INC1086,2026-02-03 09:49:08,SQL Injection,Medium,Vietnam,Application Server,TCP,8080,372,400902,41,3.0,Firewall,4.9,Yes,0.0
+INC1087,2026-02-04 00:32:37,Malware,High,Brazil,Application Server,HTTP,80,1681,1138063,244,3.0,IDS,9.6,Yes,0.0
+INC1088,2026-02-04 12:18:59,Man-in-the-Middle,Low,India,Employee Workstation,HTTPS,443,1615,550211,618,1.0,IDS,6.1,Yes,0.0
+INC1089,2026-02-04 13:10:45,Man-in-the-Middle,High,North Korea,VPN Gateway,HTTP,80,1876,756455,463,1.0,Manual Review,35.0,No,162.68
+INC1090,2026-02-04 22:31:29,Zero-Day Exploit,Critical,China,Email Server,SSH,22,2073,2321747,194,2.0,Anomaly Detection (ML),2.4,Yes,0.0
+INC1091,2026-02-05 09:15:27,SQL Injection,Critical,China,Database Server,HTTPS,443,799,746920,28,1.0,SIEM,0.9,No,50.04
+INC1092,2026-02-05 14:46:23,Phishing,Low,Nigeria,Email Server,SMTP,25,34,28579,25,1.0,IDS,16.6,No,13.92
+INC1093,2026-02-06 00:03:16,SQL Injection,High,,Application Server,HTTPS,443,432,500891,443,0.0,IDS,8.6,No,75.77
+INC1094,2026-02-06 10:50:45,Phishing,Low,Russia,Employee Workstation,SMTP,25,213,149902,6,0.0,IDS,24.1,No,59.12
+INC1095,2026-02-06 16:51:08,Man-in-the-Middle,Critical,USA,IoT Devices,TCP,8080,1357,809623,670,2.0,SIEM,1.3,Yes,0.0
+INC1096,2026-02-07 02:23:32,Brute Force,High,Brazil,Employee Workstation,SSH,22,2711,486290,644,147.0,Manual Review,26.9,Yes,0.0
+INC1097,2026-02-07 09:07:46,SQL Injection,High,North Korea,Application Server,HTTPS,443,1907,1727639,52,3.0,Anomaly Detection (ML),4.0,Yes,0.0
+INC1098,2026-02-08 01:52:15,Malware,High,USA,Employee Workstation,TCP,1433,1110,894597,238,3.0,Anomaly Detection (ML),5.3,No,20.86
+INC1099,2026-02-08 02:45:54,Brute Force,Medium,Vietnam,Application Server,TCP,8080,3602,700940,299,109.0,IDS,11.6,Yes,0.0
+INC1100,2026-02-08 06:58:22,Ransomware,Critical,North Korea,Database Server,TCP,1433,1897,1898843,1843,5.0,IDS,15.3,No,1099.58
+INC1101,2026-02-09 14:53:19,Man-in-the-Middle,Medium,North Korea,IoT Devices,HTTP,80,1270,384760,234,1.0,Manual Review,20.0,No,76.42
+INC1102,2026-02-09 19:49:35,Phishing,Low,Russia,Employee Workstation,SMTP,25,129,83424,16,1.0,Manual Review,79.2,Yes,0.0
+INC1103,2026-02-09 22:38:54,Malware,Medium,North Korea,Cloud Storage,TCP,8080,746,390035,332,3.0,Antivirus,34.1,Yes,0.0
+INC1104,2026-02-10 05:03:03,DDoS,High,China,Application Server,HTTPS,443,110082,7860946,702,2.0,Firewall,1.8,No,0.0
+INC1105,2026-02-10 12:38:02,Phishing,Critical,China,Employee Workstation,HTTPS,443,83,33678,7,3.0,IDS,3.1,No,5.9
+INC1106,2026-02-10 14:45:59,Malware,High,Russia,Application Server,HTTPS,443,1900,699060,353,3.0,SIEM,4.4,Yes,0.0
+INC1107,2026-02-10 16:21:33,Phishing,Medium,USA,Employee Workstation,SMTP,25,149,98418,18,0.0,IDS,25.3,No,2.4
+INC1108,2026-02-10 20:21:40,Malware,Critical,USA,Email Server,TCP,1433,879,357703,129,1.0,Anomaly Detection (ML),4.5,Yes,0.0
+INC1109,2026-02-12 04:56:38,Brute Force,Medium,North Korea,Employee Workstation,SSH,22,2977,315290,614,111.0,SIEM,3.7,Yes,0.0
+INC1110,2026-02-12 15:23:49,Malware,Medium,Nigeria,Database Server,HTTPS,443,1787,1626967,282,2.0,SIEM,2.4,Yes,0.0
+INC1111,2026-02-12 17:29:55,DDoS,High,Russia,Web Server,ICMP,0,258547,26817492,4632,0.0,Anomaly Detection (ML),2.0,Yes,0.0
+INC1112,2026-02-13 02:10:01,Ransomware,Critical,USA,Database Server,TCP,1433,5856,7195651,1258,1.0,Firewall,7.9,Yes,0.0
+INC1113,2026-02-14 00:32:48,DDoS,Critical,Vietnam,VPN Gateway,HTTP,80,100518,8979200,2190,3.0,IDS,4.2,Yes,0.0
+INC1114,2026-02-14 06:06:46,Man-in-the-Middle,Medium,USA,VPN Gateway,HTTP,80,1225,733903,328,3.0,Firewall,4.8,Yes,0.0
+INC1115,2026-02-14 15:37:21,Malware,Medium,Iran,Employee Workstation,TCP,8080,4650,2918507,880,2.0,SIEM,7.1,Yes,0.0
+INC1116,2026-02-14 23:19:45,DDoS,High,Russia,Database Server,UDP,161,53992,5463134,2786,0.0,Firewall,10.2,Yes,0.0
+INC1117,2026-02-15 09:56:42,DDoS,High,Brazil,Application Server,TCP,3389,206496,21250237,2149,0.0,Firewall,5.2,Yes,0.0
+INC1118,2026-02-15 23:16:06,DDoS,Critical,China,Email Server,ICMP,0,25793,1797536,1064,2.0,Firewall,2.9,Yes,0.0
+INC1119,2026-02-16 11:06:05,Malware,Critical,China,Web Server,HTTPS,443,2680,1721475,965,1.0,Antivirus,3.3,Yes,0.0
+INC1120,2026-02-16 12:12:52,Phishing,Low,Iran,Employee Workstation,SMTP,25,52,35914,17,1.0,Firewall,8.5,Yes,0.0
+INC1121,2026-02-16 19:06:34,DDoS,Critical,Brazil,Web Server,HTTP,80,41114,4813255,1574,2.0,IDS,6.2,Yes,0.0
+INC1122,2026-02-17 02:08:32,Brute Force,High,North Korea,Employee Workstation,SSH,22,3224,571116,901,138.0,IDS,6.8,Yes,0.0
+INC1123,2026-02-17 09:06:56,Malware,High,Russia,Email Server,HTTPS,443,3644,3243697,92,4.0,Anomaly Detection (ML),3.8,Yes,0.0
+INC1124,2026-02-17 16:59:11,Phishing,Medium,USA,Cloud Storage,SMTP,25,59,25037,44,0.0,IDS,32.8,No,11.12
+INC1125,2026-02-17 23:27:12,Man-in-the-Middle,Medium,North Korea,Email Server,HTTP,80,1128,435282,225,1.0,IDS,,Yes,0.0
+INC1126,2026-02-19 16:32:13,SQL Injection,Low,Brazil,Web Server,HTTPS,443,1541,1234660,102,2.0,Manual Review,74.7,Yes,0.0
+INC1127,2026-02-19 19:32:19,Man-in-the-Middle,Medium,China,VPN Gateway,HTTPS,443,3031,2006653,170,3.0,Antivirus,10.2,Yes,0.0
+INC1128,2026-02-19 21:50:30,DDoS,High,China,Application Server,HTTPS,443,50492,6037386,998,2.0,Anomaly Detection (ML),3.1,Yes,0.0
+INC1129,2026-02-19 23:23:12,Zero-Day Exploit,High,China,Application Server,TCP,3389,452,250611,86,0.0,Antivirus,5.6,Yes,0.0
+INC1130,2026-02-20 02:17:17,Brute Force,High,Russia,Employee Workstation,SSH,22,5229,709269,1046,99.0,Manual Review,61.9,No,93.0
+INC1131,2026-02-20 11:14:31,Phishing,Low,,Employee Workstation,HTTPS,443,24,16320,8,5.0,IDS,35.4,No,28.68
+INC1132,2026-02-20 15:22:27,Phishing,Critical,China,Employee Workstation,SMTP,25,260,184618,25,2.0,Firewall,8.8,Yes,0.0
+INC1133,2026-02-20 16:05:48,Malware,High,Iran,Application Server,HTTPS,443,1745,1500784,191,0.0,Firewall,5.4,Yes,0.0
+INC1134,2026-02-20 21:06:29,DDoS,High,China,Database Server,UDP,53,139892,10054842,1854,4.0,Firewall,6.3,Yes,0.0
+INC1135,2026-02-21 14:17:35,Brute Force,Low,Vietnam,VPN Gateway,SSH,22,6219,598056,732,140.0,Anomaly Detection (ML),2.6,Yes,0.0
+INC1136,2026-02-22 11:30:22,Malware,Medium,Russia,Application Server,HTTPS,443,798,340523,194,1.0,Firewall,1.6,Yes,0.0
+INC1137,2026-02-22 17:07:34,SQL Injection,High,Nigeria,Application Server,HTTP,80,508,319751,97,2.0,Antivirus,6.4,Yes,0.0
+INC1138,2026-02-23 15:01:40,Phishing,Critical,Nigeria,Employee Workstation,HTTP,80,62,52032,8,0.0,Anomaly Detection (ML),1.0,Yes,0.0
+INC1139,2026-02-23 16:41:34,Phishing,Low,North Korea,Employee Workstation,HTTPS,443,139,73218,17,1.0,IDS,17.7,Yes,0.0
+INC1140,2026-02-23 18:41:50,Malware,Medium,Germany,Database Server,TCP,3389,1163,440163,278,1.0,SIEM,11.4,Yes,0.0
+INC1141,2026-02-24 15:56:28,Phishing,Medium,Nigeria,Email Server,SMTP,25,98,48892,23,1.0,IDS,10.2,Yes,0.0
+INC1142,2026-02-24 17:11:59,SQL Injection,Medium,Iran,Web Server,HTTP,80,459,294220,226,2.0,Anomaly Detection (ML),3.2,Yes,0.0
+INC1143,2026-02-24 20:49:52,DDoS,Critical,China,VPN Gateway,TCP,8080,43318,4594392,925,3.0,IDS,11.3,Yes,0.0
+INC1144,2026-02-25 01:18:43,Malware,High,Russia,Application Server,HTTP,80,4557,2366833,141,2.0,SIEM,2.7,Yes,0.0
+INC1145,2026-02-25 13:22:21,Phishing,Medium,China,Email Server,HTTPS,443,107,86446,27,1.0,Firewall,6.0,Yes,0.0
+INC1146,2026-02-26 09:04:49,Phishing,High,India,Employee Workstation,SMTP,25,54,38823,6,0.0,IDS,2.9,No,8.22
+INC1147,2026-02-27 22:03:19,DDoS,Medium,Nigeria,Web Server,ICMP,0,90457,7874734,4559,2.0,IDS,16.6,Yes,0.0
+INC1148,2026-02-28 02:32:39,Brute Force,Medium,China,VPN Gateway,SSH,22,1835,319157,783,129.0,,7.9,No,38.88
+INC1149,2026-02-28 07:34:18,Malware,Medium,Germany,Employee Workstation,HTTPS,443,926,332569,330,0.0,SIEM,6.9,Yes,0.0
+INC1150,2026-02-28 11:00:26,Phishing,High,Brazil,Employee Workstation,SMTP,25,89,53515,19,0.0,Firewall,4.5,Yes,0.0
+INC1150,2026-02-28 11:00:26,Phishing,High,Brazil,Employee Workstation,SMTP,25,89,53515,19,0.0,Firewall,4.5,Yes,0.0
+INC1151,2026-02-28 18:44:37,DDoS,Critical,Nigeria,Web Server,UDP,161,224466,18871155,979,1.0,IDS,3.9,Yes,0.0
+INC1152,2026-03-01 01:02:47,Zero-Day Exploit,Critical,Nigeria,Web Server,TCP,445,934,862292,142,1.0,IDS,3.0,No,374.1
+INC1153,2026-03-01 02:51:18,DDoS,Medium,China,VPN Gateway,UDP,1900,71218,7299247,1642,1.0,Firewall,14.1,Yes,0.0
+INC1154,2026-03-01 15:29:07,SQL Injection,Critical,Russia,Database Server,HTTP,80,432,534347,71,0.0,SIEM,1.6,Yes,0.0
+INC1155,2026-03-02 04:52:45,Brute Force,Low,Iran,Web Server,TCP,1433,1201,174709,312,138.0,Anomaly Detection (ML),3.6,Yes,0.0
+INC1156,2026-03-02 05:06:19,DDoS,High,Russia,Web Server,HTTP,80,69082,4195303,1497,2.0,Anomaly Detection (ML),,No,0.0
+INC1157,2026-03-02 06:47:54,Malware,Medium,Vietnam,Employee Workstation,HTTPS,443,2968,2686989,399,0.0,Antivirus,15.3,Yes,0.0
+INC1158,2026-03-02 08:14:01,Phishing,Low,China,Employee Workstation,HTTPS,443,313,202008,17,3.0,Firewall,5.9,Yes,0.0
+INC1159,2026-03-02 09:03:05,SQL Injection,High,Nigeria,Database Server,HTTPS,443,2115,1387876,113,2.0,Antivirus,5.8,No,112.17
+INC1160,2026-03-02 10:57:47,Malware,Critical,Nigeria,Employee Workstation,TCP,1433,2432,1130379,174,1.0,SIEM,4.2,No,121.54
+INC1161,2026-03-02 11:24:11,Phishing,Medium,Nigeria,Employee Workstation,HTTPS,443,128,63421,19,0.0,Antivirus,9.5,Yes,0.0
+INC1162,2026-03-03 04:55:04,Brute Force,High,Russia,VPN Gateway,TCP,445,998,164488,252,137.0,Antivirus,19.7,No,17.98
+INC1163,2026-03-03 12:06:03,Phishing,High,Brazil,Cloud Storage,HTTPS,443,41,30022,13,1.0,IDS,34.4,Yes,0.0
+INC1164,2026-03-03 13:24:58,Phishing,High,USA,Employee Workstation,HTTPS,443,101,58885,26,1.0,Manual Review,74.9,Yes,0.0
+INC1165,2026-03-03 15:46:26,Malware,High,India,Employee Workstation,TCP,3389,3094,2315243,352,2.0,SIEM,3.1,No,17.47
+INC1166,2026-03-03 16:14:25,Phishing,Critical,USA,Employee Workstation,HTTP,80,91,60200,31,3.0,IDS,,No,51.42
+INC1167,2026-03-03 20:52:36,DDoS,Critical,Iran,Web Server,ICMP,0,42781,5113694,953,4.0,Manual Review,28.4,No,0.0
+INC1168,2026-03-04 08:26:56,Phishing,Medium,Iran,Email Server,SMTP,25,95,49923,10,5.0,Firewall,5.2,Yes,0.0
+INC1169,2026-03-04 22:42:52,BRUTE FORCE ,Medium,USA,Employee Workstation,SSH,22,2377,282328,816,155.0,Anomaly Detection (ML),1.7,Yes,0.0
+INC1170,2026-03-05 13:18:35,Phishing,Low,China,Email Server,SMTP,25,17,10238,12,2.0,Antivirus,11.5,Yes,0.0
+INC1171,2026-03-05 14:08:19,Malware,Medium,Vietnam,Employee Workstation,HTTPS,443,1787,746370,279,1.0,Manual Review,88.7,No,43.81
+INC1172,2026-03-05 20:24:45,DDoS,High,North Korea,Web Server,HTTP,80,97835,6242263,5363,3.0,Firewall,,Yes,0.0
+INC1173,2026-03-06 01:38:47,Zero-Day Exploit,Critical,China,Email Server,TCP,3389,2661,2924040,46,4.0,Firewall,7.0,No,932.49
+INC1174,2026-03-06 04:21:53,Zero-Day Exploit,Critical,Russia,Cloud Storage,HTTPS,443,984,1049614,246,1.0,Manual Review,59.0,No,199.97
+INC1175,2026-03-06 05:27:01,Zero-Day Exploit,Critical,USA,Cloud Storage,TCP,8080,466,454376,431,1.0,Antivirus,2.4,No,579.07
+INC1176,2026-03-06 14:30:33,Man-in-the-Middle,High,China,VPN Gateway,TCP,3389,1986,966125,872,0.0,Firewall,7.5,Yes,0.0
+INC1177,2026-03-07 05:33:35,DDoS,High,Nigeria,VPN Gateway,TCP,445,83766,6873018,1649,1.0,Manual Review,93.3,Yes,0.0
+INC1178,2026-03-07 09:27:23,SQL Injection,High,North Korea,Application Server,HTTP,80,614,404481,239,,SIEM,5.5,Yes,0.0
+INC1179,2026-03-07 11:04:35,Malware,Medium,Russia,Cloud Storage,TCP,445,413,264634,395,0.0,Anomaly Detection (ML),,Yes,0.0
+INC1180,2026-03-07 22:09:46,DDoS,Medium,USA,Cloud Storage,ICMP,0,69672,4949415,4006,0.0,SIEM,4.1,Yes,0.0
+INC1181,2026-03-08 13:41:54,DDoS,High,China,Web Server,ICMP,0,63590,6841261,1787,2.0,IDS,17.1,Yes,0.0
+INC1182,2026-03-08 20:38:31,DDoS,Critical,,Web Server,HTTPS,443,105052,7953560,2514,0.0,IDS,10.9,Yes,0.0
+INC1183,2026-03-09 06:44:14,Brute Force,Critical,Germany,VPN Gateway,SSH,22,1076,176289,212,116.0,Antivirus,11.0,Yes,0.0
+INC1184,2026-03-09 14:12:07,Phishing,Low,China,Email Server,SMTP,25,60,38032,5,2.0,SIEM,5.7,No,24.22
+INC1185,2026-03-09 20:38:48,SQL Injection,High,Russia,Web Server,TCP,1433,428,416943,186,0.0,Antivirus,9.8,Yes,0.0
+INC1186,2026-03-10 00:36:55,Malware,High,Russia,Database Server,HTTP,80,1551,558695,143,1.0,Firewall,4.0,Yes,0.0
+INC1187,2026-03-10 13:58:07,DDoS,Low,China,VPN Gateway,UDP,161,54969,3391688,2199,2.0,Firewall,3.1,Yes,0.0
+INC1188,2026-03-10 14:45:37,Malware,Medium,Russia,Application Server,HTTP,80,238,97321,77,4.0,Firewall,3.9,Yes,0.0
+INC1189,2026-03-10 16:01:44,Phishing,Low,Nigeria,Employee Workstation,SMTP,25,58,48912,16,0.0,IDS,22.8,No,25.88
+INC1190,2026-03-10 16:33:50,Phishing,Medium,Nigeria,Employee Workstation,HTTP,80,154,131489,14,2.0,IDS,13.7,Yes,0.0
+INC1191,2026-03-10 20:42:52,DDoS,Medium,North Korea,Application Server,UDP,53,133722,12829825,2839,1.0,Anomaly Detection (ML),2.8,Yes,0.0
+INC1192,2026-03-10 21:25:55,Malware,Critical,Russia,Employee Workstation,HTTPS,443,500,421223,291,1.0,IDS,2.9,Yes,0.0
+INC1193,2026-03-11 02:11:07,Malware,High,USA,Employee Workstation,TCP,8080,4789,3929523,418,3.0,Firewall,12.8,Yes,0.0
+INC1194,2026-03-11 02:30:21,Malware,High,Iran,Employee Workstation,TCP,8080,401,339043,250,1.0,Manual Review,104.8,No,12.77
+INC1195,2026-03-11 03:08:14,Phishing,High,China,Email Server,SMTP,25,80,74806,48,1.0,Antivirus,8.5,No,32.31
+INC1196,2026-03-11 06:03:32,Malware,High,USA,Application Server,TCP,1433,15384,7886287,143,6.0,IDS,6.1,Yes,0.0
+INC1197,2026-03-11 15:32:20,SQL Injection,High,Brazil,Web Server,HTTP,80,708,527671,212,1.0,Firewall,11.9,Yes,0.0
+INC1198,2026-03-12 04:19:19,Brute Force,Low,Germany,VPN Gateway,SSH,22,4862,657698,277,140.0,SIEM,4.9,Yes,0.0
+INC1199,2026-03-12 20:34:16,SQL Injection,Critical,USA,Database Server,HTTPS,443,1036,554427,144,1.0,IDS,2.7,No,403.62
+INC1200,2026-03-13 05:56:52,Malware,Medium,USA,Application Server,TCP,3389,1833,1373025,233,4.0,Anomaly Detection (ML),4.4,No,24.37
+INC1200,2026-03-13 05:56:52,Malware,Medium,USA,Application Server,TCP,3389,1833,1373025,233,4.0,Anomaly Detection (ML),4.4,No,24.37
+INC1201,2026-03-13 12:47:34,Malware,Low,North Korea,Database Server,HTTPS,443,2149,1119673,470,1.0,IDS,51.1,No,100.24
+INC1202,2026-03-13 16:23:10,Phishing,Low,North Korea,Email Server,SMTP,25,150,138525,25,,SIEM,3.1,Yes,0.0
+INC1203,2026-03-13 23:46:08,Malware  ,Medium,Russia,IoT Devices,TCP,1433,2017,1372785,260,3.0,IDS,3.7,Yes,0.0
+INC1204,2026-03-14 00:22:18,DDoS,Critical,China,Web Server,ICMP,0,78091,6526150,1129,1.0,Anomaly Detection (ML),2.2,Yes,0.0
+INC1205,2026-03-14 01:35:55,SQL Injection,Critical,Germany,Database Server,TCP,8080,465,361229,98,0.0,SIEM,5.4,Yes,0.0
+INC1206,2026-03-14 01:46:45,Brute Force,Medium,Brazil,Database Server,SSH,22,2815,327110,71,138.0,IDS,10.9,Yes,0.0
+INC1207,2026-03-14 02:56:00,Zero-Day Exploit,Critical,Iran,IoT Devices,TCP,8080,738,848350,154,1.0,IDS,5.4,No,466.17
+INC1208,2026-03-14 18:05:17,DDoS,High,China,IoT Devices,ICMP,0,381869,36247212,3593,2.0,SIEM,12.9,Yes,0.0
+INC1209,2026-03-14 19:37:12,DDoS,Medium,Vietnam,Cloud Storage,UDP,123,91302,8697086,1210,0.0,IDS,15.8,Yes,0.0
+INC1210,2026-03-14 20:56:20,DDoS,Critical,India,Application Server,HTTPS,443,76073,6755278,1212,2.0,Firewall,5.8,Yes,0.0
+INC1211,2026-03-15 03:19:24,Brute Force,High,Nigeria,Employee Workstation,SSH,22,1184,158034,501,117.0,Antivirus,6.0,Yes,0.0
+INC1212,2026-03-16 03:04:30,SQL Injection,Critical,Brazil,Database Server,HTTPS,443,2214,2538499,58,3.0,SIEM,1.5,Yes,0.0
+INC1213,2026-03-16 03:54:36,Ransomware,Critical,Russia,Application Server,SSH,22,2494,2616121,866,1.0,Firewall,3.1,No,502.41
+INC1214,2026-03-17 01:54:08,SQL Injection,Medium,Russia,Database Server,TCP,445,327,287710,77,1.0,Anomaly Detection (ML),1.2,Yes,0.0
+INC1215,2026-03-17 02:07:19,Zero-Day Exploit,Critical,Iran,Cloud Storage,TCP,445,1018,1065427,70,2.0,Anomaly Detection (ML),2.3,No,960.82
+INC1216,2026-03-17 16:19:26,Brute Force,Medium,North Korea,IoT Devices,SSH,22,2744,461128,241,131.0,Anomaly Detection (ML),3.9,Yes,0.0
+INC1217,2026-03-17 20:47:31,Zero-Day Exploit,Medium,Russia,Application Server,TCP,1433,700,705930,295,2.0,SIEM,5.1,Yes,0.0
+INC1218,2026-03-19 11:49:32,Phishing,Low,Nigeria,Employee Workstation,SMTP,25,40,23625,6,3.0,Anomaly Detection (ML),20.0,Yes,0.0
+INC1219,2026-03-19 16:46:08,Phishing,Medium,India,Email Server,HTTP,80,60,32575,15,2.0,Manual Review,,No,18.02
+INC1220,2026-03-20 20:37:00,DDoS,High,China,Web Server,UDP,53,11484,1315867,2252,3.0,Anomaly Detection (ML),1.6,Yes,0.0
+INC1221,2026-03-20 23:50:52,Zero-Day Exploit,Critical,Russia,IoT Devices,TCP,1433,4856,6214022,199,2.0,Manual Review,32.1,No,339.01
+INC1222,2026-03-22 01:53:17,Brute Force,Low,Brazil,VPN Gateway,SSH,22,4566,608093,898,130.0,IDS,8.0,Yes,0.0
+INC1223,2026-03-23 05:46:31,Brute Force,Low,Brazil,VPN Gateway,SSH,22,4996,670293,852,140.0,SIEM,5.1,Yes,0.0
+INC1224,2026-03-23 11:14:02,DDoS,Medium,Brazil,VPN Gateway,TCP,1433,130727,8542673,1586,0.0,SIEM,2.8,Yes,0.0
+INC1225,2026-03-23 14:50:21,SQL Injection,High,USA,Database Server,HTTPS,443,1872,1365177,94,2.0,SIEM,11.8,Yes,0.0
+INC1226,2026-03-23 22:49:52,SQL Injection,High,China,Application Server,HTTPS,443,125,142045,47,0.0,Manual Review,124.8,Yes,0.0
+INC1227,2026-03-24 00:41:30,DDoS,High,Vietnam,Application Server,UDP,53,70475,7162065,3017,3.0,Firewall,6.7,Yes,0.0
+INC1228,2026-03-24 01:44:33,Brute Force,Medium,Russia,Employee Workstation,SSH,22,4678,671971,290,138.0,SIEM,11.8,Yes,0.0
+INC1229,2026-03-24 07:28:42,Brute Force,High,Vietnam,VPN Gateway,TCP,3389,4631,460691,543,121.0,Manual Review,46.5,No,15.72
+INC1230,2026-03-25 00:05:19,DDoS,Medium,USA,Application Server,UDP,53,196666,16263078,1712,3.0,Antivirus,48.2,Yes,0.0
+INC1231,2026-03-25 18:47:30,Man-in-the-Middle,Medium,Brazil,VPN Gateway,TCP,445,3538,2192774,839,4.0,SIEM,7.2,Yes,0.0
+INC1231,2026-03-25 18:47:30,Man-in-the-Middle,Medium,Brazil,VPN Gateway,TCP,445,3538,2192774,839,4.0,SIEM,7.2,Yes,0.0
+INC1232,2026-03-25 19:56:25,Man-in-the-Middle,High,Germany,Employee Workstation,HTTPS,443,1689,558481,473,1.0,IDS,11.9,Yes,0.0
+INC1233,2026-03-26 04:49:32,Ransomware,Critical,North Korea,Employee Workstation,HTTPS,443,11010,10906292,1277,4.0,Firewall,4.6,Yes,0.0
+INC1234,2026-03-27 02:51:48,Brute Force,Medium,China,IoT Devices,SSH,22,5253,996249,2363,119.0,SIEM,12.1,Yes,0.0
+INC1235,2026-03-28 02:57:05,Ransomware,High,USA,Cloud Storage,SSH,22,8543,9096108,1299,3.0,Anomaly Detection (ML),3.1,No,263.53
+INC1236,2026-03-28 05:37:31,Brute Force,Low,Russia,Employee Workstation,SSH,22,3268,437136,415,145.0,Manual Review,138.1,Yes,0.0
+INC1237,2026-03-28 07:27:37,SQL Injection,Medium,China,Web Server,HTTPS,443,266,144901,52,2.0,SIEM,2.0,Yes,0.0
+INC1238,2026-03-29 09:36:29,Malware,Medium,Vietnam,Employee Workstation,TCP,3389,1908,676319,296,1.0,Manual Review,184.9,Yes,0.0
+INC1239,2026-03-29 11:03:03,Phishing,Medium,,Email Server,SMTP,25,104,84587,17,2.0,IDS,10.8,No,10.32
+INC1240,2026-03-29 14:40:07,Ransomware,High,Iran,Employee Workstation,SSH,22,11782,12095401,1152,6.0,Firewall,4.3,Yes,0.0
+INC1241,2026-03-29 16:22:51,Malware,Medium,North Korea,Email Server,HTTP,80,2560,2039440,1409,1.0,Firewall,5.2,No,98.94
+INC1242,2026-03-29 20:22:37,DDoS,Medium,India,Web Server,ICMP,0,62618,5726315,2643,2.0,Manual Review,64.8,Yes,0.0
+INC1243,2026-03-29 23:24:13,DDoS,Medium,Russia,Web Server,HTTP,80,260555,27741581,5197,1.0,Firewall,3.4,Yes,0.0
+INC1244,2026-03-30 00:25:53,SQL Injection,Low,Germany,Database Server,HTTP,80,776,617762,162,3.0,Manual Review,138.7,No,121.9
+INC1245,2026-03-30 02:58:40,Brute Force,High,Vietnam,Web Server,SSH,22,2431,236695,1149,123.0,Antivirus,11.4,No,50.2
+INC1246,2026-03-30 04:02:38,Brute Force,Medium,Iran,VPN Gateway,SSH,22,910,179239,450,120.0,SIEM,5.1,Yes,0.0
+INC1247,2026-03-30 11:48:12,Malware,Low,Iran,Email Server,TCP,445,1966,1129401,207,1.0,Antivirus,11.8,No,63.09
+INC1248,2026-03-30 14:59:30,Phishing,Low,India,Employee Workstation,HTTPS,443,96,43946,23,1.0,Antivirus,7.5,Yes,0.0
+INC1249,2026-03-30 17:33:02,Ransomware,High,Russia,Employee Workstation,HTTPS,443,13440,12665656,902,6.0,SIEM,12.3,No,554.47
+INC1250,2026-03-30 21:55:10,DDoS,High,China,Application Server,ICMP,0,169585,12378149,920,3.0,Antivirus,19.0,Yes,0.0
+INC1251,2026-03-30 22:07:33,Brute Force,Low,Vietnam,VPN Gateway,SSH,22,1361,155085,556,146.0,Antivirus,8.0,No,139.23
+INC1252,2026-03-31 08:06:08,SQL Injection,Medium,Russia,Database Server,HTTPS,443,959,864159,50,0.0,Anomaly Detection (ML),8.4,Yes,0.0
+INC1253,2026-03-31 09:01:43,SQL Injection,High,Vietnam,Web Server,HTTP,80,690,487944,103,0.0,Antivirus,11.6,Yes,0.0
+INC1254,2026-03-31 18:09:05,Malware,Critical,Nigeria,Employee Workstation,HTTPS,443,818,728991,103,4.0,SIEM,3.6,Yes,0.0
+INC1255,2026-04-01 16:02:02,Phishing,Medium,Iran,Email Server,HTTP,80,34,23400,22,2.0,Firewall,17.3,No,38.98
+INC1256,2026-04-01 23:05:36,Zero-Day Exploit,High,Russia,Database Server,HTTP,80,1100,1000698,207,3.0,SIEM,5.6,No,369.8
+INC1257,2026-04-02 01:23:56,DDoS,Critical,North Korea,IoT Devices,HTTPS,443,34054,2587118,5016,2.0,,26.3,No,0.0
+INC1258,2026-04-02 11:16:34,Phishing,Low,Iran,Employee Workstation,SMTP,25,75,36765,15,3.0,SIEM,2.5,No,72.22
+INC1259,2026-04-02 13:37:15,Phishing,Medium,India,Email Server,SMTP,25,72,35773,24,1.0,IDS,4.0,Yes,0.0
+INC1260,2026-04-02 15:54:43,Phishing,Critical,USA,Email Server,SMTP,25,58,36693,31,2.0,Anomaly Detection (ML),11.8,No,36.45
+INC1261,2026-04-03 00:34:39,Brute Force,Medium,Vietnam,VPN Gateway,SSH,22,583,92932,315,141.0,Anomaly Detection (ML),3.1,Yes,0.0
+INC1262,2026-04-03 02:33:00,Malware,High,Germany,Employee Workstation,UDP,1900,2431,1168869,446,3.0,Antivirus,4.5,Yes,0.0
+INC1263,2026-04-03 04:27:28,Brute Force,Low,Russia,VPN Gateway,SSH,22,4961,615522,200,122.0,Anomaly Detection (ML),2.6,Yes,0.0
+INC1264,2026-04-03 09:33:56,Phishing,Medium,Russia,Email Server,HTTP,80,74,57975,9,0.0,Firewall,11.9,Yes,0.0
+INC1265,2026-04-03 11:06:13,Man-in-the-Middle,High,Iran,IoT Devices,UDP,53,1234,606486,771,3.0,Firewall,,Yes,0.0
+INC1266,2026-04-04 01:49:24,DDoS,Medium,Russia,IoT Devices,TCP,1433,53279,3211164,1249,1.0,Antivirus,19.4,Yes,0.0
+INC1267,2026-04-04 20:26:16,DDoS,Critical,China,Web Server,TCP,3389,67298,4379339,1393,0.0,Antivirus,36.6,Yes,0.0
+INC1268,2026-04-05 00:41:46,DDoS,Critical,China,Web Server,TCP,3389,41940,4357482,3024,2.0,IDS,5.5,Yes,0.0
+INC1269,2026-04-05 02:14:02,Brute Force,Low,Russia,Employee Workstation,HTTPS,443,1618,275748,206,138.0,SIEM,9.9,Yes,0.0
+INC1270,2026-04-05 03:18:38,Ransomware,High,Russia,Cloud Storage,HTTPS,443,3383,3897310,628,6.0,Firewall,3.4,Yes,0.0
+INC1271,2026-04-05 04:01:00,Brute Force,High,Brazil,Employee Workstation,SSH,22,2675,337044,580,112.0,IDS,12.3,Yes,0.0
+INC1272,2026-04-05 16:32:29,DDoS,Critical,China,Email Server,HTTPS,443,78974,7188887,1430,1.0,Antivirus,5.1,Yes,0.0
+INC1273,2026-04-05 18:11:47,Brute Force,High,Nigeria,Web Server,SSH,22,3870,345018,978,139.0,Firewall,11.1,Yes,0.0
+INC1274,2026-04-06 00:14:41,DDoS,High,China,Web Server,HTTP,80,44682,3450664,2531,0.0,IDS,18.7,Yes,0.0
+INC1275,2026-04-06 09:49:46,Brute Force,Medium,North Korea,VPN Gateway,SSH,22,2714,372510,855,136.0,Anomaly Detection (ML),2.7,Yes,0.0
+INC1276,2026-04-06 11:30:47,Malware,Medium,India,Application Server,TCP,3389,753,264066,154,3.0,Antivirus,19.6,No,46.59
+INC1277,2026-04-06 13:25:20,Phishing,Low,China,Employee Workstation,SMTP,25,138,87449,40,2.0,SIEM,9.8,Yes,0.0
+INC1278,2026-04-06 14:12:52,Phishing,Medium,USA,Email Server,SMTP,25,126,110023,8,0.0,Manual Review,182.3,No,6.03
+INC1279,2026-04-07 07:45:50,SQL Injection,High,India,Application Server,HTTPS,443,664,559444,118,0.0,Anomaly Detection (ML),2.7,Yes,0.0
+INC1280,2026-04-07 16:41:32,Phishing,Low,USA,Email Server,SMTP,25,36,30849,9,1.0,Anomaly Detection (ML),1.9,No,43.67
+INC1281,2026-04-08 02:34:33,SQL Injection,High,Russia,Database Server,TCP,1433,408,310702,124,1.0,IDS,22.3,Yes,0.0
+INC1282,2026-04-08 12:52:01,Malware,Medium,Brazil,Database Server,HTTPS,443,1675,707722,96,0.0,Firewall,12.2,Yes,0.0
+INC1283,2026-04-08 19:00:42,SQL Injection,Low,China,Database Server,HTTP,80,356,313408,66,0.0,Antivirus,36.2,Yes,0.0
+INC1284,2026-04-09 05:46:51,SQL Injection,High,China,Web Server,HTTPS,443,610,391734,60,1.0,Antivirus,6.4,Yes,0.0
+INC1285,2026-04-09 14:12:28,Phishing,Medium,Nigeria,Employee Workstation,SMTP,25,181,131115,38,1.0,Anomaly Detection (ML),4.9,No,11.12
+INC1286,2026-04-10 05:43:26,Malware,Medium,India,Employee Workstation,TCP,445,832,601842,171,3.0,Firewall,6.0,Yes,0.0
+INC1287,2026-04-10 08:43:51,Man-in-the-Middle,Medium,Russia,VPN Gateway,HTTPS,443,5485,2629812,217,1.0,SIEM,4.9,Yes,0.0
+INC1288,2026-04-10 12:19:07,Phishing,High,USA,Employee Workstation,SMTP,25,51,22818,18,0.0,Manual Review,62.3,No,27.02
+INC1289,2026-04-10 13:50:37,SQL Injection,Medium,Iran,Web Server,HTTP,80,391,416170,195,1.0,Manual Review,75.1,Yes,0.0
+INC1290,2026-04-10 13:51:24,Malware,Critical,China,Employee Workstation,HTTPS,443,1749,1008007,149,1.0,IDS,4.6,Yes,0.0
+INC1291,2026-04-10 16:18:06,malware,High,Russia,Employee Workstation,TCP,8080,979,657002,132,5.0,IDS,9.9,Yes,0.0
+INC1292,2026-04-11 00:34:39,Zero-Day Exploit,High,USA,Application Server,SSH,22,1311,1168264,97,2.0,SIEM,5.8,No,470.6
+INC1293,2026-04-11 12:51:56,Malware,Medium,Russia,IoT Devices,TCP,8080,934,881594,361,3.0,SIEM,8.7,Yes,0.0
+INC1294,2026-04-11 23:07:25,DDoS,High,China,Web Server,TCP,3389,79831,8229090,654,0.0,Firewall,1.1,No,0.0
+INC1295,2026-04-12 02:43:18,Brute Force,High,China,VPN Gateway,SSH,22,6255,1250769,1151,127.0,SIEM,,Yes,0.0
+INC1296,2026-04-12 16:49:43,Malware,Critical,Russia,Web Server,HTTPS,443,2628,1285425,367,0.0,IDS,6.4,No,46.59
+INC1297,2026-04-12 20:30:21,Zero-Day Exploit,Critical,North Korea,Application Server,TCP,8080,2159,2123960,145,1.0,Manual Review,34.9,No,192.0
+INC1298,2026-04-13 01:02:32,SQL Injection,Critical,Nigeria,Database Server,HTTPS,443,237,235415,114,0.0,Antivirus,5.8,Yes,0.0
+INC1299,2026-04-13 14:44:10,Phishing,Medium,Russia,Employee Workstation,SMTP,25,63,35842,22,2.0,SIEM,3.1,No,18.67
+INC1300,2026-04-13 18:25:09,Phishing,Low,Nigeria,Email Server,HTTPS,443,109,89209,19,1.0,IDS,7.3,Yes,0.0
+INC1301,2026-04-13 22:55:56,Zero-Day Exploit,Critical,Brazil,Cloud Storage,HTTP,80,368,315326,147,1.0,Antivirus,12.8,No,344.69
+INC1302,2026-04-14 18:36:24,Phishing,Low,Iran,Email Server,SMTP,25,35,21342,26,0.0,Antivirus,33.4,Yes,0.0
+INC1303,2026-04-14 22:56:17,Brute Force,Medium,Russia,VPN Gateway,SSH,22,2867,514862,1402,135.0,Firewall,13.3,Yes,0.0
+INC1304,2026-04-15 03:08:19,Zero-Day Exploit,High,Vietnam,VPN Gateway,TCP,1433,696,892497,305,1.0,Firewall,11.1,No,161.33
+INC1305,2026-04-15 03:49:48,Brute Force,High,Russia,VPN Gateway,SSH,22,3779,495977,993,138.0,Anomaly Detection (ML),6.6,Yes,0.0
+INC1306,2026-04-15 21:13:58,Man-in-the-Middle,Critical,India,IoT Devices,HTTP,80,2095,967850,360,2.0,Firewall,3.7,Yes,0.0
+INC1307,2026-04-15 23:14:44,DDoS,High,Nigeria,Web Server,ICMP,0,71740,6753016,1063,1.0,SIEM,3.5,Yes,0.0
+INC1308,2026-04-16 02:32:18,DDoS,Medium,Russia,Web Server,TCP,445,40491,4589635,3363,0.0,Manual Review,19.6,Yes,0.0
+INC1309,2026-04-16 10:04:59,Malware,High,Nigeria,Employee Workstation,HTTPS,443,598,441422,346,1.0,SIEM,4.9,Yes,0.0
+INC1310,2026-04-17 01:39:30,DDoS,Critical,China,Application Server,TCP,445,26639,1763153,714,2.0,SIEM,6.3,Yes,0.0
+INC1311,2026-04-17 04:27:14,SQL Injection,High,India,Application Server,HTTPS,443,401,309417,124,1.0,Manual Review,34.3,Yes,0.0
+INC1312,2026-04-17 23:30:18,Zero-Day Exploit,High,Russia,Application Server,SSH,22,733,441529,208,0.0,Firewall,7.0,Yes,0.0
+INC1313,2026-04-18 05:53:20,Brute Force,Medium,USA,VPN Gateway,SSH,22,9971,1046913,179,115.0,Anomaly Detection (ML),3.5,Yes,0.0
+INC1314,2026-04-18 06:34:06,Malware,Medium,North Korea,Email Server,HTTPS,443,544,368948,80,2.0,SIEM,13.0,Yes,0.0
+INC1315,2026-04-18 09:16:25,Malware,Medium,USA,Web Server,TCP,3389,3545,1645109,72,5.0,IDS,14.3,No,27.47
+INC1316,2026-04-18 19:44:06,DDoS,Critical,India,VPN Gateway,TCP,1433,225400,25724224,1790,1.0,IDS,12.4,Yes,0.0
+INC1317,2026-04-18 22:20:56,Zero-Day Exploit,Critical,Iran,Cloud Storage,HTTP,80,1507,848535,211,1.0,,5.9,No,373.26
+INC1318,2026-04-18 22:51:24,SQL Injection,High,Iran,Database Server,HTTP,80,943,979936,174,0.0,IDS,22.1,Yes,0.0
+INC1319,2026-04-18 23:01:09, DDoS,Medium,Brazil,IoT Devices,HTTPS,443,160420,20385906,923,2.0,Manual Review,82.8,Yes,0.0
+INC1320,2026-04-19 03:23:33,Brute Force,Critical,USA,Database Server,TCP,445,3119,365630,2433,147.0,Anomaly Detection (ML),1.7,Yes,0.0
+INC1321,2026-04-19 06:40:34, Brute Force,Medium,Germany,VPN Gateway,SSH,22,3573,425230,693,136.0,,15.8,Yes,0.0
+INC1322,2026-04-20 01:36:38,SQL Injection,Medium,Iran,Database Server,HTTPS,443,5081,3433515,124,2.0,SIEM,6.4,Yes,0.0
+INC1323,2026-04-20 02:11:05,Brute Force,Critical,North Korea,Employee Workstation,SSH,22,7799,722091,958,137.0,Firewall,1.4,Yes,0.0
+INC1324,2026-04-20 09:42:59, Phishing,Medium,Iran,Employee Workstation,SMTP,25,34,25767,39,0.0,Antivirus,24.9,Yes,0.0
+INC1325,2026-04-20 10:09:32,SQL Injection,High,China,Database Server,HTTP,80,1624,1296272,29,3.0,IDS,13.8,Yes,0.0
+INC1326,2026-04-20 19:26:54,Phishing,Medium,Germany,Employee Workstation,SMTP,25,122,58605,19,2.0,SIEM,5.8,Yes,0.0
+INC1327,2026-04-21 00:19:33,Zero-Day Exploit,High,Brazil,Email Server,UDP,53,1115,933821,370,2.0,SIEM,5.5,Yes,0.0
+INC1328,2026-04-21 10:47:08,Phishing  ,Medium,China,Email Server,SMTP,25,36,17447,96,0.0,SIEM,3.9,Yes,0.0
+INC1329,2026-04-21 11:58:47,Phishing,Low,India,Email Server,HTTP,80,141,67128,13,0.0,Manual Review,112.4,No,7.34
+INC1330,2026-04-21 19:28:40,DDoS,Critical,North Korea,IoT Devices,UDP,161,76321,6723799,316,1.0,Manual Review,24.6,No,0.0
+INC1331,2026-04-21 23:43:01,DDoS,Medium,China,Web Server,TCP,445,153547,10138191,1959,1.0,SIEM,3.7,Yes,0.0
+INC1332,2026-04-22 09:15:56,Phishing,Medium,India,Employee Workstation,SMTP,25,64,43559,37,2.0,IDS,14.7,Yes,0.0
+INC1333,2026-04-22 14:23:33,Malware,Medium,Iran,Email Server,HTTPS,443,1381,1005094,213,1.0,IDS,15.6,Yes,0.0
+INC1334,2026-04-23 06:25:51,Brute Force,Critical,Russia,Employee Workstation,TCP,8080,1040,156139,243,114.0,Antivirus,11.4,Yes,0.0
+INC1335,2026-04-23 17:46:43,DDoS,Medium,Russia,Application Server,UDP,123,68324,5264988,2600,4.0,,6.3,Yes,0.0
+INC1336,2026-04-23 18:46:55,Phishing,Critical,Iran,Employee Workstation,HTTPS,443,36,22396,20,0.0,,6.6,Yes,0.0
+INC1337,2026-04-23 19:28:22,Malware,Critical,Iran,Employee Workstation,HTTPS,443,2419,713826,280,2.0,Anomaly Detection (ML),3.0,Yes,0.0
+INC1338,2026-04-23 22:55:23,Zero-Day Exploit,Critical,Nigeria,Cloud Storage,HTTP,80,1290,1665015,376,1.0,Firewall,5.7,No,383.43
+INC1339,2026-04-24 02:39:45,Ransomware,Critical,Iran,Employee Workstation,HTTPS,443,24709,23631862,550,5.0,IDS,25.5,Yes,0.0
+INC1340,2026-04-24 05:22:44,Phishing,Critical,India,Email Server,HTTPS,443,88,56129,21,0.0,Antivirus,9.5,No,11.34
+INC1341,2026-04-24 06:45:57,Brute Force,High,Nigeria,Application Server,TCP,445,14153,2179943,617,133.0,Antivirus,23.0,No,41.76
+INC1342,2026-04-24 08:09:01,SQL Injection,Critical,India,Database Server,HTTPS,443,669,472195,74,1.0,Anomaly Detection (ML),1.4,Yes,0.0
+INC1343,2026-04-24 18:42:19,Man-in-the-Middle,Critical,Vietnam,IoT Devices,TCP,8080,925,315072,292,2.0,IDS,11.3,Yes,0.0
+INC1344,2026-04-24 21:09:43,Man-in-the-Middle,Medium,Nigeria,Application Server,UDP,1900,2306,1323297,214,3.0,IDS,8.6,Yes,0.0
+INC1345,2026-04-25 02:14:48,Ransomware,Critical,North Korea,Database Server,HTTPS,443,13064,11798966,542,5.0,SIEM,6.4,Yes,0.0
+INC1345,2026-04-25 02:14:48,Ransomware,Critical,North Korea,Database Server,HTTPS,443,13064,11798966,542,5.0,SIEM,6.4,Yes,0.0
+INC1346,2026-04-25 03:45:31,Ransomware,High,Brazil,Database Server,TCP,8080,8393,8447459,1157,2.0,Anomaly Detection (ML),7.7,Yes,0.0
+INC1347,2026-04-25 06:19:14,Ransomware,Critical,Brazil,Employee Workstation,HTTP,80,5063,6066321,588,7.0,Anomaly Detection (ML),1.0,No,1725.78
+INC1348,2026-04-25 07:41:49,Ransomware,High,Russia,Application Server,TCP,3389,6384,8741484,1284,1.0,Antivirus,,Yes,0.0
+INC1349,2026-04-25 17:10:00,DDoS,Low,USA,Web Server,TCP,445,34932,3862421,1234,3.0,SIEM,9.5,Yes,0.0
+INC1350,2026-04-26 11:55:02,Phishing,Low,USA,Employee Workstation,SMTP,25,228,165538,48,3.0,Manual Review,37.9,Yes,0.0
+INC1351,2026-04-27 04:02:09,Brute Force,Critical,Brazil,VPN Gateway,SSH,22,9700,1655307,769,137.0,SIEM,3.8,Yes,0.0
+INC1352,2026-04-27 10:04:14,Phishing,Medium,India,Employee Workstation,SMTP,25,121,102408,37,2.0,Firewall,3.7,Yes,0.0
+INC1353,2026-04-27 13:19:06,Phishing,Medium,China,Employee Workstation,HTTPS,443,281,153817,9,1.0,Antivirus,12.1,Yes,0.0
+INC1354,2026-04-27 15:19:23,Phishing,Critical,Russia,Employee Workstation,HTTPS,443,154,113946,25,1.0,Firewall,2.1,Yes,0.0
+INC1355,2026-04-27 22:17:28,SQL Injection,Critical,USA,Web Server,HTTP,80,474,290524,59,2.0,SIEM,2.3,No,190.27
+INC1356,2026-04-28 14:37:37,Phishing,Low,Iran,Cloud Storage,HTTPS,443,91,62771,22,2.0,IDS,,Yes,0.0
+INC1357,2026-04-28 21:34:15,Ransomware,Medium,China,Cloud Storage,TCP,1433,14317,17624207,2339,7.0,SIEM,4.8,Yes,0.0
+INC1358,2026-04-29 00:21:44,DDoS,High,Germany,Application Server,ICMP,0,155644,9924818,2494,2.0,Anomaly Detection (ML),1.6,Yes,0.0
+INC1359,2026-04-29 05:47:44,Brute Force,High,Russia,Employee Workstation,SSH,22,2880,390195,833,117.0,Anomaly Detection (ML),8.9,Yes,0.0
+INC1360,2026-04-29 17:48:28,Phishing,Medium,Nigeria,Email Server,SMTP,25,72,56294,14,2.0,Firewall,5.5,Yes,0.0
+INC1361,2026-04-30 01:55:22,DDoS,Low,Vietnam,VPN Gateway,UDP,123,605175,66704014,3575,0.0,Anomaly Detection (ML),7.1,Yes,0.0
+INC1362,2026-04-30 12:28:55,Malware,High,USA,Database Server,HTTPS,443,2977,1822038,124,2.0,Antivirus,20.1,Yes,0.0
+INC1363,2026-04-30 15:47:02,Phishing,Low,Iran,Email Server,SMTP,25,179,113679,28,1.0,Firewall,12.0,No,2.88
+INC1364,2026-04-30 22:22:54,ddos,High,Germany,Web Server,TCP,8080,81431,9962901,2199,2.0,Anomaly Detection (ML),5.0,Yes,0.0
+INC1365,2026-05-02 08:07:38,Phishing,Medium,Vietnam,Email Server,SMTP,25,156,142774,10,2.0,Firewall,9.5,No,51.82
+INC1366,2026-05-02 18:58:22,DDoS,High,China,Application Server,HTTP,80,88463,6906420,1734,3.0,Anomaly Detection (ML),,Yes,0.0
+INC1367,2026-05-02 20:33:09,DDoS,Medium,Russia,IoT Devices,UDP,1900,80480,7168990,2158,1.0,IDS,4.4,Yes,0.0
+INC1368,2026-05-02 22:06:19,Malware,Medium,Germany,Employee Workstation,HTTPS,443,4858,2432118,295,1.0,Anomaly Detection (ML),2.0,No,67.33
+INC1369,2026-05-02 23:14:23,Zero-Day Exploit,High,USA,Email Server,UDP,161,310,290142,67,1.0,Anomaly Detection (ML),6.8,No,694.85
+INC1370,2026-05-03 00:42:38,Zero-Day Exploit,High,Nigeria,Database Server,TCP,445,565,490783,104,4.0,SIEM,3.8,Yes,0.0
+INC1371,2026-05-03 11:33:30,Phishing,Medium,Russia,Cloud Storage,HTTPS,443,85,39045,14,1.0,Antivirus,5.5,Yes,0.0
+INC1372,2026-05-03 15:37:45,DDoS,Critical,North Korea,Web Server,HTTP,80,65034,7226130,3225,1.0,IDS,21.0,No,0.0
+INC1373,2026-05-03 15:44:24,SQL Injection,High,Iran,Database Server,HTTPS,443,314,315633,58,3.0,Firewall,2.1,Yes,0.0
+INC1374,2026-05-03 18:01:36,DDoS,Medium,China,VPN Gateway,UDP,161,91699,10774985,1358,1.0,Antivirus,43.5,Yes,0.0
+INC1375,2026-05-03 20:18:38,DDoS,Medium,Germany,Web Server,TCP,445,188374,11494736,1294,1.0,SIEM,7.4,Yes,0.0
+INC1376,2026-05-03 21:13:07,DDoS,High,North Korea,IoT Devices,TCP,445,223024,13224922,4115,1.0,Manual Review,90.2,Yes,0.0
+INC1377,2026-05-04 08:49:32,Man-in-the-Middle,High,China,Employee Workstation,HTTPS,443,1781,719132,460,1.0,SIEM,7.2,Yes,0.0
+INC1378,2026-05-04 10:34:48,Phishing,Low,Russia,Email Server,SMTP,25,140,95830,55,3.0,Manual Review,78.5,No,48.09
+INC1379,2026-05-04 12:54:06,Phishing,Low,Nigeria,Email Server,SMTP,25,77,31639,12,1.0,Firewall,14.8,No,6.84
+INC1380,2026-05-04 17:55:01,Phishing,Low,Russia,Employee Workstation,SMTP,25,97,64816,31,3.0,Antivirus,16.6,No,24.87
+INC1381,2026-05-04 22:11:36,Malware,Medium,Russia,Employee Workstation,HTTP,80,2541,1311963,75,2.0,Anomaly Detection (ML),3.4,Yes,0.0
+INC1382,2026-05-05 00:42:38,SQL Injection,Medium,China,Web Server,HTTPS,443,1477,1168782,67,2.0,Antivirus,26.4,Yes,0.0
+INC1383,2026-05-05 02:11:22,Zero-Day Exploit,Critical,North Korea,Application Server,HTTP,80,1277,954705,129,3.0,Anomaly Detection (ML),1.4,Yes,0.0
+INC1384,2026-05-05 02:59:08,Malware,High,Russia,Employee Workstation,HTTPS,443,1460,503848,311,3.0,Anomaly Detection (ML),3.0,Yes,0.0
+INC1385,2026-05-05 04:12:56,Brute Force,High,Vietnam,VPN Gateway,SSH,22,3639,555446,571,127.0,Manual Review,42.8,Yes,0.0
+INC1386,2026-05-05 15:34:13,Phishing,Medium,Russia,Employee Workstation,HTTPS,443,70,48262,13,3.0,IDS,12.0,Yes,0.0
+INC1387,2026-05-05 16:51:07,DDoS,High,Russia,Application Server,TCP,445,61669,5087359,1386,1.0,IDS,28.0,Yes,0.0
+INC1388,2026-05-05 19:02:00,DDoS,High,Iran,Database Server,ICMP,0,106144,10341302,1305,3.0,Antivirus,14.8,Yes,0.0
+INC1389,2026-05-05 19:45:48,Brute Force,Medium,Brazil,VPN Gateway,SSH,22,1429,162980,368,139.0,Firewall,16.4,Yes,0.0
+INC1390,2026-05-05 21:40:58,DDoS,Medium,China,Web Server,TCP,1433,202286,19057126,1421,2.0,Firewall,18.9,Yes,0.0
+INC1391,2026-05-06 06:36:51,Malware,High,Russia,IoT Devices,TCP,445,1287,500854,203,4.0,SIEM,8.8,Yes,0.0
+INC1392,2026-05-06 12:15:30,Phishing,Low,Nigeria,Cloud Storage,HTTP,80,116,92979,11,1.0,SIEM,13.5,Yes,0.0
+INC1393,2026-05-07 05:43:49,Malware,Medium,USA,Application Server,TCP,8080,1557,482167,744,1.0,Firewall,6.1,Yes,0.0
+INC1394,2026-05-07 12:45:51,Phishing,High,China,Email Server,SMTP,25,77,37345,20,0.0,Manual Review,29.1,No,70.77
+INC1395,2026-05-07 21:37:06,SQL Injection,High,Russia,Database Server,HTTPS,443,281,271303,90,0.0,SIEM,2.8,Yes,0.0
+INC1396,2026-05-08 03:07:09,Ransomware,Critical,Vietnam,Employee Workstation,TCP,8080,3990,3815368,661,3.0,Firewall,10.1,No,193.68
+INC1397,2026-05-08 05:36:53,Brute Force,Low,North Korea,Employee Workstation,SSH,22,5454,971520,258,151.0,IDS,23.2,Yes,0.0
+INC1398,2026-05-08 06:22:16,Malware,High,Iran,Email Server,UDP,123,2390,754438,433,0.0,Firewall,12.9,No,26.29
+INC1399,2026-05-08 10:00:15,Phishing,Medium,China,Email Server,SMTP,25,73,49813,12,2.0,Manual Review,76.5,Yes,0.0
+INC1400,2026-05-08 17:39:04,Phishing,Medium,Germany,Employee Workstation,SMTP,25,192,158011,21,2.0,IDS,17.0,Yes,0.0
+INC1401,2026-05-08 17:54:08,SQL Injection,Medium,Germany,Database Server,HTTP,80,1052,1164449,134,0.0,Firewall,,Yes,0.0
+INC1402,2026-05-08 18:06:29,Man-in-the-Middle,High,Germany,Web Server,HTTPS,443,3848,1529979,257,2.0,IDS,11.9,Yes,0.0
+INC1403,2026-05-08 19:52:11,DDoS,Medium,USA,IoT Devices,TCP,1433,36497,3967203,1991,2.0,Antivirus,9.1,Yes,0.0
+INC1404,2026-05-08 21:04:59,SQL Injection,Medium,India,Database Server,HTTPS,443,749,387123,96,3.0,Antivirus,16.4,Yes,0.0
+INC1405,2026-05-08 21:08:59,DDoS,Medium,Iran,Web Server,ICMP,0,113918,12398554,1171,1.0,Manual Review,70.9,Yes,0.0
+INC1406,2026-05-09 11:23:06,Malware,High,Iran,Database Server,HTTP,80,2354,702975,426,1.0,Manual Review,105.2,No,24.03
+INC1407,2026-05-09 12:08:43,SQL Injection,Critical,USA,Database Server,HTTPS,443,272,168251,134,3.0,Manual Review,36.1,No,580.92
+INC1408,2026-05-09 20:41:41,SQL Injection,High,Brazil,Web Server,HTTP,80,397,269212,80,5.0,Manual Review,43.3,Yes,0.0
+INC1409,2026-05-09 21:54:56,Zero-Day Exploit,Critical,China,Cloud Storage,TCP,8080,300,404951,83,0.0,Antivirus,8.1,Yes,0.0
+INC1410,2026-05-09 23:11:29,Brute Force,Medium,Russia,Application Server,SSH,22,1985,311619,254,130.0,Antivirus,39.0,Yes,0.0
+INC1411,2026-05-10 01:24:12,SQL Injection,Medium,Iran,Web Server,HTTPS,443,1214,672258,113,1.0,IDS,14.6,Yes,0.0
+INC1412,2026-05-10 02:56:35,DDoS,High,,Application Server,UDP,161,173028,18739288,2360,1.0,Antivirus,23.2,Yes,0.0
+INC1413,2026-05-10 03:55:30,Brute Force,Critical,North Korea,Employee Workstation,SSH,22,2686,269409,469,147.0,Firewall,4.1,Yes,0.0
+INC1414,2026-05-10 04:49:38,Brute Force,Medium,Brazil,VPN Gateway,SSH,22,5186,571746,549,130.0,SIEM,9.7,No,13.33
+INC1415,2026-05-10 05:13:19,Brute Force,High,North Korea,VPN Gateway,SSH,22,1798,314635,596,143.0,Firewall,5.3,Yes,0.0
+INC1416,2026-05-10 09:02:10,DDoS,Critical,USA,Web Server,HTTPS,443,166807,14780526,2675,0.0,Anomaly Detection (ML),6.0,No,0.0
+INC1417,2026-05-10 10:31:06,Phishing,Medium,Nigeria,Email Server,HTTPS,443,123,82158,9,0.0,Anomaly Detection (ML),8.8,Yes,0.0
+INC1418,2026-05-11 07:10:39,Malware,Medium,Iran,Employee Workstation,HTTP,80,851,360898,248,2.0,IDS,24.5,Yes,0.0
+INC1419,2026-05-11 07:49:15,Phishing,High,China,Email Server,HTTP,80,133,94627,65,2.0,SIEM,3.8,Yes,0.0
+INC1420,2026-05-11 10:48:22,Phishing,Medium,China,Employee Workstation,SMTP,25,210,97928,25,0.0,IDS,45.2,Yes,0.0
+INC1421,2026-05-11 14:37:59,Malware,Critical,China,Employee Workstation,TCP,8080,1300,844289,432,4.0,SIEM,1.8,Yes,0.0
+INC1422,2026-05-11 22:52:32,Zero-Day Exploit,Critical,Russia,Web Server,HTTP,80,573,768714,434,2.0,Antivirus,3.8,Yes,0.0
+INC1423,2026-05-12 00:17:30,Zero-Day Exploit,Medium,China,Application Server,TCP,3389,1964,2140356,147,1.0,Anomaly Detection (ML),4.4,Yes,0.0
+INC1424,2026-05-12 01:22:16,DDoS,Critical,Vietnam,Web Server,HTTP,80,92571,6460252,2829,2.0,Anomaly Detection (ML),1.5,No,0.0
+INC1425,2026-05-12 06:03:53,Malware,Critical,China,Cloud Storage,TCP,445,1011,740806,206,2.0,Anomaly Detection (ML),1.2,No,37.66
+INC1426,2026-05-12 08:45:42,SQL Injection,High,India,Web Server,HTTPS,443,1962,2172419,52,0.0,Manual Review,64.8,Yes,0.0
+INC1427,2026-05-12 17:37:52,Phishing,Medium,Germany,Email Server,HTTPS,443,42,36214,26,2.0,Firewall,12.9,Yes,0.0
+INC1428,2026-05-13 00:15:01,Zero-Day Exploit,Critical,China,Application Server,TCP,1433,1033,1038505,165,2.0,Manual Review,188.6,No,334.57
+INC1428,2026-05-13 00:15:01,Zero-Day Exploit,Critical,China,Application Server,TCP,1433,1033,1038505,165,2.0,Manual Review,188.6,No,334.57
+INC1429,2026-05-13 00:24:56,DDoS,Critical,China,Web Server,TCP,1433,78512,8855279,4803,1.0,Manual Review,12.8,Yes,0.0
+INC1430,2026-05-13 01:23:40,SQL Injection,Critical,China,Database Server,HTTP,80,342,217191,95,1.0,IDS,2.2,No,242.67
+INC1431,2026-05-13 02:30:26,Brute Force,Critical,Germany,VPN Gateway,SSH,22,4389,584784,650,121.0,Firewall,2.8,Yes,0.0
+INC1432,2026-05-13 07:33:41,Phishing,Medium,Brazil,Employee Workstation,SMTP,25,31,13625,7,0.0,Firewall,29.7,Yes,0.0
+INC1433,2026-05-13 07:40:35,Zero-Day Exploit,Critical,North Korea,Database Server,TCP,8080,554,468920,74,4.0,Anomaly Detection (ML),1.6,Yes,0.0
+INC1433,2026-05-13 07:40:35,Zero-Day Exploit,Critical,North Korea,Database Server,TCP,8080,554,468920,74,4.0,Anomaly Detection (ML),1.6,Yes,0.0
+INC1434,2026-05-13 11:25:06,Phishing,Low,China,Employee Workstation,HTTPS,443,29,14074,15,2.0,SIEM,4.7,No,19.41
+INC1435,2026-05-13 13:03:31,Phishing,Low,Russia,Email Server,SMTP,25,37,21736,36,0.0,IDS,10.4,No,13.97
+INC1436,2026-05-14 00:48:30,Zero-Day Exploit,Critical,China,IoT Devices,TCP,3389,3374,3675774,99,2.0,Firewall,2.1,No,424.41
+INC1437,2026-05-14 06:25:10,Malware,Medium,Russia,Employee Workstation,HTTPS,443,1891,843305,251,7.0,Firewall,11.7,No,393.67
+INC1438,2026-05-14 08:51:30,Malware,Low,Russia,IoT Devices,HTTPS,443,1504,698217,401,0.0,Manual Review,108.0,No,84.95
+INC1439,2026-05-14 12:07:44,SQL Injection,Low,Germany,Database Server,HTTP,80,579,582587,133,1.0,SIEM,5.5,Yes,0.0
+INC1440,2026-05-14 16:31:47,Man-in-the-Middle,Critical,Vietnam,Employee Workstation,HTTP,80,3794,2488086,579,2.0,Firewall,3.0,Yes,0.0
+INC1441,2026-05-14 23:40:15,Malware,High,Iran,Email Server,TCP,3389,1058,671843,127,,Antivirus,15.5,Yes,0.0
+INC1442,2026-05-15 01:52:36,Malware,High,Nigeria,Web Server,TCP,1433,967,775487,119,4.0,IDS,8.0,Yes,0.0
+INC1443,2026-05-15 03:08:02,Malware,Low,Vietnam,Email Server,UDP,1900,803,534998,221,2.0,Firewall,6.1,Yes,0.0
+INC1444,2026-05-15 16:51:38,Malware,Medium,North Korea,Email Server,HTTPS,443,3696,1681671,182,3.0,Manual Review,76.7,No,28.24
+INC1445,2026-05-15 22:23:32,SQL Injection,Low,China,Database Server,HTTP,80,512,293532,66,1.0,Antivirus,89.4,Yes,0.0
+INC1446,2026-05-16 04:52:53,Ransomware,Critical,Russia,Employee Workstation,TCP,1433,11490,15668740,540,5.0,SIEM,1.5,No,108.19
+INC1447,2026-05-16 15:00:17,Malware,High,Iran,Employee Workstation,TCP,1433,2675,1298725,124,1.0,Anomaly Detection (ML),4.3,No,20.74
+INC1448,2026-05-16 22:46:23, DDoS,High,Germany,Web Server,TCP,1433,101294,8285559,2673,2.0,IDS,6.5,Yes,0.0
+INC1449,2026-05-18 04:15:08,Brute Force,Low,North Korea,Web Server,SSH,22,3089,634035,356,126.0,Manual Review,,Yes,0.0
+INC1450,2026-05-18 07:00:06,SQL Injection,Medium,Brazil,Database Server,HTTP,80,3066,2776012,596,2.0,SIEM,5.1,Yes,0.0
+INC1451,2026-05-18 10:29:33,Phishing,Medium,North Korea,Employee Workstation,HTTPS,443,180,169574,20,0.0,Firewall,17.7,Yes,0.0
+INC1452,2026-05-18 11:31:14,Phishing,Low,Iran,Employee Workstation,SMTP,25,27,15092,23,1.0,SIEM,6.2,Yes,0.0
+INC1453,2026-05-18 13:42:04,Phishing,Medium,North Korea,Employee Workstation,HTTPS,443,48,31297,22,1.0,IDS,4.4,Yes,0.0
+INC1454,2026-05-18 14:20:46,SQL Injection,Medium,USA,Database Server,HTTPS,443,279,273613,115,1.0,SIEM,7.0,Yes,0.0
+INC1455,2026-05-18 21:51:51,DDoS,High,China,Web Server,HTTPS,443,143793,15708924,1809,2.0,Firewall,6.1,Yes,0.0
+INC1456,2026-05-18 22:57:22,Phishing,Low,Germany,Employee Workstation,SMTP,25,41,27474,17,1.0,Firewall,11.4,Yes,0.0
+INC1457,2026-05-18 23:03:06,Malware,Medium,USA,Employee Workstation,TCP,445,1455,586122,233,2.0,SIEM,3.8,Yes,0.0
+INC1458,2026-05-19 00:06:38,DDoS,Critical,Nigeria,Application Server,HTTP,80,63614,6159499,966,1.0,Firewall,8.7,Yes,0.0
+INC1459,2026-05-19 02:24:22,Brute Force,Medium,Russia,Web Server,SSH,22,4099,751697,615,132.0,IDS,28.3,Yes,0.0
+INC1460,2026-05-19 05:54:17,Brute Force,Medium,Iran,VPN Gateway,SSH,22,484,73613,891,137.0,Manual Review,372.1,Yes,0.0
+INC1461,2026-05-19 07:35:48,Phishing,Low,Nigeria,Employee Workstation,SMTP,25,78,45366,10,4.0,SIEM,9.0,No,18.68
+INC1462,2026-05-19 07:36:29,Malware,Low,USA,Email Server,TCP,445,3414,1333202,278,4.0,Antivirus,35.2,Yes,0.0
+INC1463,2026-05-19 21:47:02,DDoS,Critical,China,Application Server,TCP,1433,46644,2720845,1322,1.0,Manual Review,39.4,No,0.0
+INC1464,2026-05-20 03:04:31,Zero-Day Exploit,High,Vietnam,Application Server,HTTP,80,2424,1295905,455,1.0,Antivirus,12.3,No,687.58
+INC1465,2026-05-20 08:48:48,Phishing,Medium,,Email Server,HTTP,80,59,29740,27,3.0,Antivirus,15.8,No,65.87
+INC1466,2026-05-20 10:17:34,DDoS,High,Nigeria,VPN Gateway,TCP,8080,146805,15826313,895,0.0,Firewall,4.4,Yes,0.0
+INC1467,2026-05-20 11:42:25,SQL Injection,Critical,China,Web Server,HTTP,80,714,360960,70,0.0,Antivirus,5.1,Yes,0.0
+INC1468,2026-05-20 14:34:33,Phishing,Low,India,Email Server,SMTP,25,113,87355,22,3.0,IDS,24.0,Yes,0.0
+INC1469,2026-05-21 03:18:13,Man-in-the-Middle,Medium,Russia,VPN Gateway,TCP,3389,3334,1526811,73,2.0,Firewall,4.7,Yes,0.0
+INC1470,2026-05-21 08:00:03,Malware,Medium,Russia,Application Server,TCP,1433,4629,4229109,434,1.0,Firewall,7.7,Yes,0.0
+INC1471,2026-05-21 20:45:12,Phishing,Low,Brazil,Employee Workstation,HTTP,80,306,254348,20,3.0,IDS,7.7,No,16.9
+INC1472,2026-05-21 22:48:35,Zero-Day Exploit,Critical,China,Application Server,HTTPS,443,632,345130,372,0.0,IDS,8.2,No,521.85
+INC1473,2026-05-22 09:29:23,Malware,Critical,USA,Application Server,TCP,1433,1549,816464,256,0.0,Firewall,6.2,Yes,0.0
+INC1474,2026-05-22 16:06:50,Phishing,Medium,Brazil,Employee Workstation,HTTPS,443,81,37017,28,2.0,SIEM,4.2,Yes,0.0
+INC1475,2026-05-22 20:47:13,DDoS,High,Russia,Web Server,TCP,445,127705,9808363,2948,1.0,Anomaly Detection (ML),2.0,Yes,0.0
+INC1476,2026-05-22 21:13:20,DDoS,Critical,USA,Web Server,TCP,8080,36942,2847174,4777,2.0,SIEM,2.2,Yes,0.0
+INC1477,2026-05-23 02:44:20,DDoS,Critical,Brazil,VPN Gateway,HTTP,80,190200,14926591,2103,2.0,Manual Review,20.4,Yes,0.0
+INC1478,2026-05-23 04:38:51,Brute Force,High,China,Employee Workstation,SSH,22,1035,121688,630,129.0,IDS,10.5,No,26.33
+INC1479,2026-05-23 05:50:40,Brute Force,Critical,Russia,IoT Devices,SSH,22,2324,352223,2012,139.0,Manual Review,26.6,No,4.82
+INC1480,2026-05-23 10:44:18,Brute Force,High,North Korea,VPN Gateway,SSH,22,7477,1290720,315,136.0,SIEM,3.6,Yes,0.0
+INC1481,2026-05-23 21:48:18,Malware,Low,USA,Employee Workstation,TCP,3389,4755,1903832,143,5.0,Anomaly Detection (ML),6.5,Yes,0.0
+INC1482,2026-05-24 02:07:24,SQL Injection,Medium,China,Web Server,HTTP,80,3126,2153339,56,1.0,Manual Review,76.1,No,177.63
+INC1483,2026-05-24 04:56:07,Brute Force,Critical,Russia,Web Server,SSH,22,10905,2209966,1243,129.0,Firewall,11.2,Yes,0.0
+INC1484,2026-05-24 12:48:20,Phishing,Medium,USA,Email Server,HTTPS,443,21,17163,27,0.0,IDS,5.7,Yes,0.0
+INC1485,2026-05-24 16:09:47,Malware,Medium,Vietnam,Employee Workstation,TCP,8080,1331,465342,285,1.0,Manual Review,99.8,No,321.4
+INC1486,2026-05-25 08:17:43,Phishing,Medium,Vietnam,Employee Workstation,HTTP,80,67,28358,6,0.0,Anomaly Detection (ML),3.9,Yes,0.0
+INC1487,2026-05-25 08:23:37,Brute Force,Critical,Vietnam,Employee Workstation,SSH,22,5510,615505,822,112.0,,1.0,Yes,0.0
+INC1488,2026-05-25 22:01:16,DDoS,High,Nigeria,Application Server,ICMP,0,71450,7335603,1541,1.0,,9.6,Yes,0.0
+INC1489,2026-05-26 00:43:32,SQL Injection,Medium,Brazil,Web Server,HTTP,80,348,174481,154,3.0,Firewall,9.3,Yes,0.0
+INC1490,2026-05-26 16:30:04,Phishing,Low,Brazil,Employee Workstation,HTTPS,443,121,50730,23,1.0,Manual Review,66.9,No,12.32
+INC1491,2026-05-26 23:14:11,Phishing,Low,Nigeria,Employee Workstation,SMTP,25,66,46079,29,5.0,SIEM,21.7,Yes,0.0
+INC1492,2026-05-27 01:49:21,Zero-Day Exploit,Critical,India,Web Server,HTTPS,443,944,486620,125,0.0,SIEM,2.6,No,435.33
+INC1493,2026-05-27 07:15:20,Phishing,Medium,Nigeria,Employee Workstation,HTTPS,443,72,42554,65,1.0,Manual Review,101.5,No,12.95
+INC1494,2026-05-27 09:07:16,Phishing,Medium,Nigeria,Employee Workstation,SMTP,25,112,74352,5,2.0,SIEM,2.9,No,14.02
+INC1495,2026-05-27 23:15:12,SQL INJECTION ,Medium,USA,Database Server,TCP,8080,315,215332,61,2.0,Manual Review,40.6,Yes,0.0
+INC1496,2026-05-28 02:01:30,Brute Force,Low,Russia,VPN Gateway,SSH,22,2115,427009,424,129.0,SIEM,2.9,Yes,0.0
+INC1497,2026-05-28 09:33:55,Phishing,Critical,China,Employee Workstation,SMTP,25,85,44514,24,0.0,Manual Review,31.3,Yes,0.0
+INC1498,2026-05-28 11:24:21,SQL Injection,Low,India,Database Server,HTTP,80,828,452700,130,2.0,Anomaly Detection (ML),2.6,Yes,0.0
+INC1499,2026-05-28 16:50:17,Phishing,Low,North Korea,Email Server,SMTP,25,61,36531,20,0.0,Anomaly Detection (ML),2.1,No,31.72
+INC1500,2026-05-29 02:19:44,Ransomware,Critical,North Korea,Database Server,HTTPS,443,2778,2556384,1500,3.0,Manual Review,19.6,No,664.44
+INC1501,2026-05-29 06:29:22,DDoS,High,China,Web Server,UDP,53,90453,10363130,1840,2.0,Manual Review,50.5,No,0.0
+INC1502,2026-05-29 23:27:10,DDoS,Critical,Vietnam,Web Server,TCP,445,145784,11621713,1020,3.0,SIEM,3.5,Yes,0.0
+INC1503,2026-05-30 04:51:57,DDoS,High,Iran,Web Server,UDP,53,116413,9515612,2434,0.0,Manual Review,52.8,No,0.0
+INC1504,2026-05-30 11:28:38,Man-in-the-Middle,High,Russia,Cloud Storage,HTTPS,443,1458,952928,567,1.0,,45.4,Yes,0.0
+INC1505,2026-05-30 11:44:21,Zero-Day Exploit,Critical,China,Cloud Storage,TCP,8080,1224,1451556,381,3.0,Firewall,4.4,Yes,0.0
+INC1506,2026-05-30 13:01:40,Phishing,High,Nigeria,Employee Workstation,SMTP,25,60,43265,32,0.0,IDS,13.5,Yes,0.0
+INC1507,2026-05-30 17:59:53,DDoS,Medium,Vietnam,IoT Devices,TCP,445,230843,27369245,2211,3.0,Antivirus,19.7,Yes,0.0
+INC1508,2026-05-30 23:03:11,DDoS,Medium,India,Application Server,UDP,123,123825,13578102,2250,0.0,IDS,8.3,Yes,0.0
+INC1509,2026-05-31 01:07:41,DDoS,High,China,Application Server,HTTPS,443,670845,49685819,785,2.0,Manual Review,27.3,No,0.0
+INC1510,2026-05-31 02:04:33,Brute Force,Low,Russia,Application Server,SSH,22,1140,186665,708,126.0,Firewall,10.5,Yes,0.0
+INC1511,2026-05-31 04:10:40,Ransomware,High,China,Cloud Storage,HTTPS,443,5219,4935677,383,4.0,Firewall,6.5,Yes,0.0
+INC1512,2026-05-31 11:16:05,Phishing,Medium,Iran,Email Server,SMTP,25,121,56198,32,1.0,IDS,27.5,Yes,0.0
+INC1513,2026-06-01 11:58:59,Phishing,Low,North Korea,Employee Workstation,HTTP,80,25,13195,7,0.0,Anomaly Detection (ML),1.5,Yes,0.0
+INC1514,2026-06-01 14:17:31,Phishing,Low,Nigeria,Email Server,SMTP,25,145,120963,10,1.0,IDS,22.8,Yes,0.0
+INC1515,2026-06-01 15:02:21,Malware,Medium,India,Cloud Storage,HTTP,80,1718,1371395,257,0.0,Anomaly Detection (ML),5.7,Yes,0.0
+INC1516,2026-06-01 17:32:08,SQL Injection,Critical,Russia,Database Server,HTTPS,443,362,235113,46,1.0,Manual Review,32.2,Yes,0.0
+INC1517,2026-06-02 00:20:37,Zero-Day Exploit,High,China,Cloud Storage,TCP,1433,759,438159,178,1.0,Manual Review,39.6,No,795.53
+INC1518,2026-06-02 01:17:58,DDoS,Medium,Vietnam,Email Server,ICMP,0,40547,3250808,3184,0.0,Antivirus,14.8,Yes,0.0
+INC1519,2026-06-02 07:15:51,Brute Force,High,China,VPN Gateway,SSH,22,1830,265881,583,118.0,Manual Review,20.8,No,40.82
+INC1520,2026-06-02 08:52:11,SQL Injection,Critical,North Korea,Database Server,HTTP,80,494,514000,62,2.0,SIEM,3.3,Yes,0.0
+INC1521,2026-06-02 13:04:33,Phishing,Medium,Russia,Employee Workstation,HTTPS,443,65,36465,19,0.0,Firewall,10.0,No,8.38
+INC1522,2026-06-02 20:22:17,DDoS,High,Iran,Application Server,TCP,8080,49017,3087703,978,2.0,IDS,5.7,Yes,0.0
+INC1523,2026-06-02 23:53:49,Zero-Day Exploit,Critical,USA,Application Server,HTTPS,443,1062,1032305,137,0.0,Antivirus,5.9,No,759.3
+INC1524,2026-06-03 01:46:09,Malware,Medium,Russia,Database Server,HTTPS,443,2429,966771,395,2.0,Firewall,7.2,Yes,0.0
+INC1525,2026-06-03 02:55:20,Brute Force,High,North Korea,VPN Gateway,SSH,22,6583,1150737,594,126.0,IDS,12.1,Yes,0.0
+INC1526,2026-06-03 11:55:15,Phishing,Medium,China,Employee Workstation,SMTP,25,143,85077,25,1.0,Firewall,11.8,Yes,0.0
+INC1527,2026-06-03 14:08:47,Phishing,Medium,Russia,Employee Workstation,SMTP,25,37,27724,30,2.0,IDS,17.3,Yes,0.0
+INC1528,2026-06-03 17:00:36,Phishing,Low,North Korea,Email Server,SMTP,25,64,54307,6,0.0,IDS,26.0,No,19.92
+INC1529,2026-06-03 17:01:00,DDoS,Critical,China,Application Server,HTTPS,443,79649,8797527,1394,2.0,Anomaly Detection (ML),3.4,Yes,0.0
+INC1530,2026-06-03 18:55:02,SQL Injection,Critical,USA,Application Server,HTTP,80,440,384129,101,1.0,Anomaly Detection (ML),1.7,Yes,0.0
+INC1531,2026-06-04 01:29:46,DDoS  ,High,China,IoT Devices,UDP,53,76183,8169054,1027,2.0,IDS,13.4,Yes,0.0
+INC1532,2026-06-04 02:04:12,Phishing,Medium,USA,Email Server,HTTPS,443,90,62106,30,2.0,Manual Review,62.2,No,6.5
+INC1533,2026-06-04 14:27:59,Phishing,Medium,India,Email Server,HTTPS,443,27,17389,6,4.0,Manual Review,49.0,Yes,0.0
+INC1534,2026-06-04 20:07:27,DDOS ,Medium,China,Web Server,TCP,1433,75174,6347941,2468,1.0,IDS,21.6,Yes,0.0
+INC1535,2026-06-05 01:00:49,DDoS,High,USA,Application Server,UDP,123,31105,3133205,2890,0.0,Firewall,9.1,Yes,0.0
+INC1536,2026-06-05 08:07:13,Ransomware,Critical,North Korea,Application Server,TCP,1433,6975,6691134,921,2.0,Antivirus,21.6,No,296.45
+INC1537,2026-06-05 19:28:42,Phishing,Medium,Nigeria,Employee Workstation,SMTP,25,109,75399,15,2.0,Anomaly Detection (ML),4.2,Yes,0.0
+INC1538,2026-06-06 00:19:56,Brute Force,Medium,USA,Employee Workstation,TCP,8080,2755,334781,457,124.0,Anomaly Detection (ML),2.9,No,5.88
+INC1539,2026-06-06 04:05:31,Brute Force,High,North Korea,VPN Gateway,SSH,22,3160,361549,199,132.0,Firewall,2.4,Yes,0.0
+INC1540,2026-06-06 20:33:01,DDoS,Medium,Russia,Web Server,UDP,123,86525,9641841,1484,1.0,Manual Review,58.1,Yes,0.0
+INC1541,2026-06-06 22:01:43,Brute Force,Low,Iran,VPN Gateway,SSH,22,4663,413153,776,121.0,IDS,10.6,No,88.9
+INC1542,2026-06-07 00:29:29,Brute Force,High,North Korea,Employee Workstation,SSH,22,5250,609664,474,137.0,SIEM,7.9,No,10.56
+INC1543,2026-06-07 01:49:33,DDoS,Low,Germany,Web Server,ICMP,0,32908,2730960,972,0.0,IDS,15.7,No,0.0
+INC1544,2026-06-07 04:15:36,Brute Force,High,India,VPN Gateway,SSH,22,3497,426294,734,99.0,IDS,10.9,Yes,0.0
+INC1545,2026-06-07 06:17:40,Brute Force,Medium,Vietnam,Application Server,SSH,22,3557,649009,447,126.0,SIEM,11.2,No,16.76
+INC1546,2026-06-07 21:53:45,DDoS,Medium,Germany,IoT Devices,TCP,3389,52939,5388922,1814,3.0,Firewall,,Yes,0.0
+INC1547,2026-06-08 00:16:07,DDoS,Critical,North Korea,IoT Devices,ICMP,0,73051,5763042,775,0.0,Anomaly Detection (ML),3.0,Yes,0.0
+INC1548,2026-06-08 09:31:07,Phishing,Low,USA,Email Server,SMTP,25,97,48464,13,0.0,Manual Review,82.5,Yes,0.0
+INC1549,2026-06-09 08:08:47,Phishing,Low,China,Employee Workstation,HTTPS,443,277,230033,17,0.0,Antivirus,11.8,Yes,0.0
+INC1550,2026-06-09 12:03:00,Phishing,Low,Germany,Employee Workstation,HTTPS,443,94,45900,25,1.0,IDS,17.4,No,18.85
+INC1551,2026-06-09 14:50:08,Malware,High,Russia,Employee Workstation,TCP,1433,8695,2994079,351,4.0,SIEM,5.3,No,125.64
+INC1552,2026-06-09 18:51:30,DDoS,High,Vietnam,VPN Gateway,UDP,161,20642,1647459,5636,2.0,Antivirus,16.5,Yes,0.0
+INC1553,2026-06-09 20:23:55,Malware,Medium,Iran,Employee Workstation,TCP,1433,2522,1479586,330,0.0,IDS,9.0,Yes,0.0
+INC1554,2026-06-09 22:25:57,DDoS,High,Vietnam,Web Server,TCP,1433,147344,10295139,876,3.0,Antivirus,8.1,Yes,0.0
+INC1555,2026-06-10 00:41:09,Brute Force,High,Russia,Application Server,SSH,22,1935,305049,1171,136.0,,15.6,Yes,0.0
+INC1556,2026-06-10 10:58:38,Phishing,High,Nigeria,Employee Workstation,HTTPS,443,59,31939,17,0.0,SIEM,8.2,Yes,0.0
+INC1557,2026-06-10 12:03:35,Phishing,High,Iran,Email Server,SMTP,25,72,52098,4,4.0,Anomaly Detection (ML),,Yes,0.0
+INC1558,2026-06-10 22:39:46,DDoS,High,North Korea,Web Server,UDP,123,69368,7252230,582,2.0,Manual Review,32.7,No,0.0
+INC1559,2026-06-10 22:45:40,DDoS,High,India,IoT Devices,HTTP,80,107936,10326366,1261,1.0,Anomaly Detection (ML),3.7,Yes,0.0
+INC1560,2026-06-11 12:46:26,DDoS,High,Russia,Web Server,TCP,1433,82431,7925666,3058,2.0,Firewall,16.4,Yes,0.0
+INC1561,2026-06-11 18:03:03,DDoS,High,Russia,Email Server,UDP,161,64658,7531807,2606,0.0,Manual Review,174.1,Yes,0.0
+INC1562,2026-06-11 23:33:44,Malware,Medium,Brazil,Database Server,HTTPS,443,3008,2024938,212,0.0,IDS,,Yes,0.0
+INC1563,2026-06-12 04:34:52,Malware,Critical,Vietnam,Application Server,HTTP,80,4183,2140527,359,1.0,SIEM,2.5,Yes,0.0
+INC1564,2026-06-12 12:36:09,phishing,Medium,Nigeria,Email Server,SMTP,25,45,24936,11,2.0,Firewall,17.1,Yes,0.0
+INC1565,2026-06-12 19:45:51,SQL Injection,Medium,Iran,Database Server,HTTPS,443,398,416141,90,2.0,Antivirus,21.7,Yes,0.0
+INC1566,2026-06-13 01:25:28,Zero-Day Exploit,High,USA,Database Server,HTTPS,443,1374,1305571,361,3.0,Manual Review,38.1,Yes,0.0
+INC1567,2026-06-13 01:48:27,Brute Force,Medium,India,VPN Gateway,SSH,22,748,79728,362,142.0,IDS,14.2,Yes,0.0
+INC1568,2026-06-13 18:59:25,Malware,High,Germany,Email Server,HTTP,80,3130,1658437,237,1.0,IDS,3.3,No,10.42
+INC1569,2026-06-14 00:07:20,Zero-Day Exploit,Critical,Russia,Web Server,UDP,1900,1615,903431,109,2.0,Antivirus,3.9,No,211.5
+INC1570,2026-06-14 03:00:49,Brute Force,Low,India,VPN Gateway,SSH,22,1224,159863,470,126.0,Manual Review,30.0,No,53.75
+INC1571,2026-06-14 06:33:30,SQL Injection,Medium,,Database Server,HTTPS,443,1029,1151199,80,2.0,Firewall,16.4,Yes,0.0
+INC1572,2026-06-14 07:42:05,Brute Force,Critical,Vietnam,VPN Gateway,TCP,1433,2160,403527,765,111.0,Anomaly Detection (ML),1.7,Yes,0.0
+INC1573,2026-06-14 09:32:04,Ransomware,Critical,North Korea,Employee Workstation,TCP,1433,3339,4828273,476,0.0,Manual Review,47.7,No,3500.07
+INC1574,2026-06-14 11:17:02,Phishing,Medium,Iran,Employee Workstation,HTTP,80,118,51093,33,1.0,Antivirus,21.1,Yes,0.0
+INC1575,2026-06-14 13:20:19,Man-in-the-Middle,Medium,Brazil,IoT Devices,HTTPS,443,9154,3041831,612,2.0,Firewall,4.0,Yes,0.0
+INC1576,2026-06-14 18:38:44,DDoS,High,China,Web Server,HTTP,80,47350,4586107,4730,3.0,IDS,9.7,Yes,0.0
+INC1577,2026-06-15 00:38:28,DDoS,Medium,Russia,VPN Gateway,ICMP,0,112671,11626562,848,1.0,IDS,21.1,Yes,0.0
+INC1578,2026-06-15 01:11:24,Man-in-the-Middle,High,Russia,Email Server,HTTP,80,2453,1711730,691,4.0,Antivirus,6.9,Yes,0.0
+INC1579,2026-06-15 01:23:30,Brute Force,Medium,North Korea,IoT Devices,SSH,22,9541,1335257,445,132.0,Antivirus,29.6,Yes,0.0
+INC1580,2026-06-15 03:54:56,Ransomware,High,North Korea,Database Server,TCP,445,5103,4806275,2020,4.0,Antivirus,16.8,No,655.88
+INC1581,2026-06-15 06:11:55,SQL Injection,Critical,North Korea,Database Server,HTTPS,443,1901,1356903,50,2.0,Anomaly Detection (ML),3.9,Yes,0.0
+INC1582,2026-06-15 07:22:30,Malware,Medium,China,Employee Workstation,HTTPS,443,15077,8373843,245,0.0,Anomaly Detection (ML),6.6,Yes,0.0
+INC1583,2026-06-15 07:40:08,Malware,Low,North Korea,IoT Devices,HTTP,80,3381,2343230,258,3.0,Anomaly Detection (ML),3.6,Yes,0.0
+INC1584,2026-06-15 15:16:11,Phishing,Low,Iran,Email Server,HTTPS,443,75,52257,17,1.0,SIEM,9.0,No,10.3
+INC1585,2026-06-15 19:31:52,Phishing,Medium,India,Employee Workstation,SMTP,25,161,88248,8,0.0,SIEM,17.7,Yes,0.0
+INC1586,2026-06-15 21:58:01,DDoS,Low,,Database Server,HTTP,80,101337,12012030,1720,4.0,Antivirus,9.1,Yes,0.0
+INC1587,2026-06-16 01:25:32,Ransomware,Critical,China,Database Server,HTTPS,443,10284,11678413,1211,3.0,IDS,9.1,Yes,0.0
+INC1588,2026-06-16 08:56:06,Phishing,Medium,USA,Employee Workstation,SMTP,25,160,83859,37,2.0,Antivirus,8.0,Yes,0.0
+INC1589,2026-06-16 10:46:12,Phishing,High,Russia,Email Server,SMTP,25,30,16899,71,0.0,SIEM,7.4,No,29.39
+INC1590,2026-06-17 14:32:08,Phishing,Low,USA,Employee Workstation,SMTP,25,66,33298,12,2.0,Manual Review,110.6,Yes,0.0
+INC1591,2026-06-17 16:52:28, SQL Injection,High,China,Database Server,HTTPS,443,559,456069,37,2.0,SIEM,9.5,Yes,0.0
+INC1592,2026-06-17 22:22:44,SQL Injection,High,Nigeria,Web Server,TCP,1433,2354,3010987,69,0.0,IDS,13.4,Yes,0.0
+INC1593,2026-06-18 06:20:04,Brute Force,Medium,Germany,Employee Workstation,SSH,22,2322,305309,532,122.0,IDS,8.3,Yes,0.0
+INC1594,2026-06-18 11:46:13, Phishing,Low,Brazil,Email Server,SMTP,25,53,30143,12,1.0,IDS,21.4,Yes,0.0
+INC1595,2026-06-18 12:44:00,Phishing,Medium,USA,Email Server,SMTP,25,62,49980,14,2.0,Antivirus,20.6,Yes,0.0
+INC1596,2026-06-18 17:06:33,Phishing,Low,Nigeria,Employee Workstation,SMTP,25,45,36766,11,0.0,SIEM,5.2,No,5.72
+INC1597,2026-06-18 17:21:48,MALWARE ,Low,Brazil,Cloud Storage,HTTPS,443,7203,2773242,88,1.0,IDS,11.4,Yes,0.0
+INC1598,2026-06-18 18:44:59,Malware,High,,Employee Workstation,TCP,445,3344,1659904,181,2.0,Firewall,12.4,No,73.39
+INC1599,2026-06-18 20:45:46,DDoS,Low,Russia,Web Server,TCP,1433,57065,4305452,3133,2.0,Anomaly Detection (ML),2.7,Yes,0.0
+INC1600,2026-06-18 21:56:05,DDoS,Low,Germany,Web Server,UDP,161,111903,12647466,746,2.0,Manual Review,40.7,No,0.0
+INC1601,2026-06-18 22:31:07,Brute Force,High,Russia,Database Server,HTTPS,443,3082,614763,255,138.0,Anomaly Detection (ML),5.6,Yes,0.0
+INC1602,2026-06-19 02:57:30,Ransomware,Critical,Russia,Employee Workstation,TCP,445,12096,12494690,806,5.0,Firewall,5.0,No,310.34
+INC1603,2026-06-19 14:27:09,Phishing,Low,China,Employee Workstation,HTTPS,443,146,98989,16,0.0,Anomaly Detection (ML),2.5,Yes,0.0
+INC1604,2026-06-19 15:33:28,Malware,High,China,Employee Workstation,TCP,445,796,540355,591,0.0,Firewall,9.1,Yes,0.0
+INC1605,2026-06-20 23:29:36,DDoS,Medium,Russia,Web Server,TCP,445,169802,17122515,2856,1.0,Firewall,7.1,Yes,0.0
+INC1606,2026-06-20 23:46:04,DDoS,High,North Korea,Web Server,TCP,1433,91477,7281838,990,1.0,Anomaly Detection (ML),1.8,Yes,0.0
+INC1607,2026-06-21 03:43:04,SQL Injection,Medium,Russia,Web Server,HTTPS,443,387,324124,59,0.0,IDS,5.9,Yes,0.0
+INC1608,2026-06-21 03:57:50,DDoS,High,Iran,Application Server,TCP,3389,49224,3601977,3935,1.0,IDS,,Yes,0.0
+INC1609,2026-06-21 04:32:00,Ransomware,High,Nigeria,Cloud Storage,HTTPS,443,3302,3147781,1019,7.0,Antivirus,30.1,Yes,0.0
+INC1610,2026-06-21 20:20:59,DDoS,Medium,China,Web Server,UDP,53,123178,7446065,1366,3.0,Antivirus,25.8,Yes,0.0
+INC1611,2026-06-21 23:50:11,DDoS,Critical,North Korea,Web Server,TCP,3389,176571,17680633,2368,2.0,SIEM,2.6,No,0.0
+INC1612,2026-06-22 03:05:16,Phishing,Low,Iran,Employee Workstation,HTTPS,443,156,103619,15,1.0,SIEM,6.9,Yes,0.0
+INC1613,2026-06-22 07:01:23,Malware,High,China,Web Server,TCP,8080,733,473051,859,2.0,Antivirus,9.7,Yes,0.0
+INC1614,2026-06-22 09:00:00,Man-in-the-Middle,Medium,Nigeria,VPN Gateway,TCP,445,3375,1607861,354,3.0,SIEM,9.4,Yes,0.0
+INC1615,2026-06-22 11:33:29,Phishing,Low,Nigeria,Email Server,SMTP,25,225,124637,67,1.0,IDS,10.5,Yes,0.0
+INC1616,2026-06-22 16:38:47,Man-in-the-Middle,Critical,China,IoT Devices,HTTPS,443,656,318741,289,2.0,IDS,6.2,No,128.26
+INC1617,2026-06-23 01:12:41,Malware,Medium,Russia,Cloud Storage,HTTP,80,589,222262,613,1.0,Anomaly Detection (ML),16.6,Yes,0.0
+INC1618,2026-06-23 07:21:30,Malware,High,,Web Server,HTTP,80,3569,1250138,580,1.0,Anomaly Detection (ML),7.8,Yes,0.0
+INC1619,2026-06-23 22:45:20,DDoS,High,Russia,Database Server,TCP,3389,37949,2900671,1446,2.0,Antivirus,13.2,No,0.0
+INC1620,2026-06-24 01:13:05,Brute Force,Medium,North Korea,VPN Gateway,HTTPS,443,2480,434073,523,125.0,Firewall,6.0,No,10.82
+INC1620,2026-06-24 01:13:05,Brute Force,Medium,North Korea,VPN Gateway,HTTPS,443,2480,434073,523,125.0,Firewall,6.0,No,10.82
+INC1621,2026-06-25 04:00:27,Malware,High,Brazil,Database Server,HTTPS,443,963,683660,228,1.0,Firewall,7.1,Yes,0.0
+INC1622,2026-06-25 09:12:16,Phishing,Medium,Nigeria,Employee Workstation,SMTP,25,97,69722,11,0.0,IDS,24.0,No,35.36
+INC1623,2026-06-25 14:00:51,Man-in-the-Middle,Medium,Iran,Employee Workstation,TCP,3389,602,393474,214,0.0,Manual Review,135.4,No,31.16
+INC1624,2026-06-25 18:43:42,Man-in-the-Middle,Medium,Vietnam,Email Server,HTTP,80,8377,4904518,192,2.0,Antivirus,10.7,Yes,0.0
+INC1625,2026-06-26 02:04:43,Zero-Day Exploit,High,Russia,Web Server,HTTPS,443,912,1116656,222,1.0,Anomaly Detection (ML),3.3,No,131.21
+INC1626,2026-06-26 03:22:30,Zero-Day Exploit,Critical,Germany,Database Server,HTTP,80,738,881475,75,3.0,Firewall,3.0,No,199.42
+INC1627,2026-06-26 09:49:57,Phishing,Medium,China,Cloud Storage,SMTP,25,94,60333,36,1.0,Firewall,7.5,Yes,0.0
+INC1628,2026-06-26 11:14:49,Phishing,Low,Russia,Email Server,HTTP,80,184,137957,16,2.0,Firewall,19.0,Yes,0.0
+INC1629,2026-06-26 11:39:33,Phishing,Medium,Russia,Employee Workstation,SMTP,25,88,81516,21,2.0,SIEM,4.3,No,12.76
+INC1630,2026-06-26 15:22:07,Malware,High,China,Web Server,HTTPS,443,2417,1979984,222,1.0,Anomaly Detection (ML),2.1,Yes,0.0
+INC1631,2026-06-26 15:24:51,Malware,Medium,Russia,Employee Workstation,UDP,53,3649,1494985,99,2.0,SIEM,2.7,Yes,0.0
+INC1632,2026-06-26 15:39:49,Malware,Medium,China,Cloud Storage,HTTPS,443,764,345403,550,2.0,SIEM,4.9,Yes,0.0
+INC1633,2026-06-26 15:50:03,Phishing,Low,Brazil,Employee Workstation,SMTP,25,26,12827,37,0.0,SIEM,9.2,Yes,0.0
+INC1634,2026-06-27 00:20:16,Ransomware,High,Russia,Database Server,TCP,3389,7429,8984730,578,2.0,Anomaly Detection (ML),4.0,Yes,0.0
+INC1635,2026-06-27 03:05:34,DDoS,Critical,Iran,Database Server,TCP,445,80364,5303760,2360,2.0,,8.7,Yes,0.0
+INC1636,2026-06-28 01:14:18,Zero-Day Exploit,Critical,China,VPN Gateway,HTTPS,443,827,898072,111,1.0,Firewall,5.9,No,439.68
+INC1637,2026-06-28 06:52:45,DDoS,High,China,Web Server,UDP,161,197102,21385534,1787,0.0,IDS,4.4,Yes,0.0
+INC1638,2026-06-28 14:37:14,DDoS,Critical,Russia,Application Server,HTTPS,443,293885,27515702,1579,1.0,Manual Review,84.0,No,0.0
+INC1639,2026-06-29 06:59:18,Man-in-the-Middle,Medium,India,IoT Devices,UDP,1900,1098,566571,463,2.0,Anomaly Detection (ML),10.5,Yes,0.0
+INC1640,2026-06-29 08:04:43,Phishing,Low,Nigeria,Employee Workstation,SMTP,25,182,150208,24,,IDS,18.6,No,11.93
+INC1641,2026-06-29 09:04:24,Phishing,Medium,Nigeria,Email Server,SMTP,25,51,46267,29,4.0,Anomaly Detection (ML),,No,76.41
+INC1642,2026-06-29 18:32:22,DDoS,High,Russia,Application Server,UDP,53,49595,4539869,1006,2.0,IDS,6.2,Yes,0.0
+INC1643,2026-06-29 19:56:44,Zero-Day Exploit,Critical,USA,Web Server,TCP,445,614,809502,134,3.0,Firewall,3.3,Yes,0.0
+INC1644,2026-06-29 22:23:16,Man-in-the-Middle,Low,China,Employee Workstation,HTTP,80,3601,2190765,407,2.0,Firewall,9.0,Yes,0.0
+INC1645,2026-06-30 01:30:37,Brute Force,Medium,China,VPN Gateway,SSH,22,1455,231126,415,147.0,Firewall,10.2,No,5.91
+INC1646,2026-06-30 14:30:50,Phishing,Low,Russia,Employee Workstation,SMTP,25,133,111918,25,2.0,Firewall,8.2,No,7.5
+INC1647,2026-06-30 14:39:40,Malware,Critical,India,Employee Workstation,HTTPS,443,1309,947210,266,5.0,Manual Review,117.2,No,56.81
+INC1648,2026-06-30 15:01:51,Phishing,Low,China,Employee Workstation,HTTPS,443,43,21912,35,2.0,IDS,17.8,No,97.0
+INC1649,2026-06-30 17:34:39,SQL Injection,High,Russia,Database Server,HTTPS,443,1290,1155154,86,2.0,SIEM,4.8,Yes,0.0
+INC1650,2026-07-01 00:55:08,Brute Force,High,Vietnam,VPN Gateway,SSH,22,1521,302118,829,136.0,Firewall,6.3,Yes,0.0
+INC1651,2026-07-01 02:20:13,Brute Force,High,China,VPN Gateway,SSH,22,2407,298136,552,124.0,SIEM,4.8,No,14.29
+INC1652,2026-07-01 05:22:49,Brute Force,Medium,Russia,VPN Gateway,SSH,22,6461,1112364,248,126.0,Antivirus,14.6,Yes,0.0
+INC1653,2026-07-01 08:13:37,Brute Force,Medium,Brazil,Employee Workstation,SSH,22,1548,139004,260,144.0,Firewall,3.5,No,38.77
+INC1654,2026-07-01 08:18:36,Man-in-the-Middle,Low,China,Web Server,TCP,445,10645,5425562,103,,Firewall,15.1,Yes,0.0
+INC1655,2026-07-01 11:56:40,Phishing,Medium,USA,Employee Workstation,HTTPS,443,61,35419,5,0.0,IDS,7.1,Yes,0.0
+INC1656,2026-07-01 14:57:29,Phishing,Low,Russia,Employee Workstation,HTTPS,443,57,27290,15,2.0,Manual Review,67.9,No,37.24
+INC1657,2026-07-01 15:47:29,Phishing,Low,Brazil,Employee Workstation,SMTP,25,38,18410,22,1.0,Anomaly Detection (ML),5.5,No,21.11
+INC1657,2026-07-01 15:47:29,Phishing,Low,Brazil,Employee Workstation,SMTP,25,38,18410,22,1.0,Anomaly Detection (ML),5.5,No,21.11
+INC1658,2026-07-01 17:21:10,DDoS,Critical,Russia,VPN Gateway,ICMP,0,58699,4622748,2104,1.0,Firewall,5.1,Yes,0.0
+INC1659,2026-07-02 01:57:32,Zero-Day Exploit,Critical,Vietnam,Cloud Storage,TCP,8080,1981,1350852,84,2.0,Antivirus,5.1,No,649.18
+INC1660,2026-07-02 17:04:22,Phishing,Medium,Vietnam,Email Server,SMTP,25,18,13513,14,2.0,Firewall,25.5,Yes,0.0
+INC1661,2026-07-02 19:35:55,Man-in-the-Middle,Critical,Brazil,IoT Devices,HTTP,80,2463,1165658,569,0.0,Manual Review,25.5,No,83.77
+INC1662,2026-07-02 22:32:29,Zero-Day Exploit,Critical,Vietnam,Cloud Storage,TCP,3389,764,666637,246,2.0,SIEM,0.8,No,205.25
+INC1663,2026-07-03 03:08:26,Brute Force,Medium,Russia,Database Server,SSH,22,2887,442301,488,122.0,Firewall,16.4,No,39.11
+INC1664,2026-07-03 12:50:34,Malware,Low,Vietnam,Web Server,HTTPS,443,1390,773614,153,1.0,Anomaly Detection (ML),6.4,Yes,0.0
+INC1665,2026-07-03 14:08:25,Phishing,Medium,India,Employee Workstation,SMTP,25,137,69017,44,0.0,SIEM,9.8,Yes,0.0
+INC1666,2026-07-03 15:05:54,DDoS,Medium,USA,Cloud Storage,HTTP,80,21033,2631803,2098,1.0,Manual Review,65.7,Yes,0.0
+INC1667,2026-07-03 16:59:09,Phishing,Medium,India,Email Server,SMTP,25,72,61391,9,0.0,Anomaly Detection (ML),7.8,Yes,0.0
+INC1668,2026-07-03 18:19:29,DDoS,High,India,Web Server,UDP,53,17028,1468694,4000,2.0,Manual Review,91.3,Yes,0.0
+INC1669,2026-07-03 21:13:29,DDoS,High,Nigeria,Web Server,UDP,123,85902,8418448,5299,0.0,SIEM,3.6,No,0.0
+INC1670,2026-07-04 05:01:56,SQL Injection,High,India,Database Server,HTTPS,443,633,465625,111,2.0,Antivirus,16.2,Yes,0.0
+INC1670,2026-07-04 05:01:56,SQL Injection,High,India,Database Server,HTTPS,443,633,465625,111,2.0,Antivirus,16.2,Yes,0.0
+INC1671,2026-07-04 16:57:56,Malware  ,High,Iran,Cloud Storage,TCP,3389,2712,2184097,143,4.0,SIEM,6.8,Yes,0.0
+INC1672,2026-07-05 18:57:01,Zero-Day Exploit,Critical,Russia,Database Server,TCP,1433,1668,2074630,75,1.0,SIEM,3.5,No,321.79
+INC1673,2026-07-07 13:48:30,Malware,High,China,Employee Workstation,TCP,8080,3998,3149980,196,3.0,Firewall,9.0,No,61.01
+INC1674,2026-07-07 18:51:41,ddos,Critical,Russia,Application Server,TCP,445,83595,9248461,647,3.0,SIEM,2.2,Yes,0.0
+INC1675,2026-07-08 02:09:05,DDoS,High,Germany,Web Server,UDP,161,66212,4746450,2256,2.0,SIEM,2.7,Yes,0.0
+INC1676,2026-07-08 02:38:08,Brute Force,High,USA,Employee Workstation,SSH,22,7330,1168422,701,130.0,Anomaly Detection (ML),4.3,No,14.68
+INC1677,2026-07-08 08:00:48,Phishing,High,Russia,Employee Workstation,SMTP,25,78,46801,22,1.0,Anomaly Detection (ML),3.1,No,19.88
+INC1678,2026-07-08 12:36:14,Malware,Medium,Russia,Employee Workstation,HTTPS,443,1237,381512,133,2.0,SIEM,16.3,Yes,0.0
+INC1679,2026-07-08 22:58:16,Zero-Day Exploit,Critical,Russia,Application Server,HTTPS,443,1285,1181169,109,1.0,IDS,3.7,Yes,0.0
+INC1680,2026-07-09 01:45:10,DDoS,High,Russia,Web Server,TCP,8080,60950,4638813,1004,2.0,Anomaly Detection (ML),5.2,Yes,0.0
+INC1681,2026-07-09 13:19:23,Man-in-the-Middle,High,China,Cloud Storage,UDP,53,1247,824035,550,2.0,Antivirus,7.8,No,29.19
+INC1682,2026-07-09 16:00:26,Phishing,High,Nigeria,Employee Workstation,HTTPS,443,78,44760,14,6.0,Antivirus,5.0,Yes,0.0
+INC1683,2026-07-09 18:11:14,Man-in-the-Middle,Medium,China,Employee Workstation,UDP,123,1968,870989,536,1.0,Antivirus,19.4,No,105.52
+INC1684,2026-07-10 04:09:23,Ransomware,Medium,Iran,Database Server,TCP,3389,11236,12774765,1017,1.0,Firewall,18.8,Yes,0.0
+INC1685,2026-07-10 04:22:54,Brute Force,High,USA,VPN Gateway,SSH,22,669,85382,520,136.0,SIEM,22.1,Yes,0.0
+INC1686,2026-07-10 04:32:19,Malware,High,Russia,Email Server,TCP,3389,2124,711362,307,2.0,IDS,8.9,Yes,0.0
+INC1687,2026-07-10 07:20:10,Brute Force,Medium,Russia,Database Server,SSH,22,1969,324460,284,145.0,Antivirus,27.4,Yes,0.0
+INC1688,2026-07-10 10:56:11,Phishing,Low,Nigeria,Email Server,HTTP,80,70,39262,17,1.0,SIEM,5.8,No,42.02
+INC1689,2026-07-10 17:27:46,Phishing,High,India,Email Server,HTTPS,443,49,30172,43,3.0,SIEM,6.5,Yes,0.0
+INC1690,2026-07-10 22:24:37,Malware,Low,India,Database Server,TCP,8080,1984,733233,465,2.0,Anomaly Detection (ML),6.5,Yes,0.0
+INC1691,2026-07-11 02:09:53,Zero-Day Exploit,Critical,Iran,VPN Gateway,TCP,3389,404,384401,133,0.0,Manual Review,32.8,No,600.25
+INC1692,2026-07-11 10:45:28,Phishing,Low,USA,Cloud Storage,SMTP,25,51,31914,21,1.0,Firewall,9.7,Yes,0.0
+INC1693,2026-07-11 22:06:39,Zero-Day Exploit,High,Brazil,Web Server,TCP,8080,1959,2498699,143,2.0,SIEM,6.5,Yes,0.0
+INC1694,2026-07-11 22:38:17,DDoS,Medium,Iran,Application Server,HTTP,80,75011,8502663,1553,,Firewall,8.8,No,0.0
+INC1695,2026-07-12 00:32:22,Zero-Day Exploit,High,Iran,Database Server,HTTP,80,627,473550,101,0.0,Anomaly Detection (ML),4.6,No,443.22
+INC1696,2026-07-12 00:57:25,Brute Force,High,China,VPN Gateway,TCP,8080,10993,1192237,525,132.0,Firewall,10.0,Yes,0.0
+INC1697,2026-07-12 10:47:47,DDoS,Critical,USA,Application Server,UDP,161,87779,8496659,3367,2.0,Manual Review,33.6,Yes,0.0
+INC1698,2026-07-12 12:30:11,Phishing,Low,Brazil,Email Server,HTTPS,443,69,52144,15,2.0,Firewall,4.2,Yes,0.0
+INC1699,2026-07-12 21:33:33,DDoS,Medium,Nigeria,Web Server,UDP,53,66654,8254219,7808,0.0,Antivirus,13.1,Yes,0.0
+INC1700,2026-07-12 23:15:14,Malware,Low,China,Cloud Storage,HTTP,80,771,439437,166,1.0,,17.4,Yes,0.0
+INC1701,2026-07-13 02:41:53,Brute Force,Low,Vietnam,VPN Gateway,TCP,8080,1526,160012,1749,116.0,Firewall,11.5,Yes,0.0
+INC1702,2026-07-13 05:00:07,Brute Force,High,Brazil,VPN Gateway,SSH,22,4570,855541,372,114.0,Manual Review,62.4,Yes,0.0
+INC1703,2026-07-13 07:45:44,DDoS,Critical,Brazil,Web Server,UDP,53,54540,5494934,3243,1.0,Antivirus,11.8,No,0.0
+INC1704,2026-07-13 08:46:20,DDoS,Low,Germany,VPN Gateway,UDP,1900,44851,3578889,651,1.0,SIEM,6.6,Yes,0.0
+INC1705,2026-07-13 20:09:51,DDoS,High,,Web Server,UDP,161,691164,56060169,974,1.0,Anomaly Detection (ML),4.2,Yes,0.0
+INC1706,2026-07-13 21:43:20,SQL Injection,Critical,Russia,Database Server,HTTP,80,557,457773,22,1.0,Firewall,22.1,Yes,0.0
+INC1707,2026-07-14 04:16:49,Brute Force,Critical,Russia,VPN Gateway,SSH,22,3865,736743,251,145.0,Manual Review,55.5,No,7.32
+INC1708,2026-07-14 04:22:57,Brute Force,High,,Application Server,TCP,445,5936,752967,517,148.0,SIEM,4.8,Yes,0.0
+INC1709,2026-07-14 05:13:08,PHISHING ,Low,Nigeria,Email Server,SMTP,25,192,141055,19,0.0,SIEM,23.3,No,12.39
+INC1710,2026-07-14 05:35:52,Malware,High,Brazil,Employee Workstation,HTTPS,443,2988,2782242,189,3.0,SIEM,7.4,Yes,0.0
+INC1711,2026-07-14 10:55:47,Phishing,High,Nigeria,Email Server,HTTPS,443,18,7442,45,1.0,Manual Review,115.3,No,10.5
+INC1712,2026-07-14 11:30:29,Man-in-the-Middle,Critical,China,Email Server,TCP,445,1954,692418,395,4.0,SIEM,4.1,Yes,0.0
+INC1713,2026-07-14 12:11:21,Malware,Critical,China,Web Server,UDP,123,1090,702649,702,1.0,Firewall,3.3,Yes,0.0
+INC1714,2026-07-14 15:29:15,Phishing,Low,Brazil,Employee Workstation,SMTP,25,37,23826,35,2.0,Firewall,2.0,Yes,0.0
+INC1715,2026-07-14 15:46:08,Phishing,Critical,China,Email Server,HTTPS,443,70,26531,8,2.0,Antivirus,32.8,Yes,0.0
+INC1716,2026-07-14 16:26:38,malware,Medium,Russia,Employee Workstation,TCP,1433,1376,714305,279,1.0,Firewall,3.4,No,102.7
+INC1717,2026-07-14 17:32:36,DDoS,High,China,Application Server,TCP,8080,32311,3168132,1477,1.0,Firewall,27.3,Yes,0.0
+INC1718,2026-07-14 20:41:50,Malware,High,China,Employee Workstation,TCP,8080,728,424845,306,1.0,Firewall,8.2,No,96.82
+INC1719,2026-07-14 22:01:11,Man-in-the-Middle,High,Russia,VPN Gateway,HTTPS,443,6313,3735742,274,0.0,IDS,5.3,No,73.83
+INC1720,2026-07-14 22:14:09,DDoS,Critical,North Korea,Database Server,TCP,1433,71272,5253650,1281,4.0,Firewall,2.6,No,0.0
+INC1721,2026-07-15 01:15:18,DDoS,High,Nigeria,Web Server,UDP,161,67063,7633028,1561,4.0,IDS,6.4,Yes,0.0
+INC1722,2026-07-15 10:00:14,Malware,Medium,Germany,Employee Workstation,HTTPS,443,719,568279,114,1.0,Firewall,9.1,No,20.4
+INC1723,2026-07-15 18:44:03,SQL Injection,Medium,Nigeria,Application Server,HTTP,80,1404,1450662,50,0.0,Anomaly Detection (ML),2.8,Yes,0.0
+INC1724,2026-07-15 19:51:52,DDoS,Critical,Russia,Database Server,UDP,53,15840,1178061,2752,0.0,Manual Review,24.7,No,0.0
+INC1725,2026-07-15 22:17:24,DDoS,High,,Application Server,TCP,3389,17810,1209138,1012,2.0,IDS,7.9,Yes,0.0
+INC1726,2026-07-16 04:26:17,Brute Force,Critical,USA,VPN Gateway,SSH,22,1308,222417,381,135.0,SIEM,5.6,Yes,0.0
+INC1727,2026-07-16 08:37:57,Man-in-the-Middle,High,Russia,VPN Gateway,UDP,53,1882,828904,182,3.0,SIEM,2.9,Yes,0.0
+INC1728,2026-07-16 08:46:31,Malware,High,Germany,Employee Workstation,HTTPS,443,1268,452896,124,2.0,Firewall,7.9,No,224.38
+INC1729,2026-07-16 16:27:22,Phishing,Low,,Employee Workstation,SMTP,25,177,116004,13,3.0,Anomaly Detection (ML),7.0,Yes,0.0
+INC1730,2026-07-17 04:24:14,ransomware,Critical,China,Database Server,TCP,1433,10074,12006100,697,6.0,SIEM,2.8,Yes,0.0
+INC1731,2026-07-17 10:56:48,Man-in-the-Middle,Medium,Iran,VPN Gateway,UDP,161,3838,2203164,852,1.0,Firewall,21.8,Yes,0.0
+INC1732,2026-07-17 14:01:22,Phishing,Medium,USA,Email Server,HTTPS,443,51,28871,20,2.0,Firewall,8.8,No,37.54
+INC1733,2026-07-17 22:23:47,DDoS,High,North Korea,Web Server,HTTP,80,26192,2814637,533,0.0,IDS,21.3,Yes,0.0
+INC1734,2026-07-18 04:29:53,Brute Force,Medium,Russia,VPN Gateway,SSH,22,5696,633301,644,141.0,IDS,11.0,Yes,0.0
+INC1735,2026-07-18 14:30:15,Phishing,Low,India,Employee Workstation,HTTP,80,41,22399,32,3.0,Anomaly Detection (ML),5.8,Yes,0.0
+INC1736,2026-07-18 17:27:21,SQL Injection,High,China,Web Server,HTTPS,443,966,875442,38,1.0,Anomaly Detection (ML),3.9,Yes,0.0
+INC1737,2026-07-18 23:52:37,DDoS,High,Vietnam,VPN Gateway,HTTP,80,53827,5800942,4233,2.0,Firewall,7.6,No,0.0
+INC1738,2026-07-19 00:22:46,Ransomware,Critical,Iran,Employee Workstation,TCP,8080,3017,3101017,378,6.0,IDS,,No,525.28
+INC1739,2026-07-19 03:35:52,Ransomware,High,China,Database Server,SSH,22,11543,15228903,426,3.0,Antivirus,15.5,Yes,0.0
+INC1740,2026-07-19 07:23:36,DDoS,High,Vietnam,Application Server,ICMP,0,162079,17106892,3102,0.0,SIEM,7.0,Yes,0.0
+INC1740,2026-07-19 07:23:36,DDoS,High,Vietnam,Application Server,ICMP,0,162079,17106892,3102,0.0,SIEM,7.0,Yes,0.0
+INC1741,2026-07-19 19:20:10,Man-in-the-Middle,Critical,India,Employee Workstation,UDP,53,2413,885103,516,4.0,IDS,6.5,Yes,0.0
+INC1742,2026-07-19 20:48:53,DDoS,High,Russia,Web Server,UDP,53,323057,25619507,1178,0.0,IDS,11.4,Yes,0.0
+INC1743,2026-07-19 23:35:06,Ransomware,Critical,North Korea,Employee Workstation,HTTP,80,9817,11838182,601,5.0,Antivirus,28.3,No,860.55
+INC1744,2026-07-20 00:59:18,DDoS,Medium,Russia,Application Server,ICMP,0,41575,3870974,4366,1.0,SIEM,10.9,No,0.0
+INC1745,2026-07-20 02:24:08,Brute Force,Low,,Employee Workstation,SSH,22,2548,466713,524,130.0,Anomaly Detection (ML),3.7,Yes,0.0
+INC1746,2026-07-20 02:28:06,Ransomware,High,USA,Cloud Storage,SSH,22,6053,6343993,1006,6.0,IDS,12.7,Yes,0.0
+INC1747,2026-07-20 03:16:38,Brute Force,Medium,Nigeria,VPN Gateway,SSH,22,3478,384271,333,143.0,Antivirus,20.7,Yes,0.0
+INC1748,2026-07-20 06:23:37,Brute Force,Medium,Brazil,VPN Gateway,SSH,22,1659,345252,786,130.0,Manual Review,38.4,No,45.35
+INC1749,2026-07-20 09:19:05,SQL Injection,High,Germany,Web Server,HTTP,80,829,404055,238,1.0,IDS,,Yes,0.0
+INC1750,2026-07-20 11:26:23,Phishing,Low,China,Employee Workstation,SMTP,25,59,44420,26,3.0,IDS,35.1,Yes,0.0
+INC1751,2026-07-20 13:54:54,Malware,Critical,Russia,Application Server,HTTPS,443,1946,979735,719,1.0,SIEM,2.8,No,11.31
+INC1752,2026-07-20 15:08:33,SQL Injection,High,Iran,Database Server,HTTP,80,695,631396,154,1.0,Anomaly Detection (ML),3.8,Yes,0.0
+INC1753,2026-07-20 23:44:55,Brute Force,Low,India,Database Server,SSH,22,3547,484787,374,125.0,IDS,20.6,Yes,0.0
+INC1754,2026-07-21 03:08:33,SQL Injection,High,China,Application Server,HTTPS,443,2134,1823972,26,3.0,SIEM,6.6,No,441.89
+INC1755,2026-07-21 05:07:09,Phishing,Medium,Nigeria,Employee Workstation,SMTP,25,135,103695,17,3.0,Firewall,8.1,No,10.44
+INC1756,2026-07-21 09:54:40,Phishing,Medium,USA,Employee Workstation,SMTP,25,155,98377,10,0.0,IDS,10.5,No,41.34
+INC1757,2026-07-21 10:35:19,Phishing,Medium,Russia,Employee Workstation,SMTP,25,53,37704,17,1.0,Firewall,14.6,Yes,0.0
+INC1758,2026-07-21 21:20:27,Ransomware,Critical,North Korea,Cloud Storage,TCP,445,3457,3208938,973,4.0,Anomaly Detection (ML),2.6,Yes,0.0
+INC1759,2026-07-21 22:46:40,DDoS,High,Iran,Web Server,TCP,8080,56785,4727555,4147,0.0,Firewall,9.7,Yes,0.0
+INC1760,2026-07-22 04:52:54,Zero-Day Exploit,Critical,Brazil,VPN Gateway,HTTPS,443,1489,1251076,358,2.0,Manual Review,20.4,No,855.64
+INC1761,2026-07-22 05:57:29,Malware,Medium,China,Employee Workstation,TCP,3389,1131,831568,311,1.0,Anomaly Detection (ML),3.2,Yes,0.0
+INC1762,2026-07-22 08:24:09,Phishing,Low,Nigeria,Email Server,HTTPS,443,44,30022,30,6.0,IDS,59.1,Yes,0.0
+INC1763,2026-07-22 10:23:41,Phishing,Low,China,Employee Workstation,SMTP,25,187,136430,18,0.0,Anomaly Detection (ML),4.3,No,8.23
+INC1764,2026-07-22 10:48:54,DDoS,Medium,China,Email Server,UDP,123,152325,17616830,3689,1.0,Antivirus,10.7,No,0.0
+INC1765,2026-07-22 13:02:20,Phishing,Low,Germany,Employee Workstation,SMTP,25,70,32995,18,0.0,IDS,13.3,No,27.72
+INC1766,2026-07-23 02:31:14,Malware,High,China,Email Server,HTTPS,443,1547,1027380,239,1.0,Anomaly Detection (ML),2.6,Yes,0.0
+INC1767,2026-07-24 00:49:34,ZERO-DAY EXPLOIT ,High,Russia,VPN Gateway,TCP,3389,1076,872544,101,0.0,Antivirus,6.6,No,251.28
+INC1768,2026-07-24 02:42:24,Zero-Day Exploit,Critical,China,Database Server,UDP,123,370,237360,67,0.0,IDS,9.0,Yes,0.0
+INC1769,2026-07-24 07:18:45,Phishing,Medium,India,Employee Workstation,HTTPS,443,45,19469,26,2.0,Manual Review,31.4,No,124.33
+INC1770,2026-07-24 13:44:33,Phishing,High,USA,Email Server,SMTP,25,70,35282,21,0.0,SIEM,16.3,Yes,0.0
+INC1771,2026-07-24 19:18:18,DDoS,Critical,Nigeria,Application Server,HTTP,80,53514,4699092,1375,0.0,Antivirus,3.6,Yes,0.0
+INC1772,2026-07-24 21:52:18,Malware,High,China,Employee Workstation,HTTPS,443,4345,1628249,165,1.0,Firewall,6.0,No,106.73
+INC1773,2026-07-25 01:57:58,Brute Force,High,Vietnam,VPN Gateway,SSH,22,2206,418274,748,140.0,Anomaly Detection (ML),5.7,No,29.15
+INC1774,2026-07-25 02:01:01,Malware,Critical,Nigeria,Employee Workstation,TCP,445,1751,1070778,66,3.0,Manual Review,71.3,No,17.38
+INC1775,2026-07-25 02:13:10,Ransomware,Critical,North Korea,Employee Workstation,TCP,445,6762,8147898,2514,3.0,SIEM,2.4,Yes,0.0
+INC1776,2026-07-25 06:56:38,DDoS,High,Russia,IoT Devices,UDP,123,302246,23084921,1817,2.0,Manual Review,24.4,Yes,0.0
+INC1777,2026-07-25 17:07:13,DDoS,High,Nigeria,Application Server,HTTPS,443,50509,5104467,607,2.0,Manual Review,95.3,Yes,0.0
+INC1778,2026-07-25 17:31:28,SQL Injection,Medium,Germany,Database Server,HTTP,80,7099,4348602,64,2.0,SIEM,23.3,Yes,0.0
+INC1779,2026-07-26 01:38:10,zero-day exploit,Critical,Iran,IoT Devices,TCP,8080,1265,790898,87,0.0,Firewall,3.4,No,241.85
+INC1780,2026-07-26 02:34:25,DDoS,Medium,North Korea,IoT Devices,ICMP,0,24849,1433363,3765,1.0,IDS,19.2,Yes,0.0
+INC1781,2026-07-26 03:50:28,Brute Force,Low,Nigeria,VPN Gateway,SSH,22,18454,1873462,639,122.0,SIEM,8.7,No,63.07
+INC1782,2026-07-26 21:25:21,Zero-Day Exploit,High,China,Cloud Storage,TCP,445,875,830170,112,1.0,Manual Review,62.5,Yes,0.0
+INC1783,2026-07-27 02:27:35,Malware,Critical,India,Employee Workstation,TCP,3389,1785,1397478,105,0.0,SIEM,4.0,Yes,0.0
+INC1784,2026-07-27 13:52:59,Zero-Day Exploit,Critical,China,Database Server,HTTPS,443,706,411692,134,0.0,Antivirus,12.6,No,123.8
+INC1785,2026-07-27 14:32:13,Phishing,Medium,India,Employee Workstation,SMTP,25,60,30847,29,2.0,Manual Review,40.1,Yes,0.0
+INC1786,2026-07-27 15:01:10,Malware,High,Nigeria,Employee Workstation,HTTP,80,1671,688859,953,3.0,Firewall,3.4,Yes,0.0
+INC1787,2026-07-27 21:24:16,Zero-Day Exploit,Critical,India,Web Server,SSH,22,731,447183,148,0.0,,8.2,No,181.08
+INC1788,2026-07-27 21:27:00,Phishing,Medium,North Korea,Employee Workstation,HTTPS,443,7,5126,16,2.0,Anomaly Detection (ML),7.4,Yes,0.0
+INC1789,2026-07-28 03:32:48,Ransomware,High,India,Application Server,TCP,1433,18621,25264543,3735,10.0,IDS,,Yes,0.0
+INC1790,2026-07-28 13:36:43,Phishing,Low,China,Employee Workstation,HTTPS,443,109,44783,24,0.0,Anomaly Detection (ML),3.2,Yes,0.0
+INC1791,2026-07-28 15:24:35,Malware,High,Nigeria,Employee Workstation,HTTPS,443,1376,1244570,277,1.0,SIEM,3.4,Yes,0.0
+INC1792,2026-07-28 15:36:31,Phishing,Medium,Iran,Email Server,HTTPS,443,68,36063,34,1.0,Antivirus,29.4,No,34.66
+INC1793,2026-07-28 20:40:21,DDoS,Medium,North Korea,Application Server,UDP,161,38995,4118804,4770,2.0,SIEM,11.1,Yes,0.0
+INC1794,2026-07-29 11:38:41,Phishing,Medium,China,Email Server,SMTP,25,78,59612,19,0.0,Anomaly Detection (ML),1.1,Yes,0.0
+INC1795,2026-07-29 17:51:07,Phishing,Medium,Nigeria,Email Server,SMTP,25,74,46311,47,3.0,SIEM,14.4,Yes,0.0
+INC1796,2026-07-29 20:40:55,Brute Force  ,High,China,VPN Gateway,SSH,22,8137,1454033,1015,136.0,Anomaly Detection (ML),8.4,Yes,0.0
+INC1797,2026-07-30 06:51:23,Malware,Critical,North Korea,Employee Workstation,HTTPS,443,3334,2393903,377,1.0,IDS,7.7,Yes,0.0
+INC1798,2026-07-30 09:32:11,Phishing,Medium,India,Email Server,SMTP,25,40,24345,19,3.0,Firewall,8.5,Yes,0.0
+INC1799,2026-07-30 18:59:58,Man-in-the-Middle,Medium,India,Email Server,HTTPS,443,1202,515378,592,1.0,SIEM,5.4,Yes,0.0
+INC1800,2026-07-30 20:38:33,Zero-Day Exploit,High,Germany,Application Server,TCP,8080,882,1112310,104,0.0,Firewall,8.2,Yes,0.0
+INC1801,2026-07-31 00:53:41,DDoS,Medium,USA,Web Server,ICMP,0,120498,13880995,2013,0.0,SIEM,8.0,No,0.0
+INC1802,2026-07-31 01:19:44,Phishing,Medium,Nigeria,Email Server,SMTP,25,39,16541,44,1.0,SIEM,1.7,Yes,0.0
+INC1803,2026-07-31 16:39:01,Malware,Low,India,Employee Workstation,TCP,8080,4647,3594704,183,2.0,Antivirus,34.5,No,44.14
+INC1804,2026-07-31 20:40:13,DDoS,Low,Russia,Web Server,UDP,1900,29086,3307990,3465,1.0,IDS,10.9,Yes,0.0
+INC1805,2026-07-31 21:12:00,DDoS,Critical,Russia,Web Server,ICMP,0,138288,8408282,1487,1.0,SIEM,5.3,Yes,0.0
+INC1806,2026-08-01 00:41:49,DDoS,High,Germany,Web Server,HTTP,80,75381,5398204,2200,1.0,Anomaly Detection (ML),1.9,Yes,0.0
+INC1807,2026-08-01 02:19:30,Ransomware,High,Iran,Database Server,SSH,22,13729,12111230,762,3.0,Firewall,7.1,Yes,0.0
+INC1808,2026-08-01 02:53:25,Brute Force,High,Vietnam,Application Server,SSH,22,2997,625175,163,,Anomaly Detection (ML),2.4,Yes,0.0
+INC1809,2026-08-01 05:48:04,Malware,Critical,China,Employee Workstation,TCP,8080,2297,878571,111,0.0,Manual Review,25.0,No,33.81
+INC1810,2026-08-01 09:22:40,Phishing,Low,Iran,Employee Workstation,SMTP,25,199,121058,30,2.0,Anomaly Detection (ML),7.6,No,5.11
+INC1811,2026-08-01 09:29:43,SQL Injection,High,USA,Database Server,HTTP,80,735,772666,55,1.0,SIEM,2.4,No,206.25
+INC1812,2026-08-01 17:02:28,Zero-Day Exploit,Critical,China,Database Server,TCP,8080,2094,2051067,69,0.0,IDS,7.6,Yes,0.0
+INC1812,2026-08-01 17:02:28,Zero-Day Exploit,Critical,China,Database Server,TCP,8080,2094,2051067,69,0.0,IDS,7.6,Yes,0.0
+INC1813,2026-08-01 21:36:24,Zero-Day Exploit,High,Nigeria,Application Server,HTTP,80,571,513647,306,1.0,Anomaly Detection (ML),2.1,No,274.3
+INC1814,2026-08-02 02:24:38,Phishing,Low,India,Email Server,SMTP,25,154,108605,12,1.0,IDS,18.8,No,15.72
+INC1815,2026-08-02 08:48:28,Zero-Day Exploit,Critical,North Korea,Application Server,TCP,8080,687,361138,127,2.0,SIEM,,No,290.22
+INC1816,2026-08-02 13:41:14,DDoS,High,India,Web Server,UDP,53,93525,7207500,2353,0.0,IDS,18.4,Yes,0.0
+INC1817,2026-08-02 16:43:16,DDoS,Critical,Nigeria,Web Server,UDP,1900,181467,19071239,1935,3.0,Antivirus,5.1,Yes,0.0
+INC1818,2026-08-02 20:31:41,SQL Injection,Medium,Russia,Application Server,TCP,3389,750,681450,85,1.0,IDS,29.0,Yes,0.0
+INC1819,2026-08-03 01:05:34,Ransomware,High,China,Employee Workstation,HTTPS,443,33413,28212786,1150,3.0,IDS,5.9,Yes,0.0
+INC1820,2026-08-03 04:37:18,Ransomware,High,North Korea,Employee Workstation,HTTPS,443,19448,29066354,648,4.0,Manual Review,81.3,No,397.25
+INC1821,2026-08-03 11:05:28,Malware,Medium,Iran,Cloud Storage,TCP,445,1050,413405,441,3.0,SIEM,4.9,Yes,0.0
+INC1822,2026-08-03 11:59:51,Phishing,High,USA,Employee Workstation,HTTP,80,101,61390,6,2.0,Anomaly Detection (ML),3.2,Yes,0.0
+INC1823,2026-08-03 15:31:49,DDoS,Critical,Iran,Web Server,ICMP,0,120393,13245970,3087,1.0,Antivirus,6.0,Yes,0.0
+INC1823,2026-08-03 15:31:49,DDoS,Critical,Iran,Web Server,ICMP,0,120393,13245970,3087,1.0,Antivirus,6.0,Yes,0.0
+INC1824,2026-08-03 15:44:46,Phishing,Low,Vietnam,Email Server,HTTPS,443,132,53652,49,0.0,IDS,7.4,Yes,0.0
+INC1825,2026-08-03 23:44:14,Brute Force,High,Iran,VPN Gateway,TCP,1433,2314,263107,546,126.0,IDS,10.6,No,55.47
+INC1826,2026-08-03 23:52:34,Brute Force,Medium,North Korea,VPN Gateway,SSH,22,8465,1442739,577,133.0,Firewall,15.2,Yes,0.0
+INC1827,2026-08-04 01:55:42,Ransomware,Critical,Russia,Employee Workstation,HTTPS,443,11310,12559811,1116,4.0,Firewall,2.9,No,304.4
+INC1828,2026-08-04 04:27:08,Malware,Medium,Russia,Application Server,HTTPS,443,837,809176,209,0.0,IDS,40.3,Yes,0.0
+INC1829,2026-08-04 04:54:06,Brute Force,Low,Iran,VPN Gateway,SSH,22,4172,567417,702,125.0,Manual Review,75.5,Yes,0.0
+INC1830,2026-08-04 20:14:55,DDoS,High,India,Web Server,ICMP,0,121677,12994413,4549,2.0,SIEM,3.0,Yes,0.0
+INC1831,2026-08-05 01:57:48,SQL Injection,High,China,Web Server,TCP,445,700,779556,120,2.0,SIEM,9.7,Yes,0.0
+INC1832,2026-08-05 06:22:12,Brute Force,High,Brazil,VPN Gateway,SSH,22,4966,769111,1065,131.0,,6.2,Yes,0.0
+INC1833,2026-08-05 13:17:47,Phishing,Low,India,Email Server,SMTP,25,285,179009,21,2.0,Manual Review,107.0,Yes,0.0
+INC1834,2026-08-05 15:26:40,Phishing,Low,Nigeria,Employee Workstation,SMTP,25,54,32342,28,2.0,Anomaly Detection (ML),1.9,Yes,0.0
+INC1835,2026-08-06 01:37:16,DDoS,Medium,Russia,Web Server,UDP,53,99879,7349643,1634,3.0,SIEM,12.8,Yes,0.0
+INC1836,2026-08-06 05:23:37,Ransomware,Critical,Brazil,Employee Workstation,SSH,22,16384,21078021,292,6.0,Firewall,4.6,No,1722.35
+INC1837,2026-08-06 07:17:17,Brute Force,Medium,USA,VPN Gateway,SSH,22,5259,847262,370,149.0,Anomaly Detection (ML),2.7,Yes,0.0
+INC1838,2026-08-06 17:18:46,Phishing,Low,USA,Employee Workstation,HTTPS,443,37,25627,54,0.0,Anomaly Detection (ML),4.8,Yes,0.0
+INC1839,2026-08-06 17:53:00,DDoS,High,Russia,Web Server,TCP,3389,80104,7345343,1872,2.0,Manual Review,46.4,No,0.0
+INC1840,2026-08-06 22:46:07,DDoS,Medium,Iran,VPN Gateway,TCP,445,99475,5931890,3724,3.0,Firewall,18.8,Yes,0.0
+INC1841,2026-08-07 00:31:30,Zero-Day Exploit,Critical,Russia,Web Server,TCP,1433,2093,2038594,66,2.0,Firewall,6.1,No,911.74
+INC1842,2026-08-07 02:32:30,Ransomware,Critical,Vietnam,Employee Workstation,TCP,8080,7298,9713938,889,9.0,Firewall,2.6,Yes,0.0
+INC1843,2026-08-07 04:18:50,Malware,Medium,North Korea,Employee Workstation,HTTPS,443,1759,1445135,549,3.0,Manual Review,132.4,Yes,0.0
+INC1844,2026-08-07 04:25:30,Brute Force,Medium,Iran,Employee Workstation,SSH,22,2191,332779,1029,144.0,SIEM,20.4,Yes,0.0
+INC1845,2026-08-07 05:14:29,Brute Force,Medium,USA,VPN Gateway,SSH,22,791,82304,734,141.0,Manual Review,72.9,No,23.59
+INC1846,2026-08-07 15:45:23,Malware,Medium,Russia,Employee Workstation,HTTPS,443,1631,968315,90,0.0,Anomaly Detection (ML),7.2,Yes,0.0
+INC1847,2026-08-07 23:21:00,DDoS,Medium,China,Web Server,TCP,1433,46417,3837635,2314,1.0,SIEM,10.0,Yes,0.0
+INC1848,2026-08-08 00:21:05,Ransomware,Critical,North Korea,Cloud Storage,TCP,3389,7675,8829626,858,3.0,Manual Review,22.2,Yes,0.0
+INC1849,2026-08-08 01:03:20,Ransomware,Critical,North Korea,Employee Workstation,TCP,445,10389,14349299,797,7.0,Anomaly Detection (ML),2.9,Yes,0.0
+INC1850,2026-08-08 03:13:14,Brute Force,Medium,North Korea,VPN Gateway,HTTPS,443,5266,532688,1175,134.0,IDS,22.4,No,36.35
+INC1851,2026-08-08 03:29:50,Ransomware,Critical,North Korea,Employee Workstation,TCP,1433,8313,9153699,2384,6.0,IDS,9.3,No,463.23
+INC1852,2026-08-08 11:08:32,Malware,High,Russia,IoT Devices,HTTPS,443,2117,1271765,256,2.0,Manual Review,160.6,No,135.26
+INC1853,2026-08-08 22:31:50, DDoS,Medium,Nigeria,Email Server,TCP,1433,204634,18853891,2316,2.0,IDS,4.0,Yes,0.0
+INC1854,2026-08-09 00:57:53,DDoS,Medium,Iran,VPN Gateway,ICMP,0,79871,7314472,892,0.0,Antivirus,10.3,Yes,0.0
+INC1855,2026-08-09 02:03:04,Ransomware,Critical,Iran,Database Server,HTTPS,443,6053,7743731,557,4.0,SIEM,1.8,No,451.97
+INC1856,2026-08-09 04:03:05,Brute Force,Low,India,VPN Gateway,SSH,22,2627,409690,350,132.0,Firewall,24.3,No,18.51
+INC1857,2026-08-09 07:27:56,Ransomware  ,High,Russia,Cloud Storage,HTTPS,443,16739,18805351,538,5.0,IDS,5.5,No,358.22
+INC1858,2026-08-09 12:18:46,Brute Force,Medium,Russia,VPN Gateway,TCP,445,3573,691184,689,137.0,IDS,16.9,Yes,0.0
+INC1859,2026-08-10 00:18:03,Brute Force,High,Russia,Employee Workstation,TCP,1433,1551,183600,1178,132.0,Firewall,6.2,No,68.63
+INC1860,2026-08-10 04:09:12,Brute Force,High,India,VPN Gateway,SSH,22,7831,1099636,599,144.0,SIEM,7.0,Yes,0.0
+INC1861,2026-08-10 15:05:44,Man-in-the-Middle,High,Brazil,Cloud Storage,TCP,8080,2264,1558690,69,2.0,Firewall,13.6,Yes,0.0
+INC1862,2026-08-10 22:37:50,DDoS,Critical,North Korea,Web Server,HTTPS,443,103202,6781366,6874,0.0,Antivirus,7.7,No,0.0
+INC1863,2026-08-11 02:35:30,Malware,High,Russia,Employee Workstation,HTTPS,443,8590,2945775,285,2.0,Manual Review,40.5,No,12.12
+INC1864,2026-08-11 14:52:53,Phishing,Low,Nigeria,Email Server,HTTPS,443,39,22059,6,1.0,IDS,26.3,Yes,0.0
+INC1865,2026-08-11 15:27:44,Phishing,Low,Brazil,Email Server,SMTP,25,63,52598,25,2.0,Firewall,21.8,No,11.41
+INC1866,2026-08-11 16:24:32,Phishing,High,Iran,Email Server,SMTP,25,152,99474,28,1.0,Anomaly Detection (ML),1.6,No,41.59
+INC1867,2026-08-12 05:55:52,RANSOMWARE ,Critical,North Korea,Database Server,HTTPS,443,7772,6779884,542,3.0,SIEM,5.5,No,498.43
+INC1868,2026-08-12 09:20:46,Phishing,Medium,Russia,Email Server,HTTPS,443,83,70375,32,2.0,Manual Review,,No,75.03
+INC1869,2026-08-12 12:52:34,Malware,Medium,Germany,Email Server,HTTPS,443,804,773903,516,2.0,Manual Review,34.4,Yes,0.0
+INC1870,2026-08-12 15:54:59,Malware  ,High,Germany,Employee Workstation,TCP,3389,824,538782,185,2.0,Manual Review,17.9,Yes,0.0
+INC1871,2026-08-12 21:12:12,SQL Injection,High,USA,Web Server,HTTPS,443,387,351152,100,0.0,Antivirus,,Yes,0.0
+INC1872,2026-08-13 00:59:45,SQL Injection,High,China,Application Server,HTTPS,443,497,278067,109,1.0,IDS,4.8,No,89.47
+INC1873,2026-08-13 02:44:10,Phishing,Low,Vietnam,Employee Workstation,HTTPS,443,45,33270,9,3.0,IDS,23.2,Yes,0.0
+INC1874,2026-08-13 04:47:22,Brute Force,Low,Nigeria,VPN Gateway,SSH,22,2563,398974,562,124.0,SIEM,8.7,Yes,0.0
+INC1875,2026-08-13 06:01:02,Phishing,Low,India,Email Server,SMTP,25,69,58791,7,,IDS,21.0,No,78.94
+INC1876,2026-08-13 09:07:03,Phishing,High,,Employee Workstation,SMTP,25,244,135592,11,0.0,SIEM,44.8,No,19.65
+INC1877,2026-08-13 10:51:13,Malware,Medium,China,Application Server,HTTPS,443,1061,672877,420,1.0,Manual Review,64.1,Yes,0.0
+INC1878,2026-08-13 16:03:21,Phishing,High,China,Email Server,HTTPS,443,101,66295,28,2.0,Manual Review,88.2,Yes,0.0
+INC1879,2026-08-13 19:01:04,Man-in-the-Middle,Medium,Iran,Employee Workstation,TCP,445,2794,1753409,628,4.0,IDS,15.8,Yes,0.0
+INC1880,2026-08-13 23:05:30,DDoS,Medium,Nigeria,Web Server,TCP,445,148521,16454908,1428,0.0,Firewall,8.3,No,0.0
+INC1881,2026-08-14 06:59:03,DDoS,High,Russia,VPN Gateway,HTTP,80,158606,19470093,2121,2.0,Antivirus,12.8,Yes,0.0
+INC1882,2026-08-14 08:52:21,Phishing,Medium,Russia,Email Server,SMTP,25,307,174524,10,1.0,Anomaly Detection (ML),4.1,No,58.67
+INC1883,2026-08-14 09:01:03,Malware,Medium,Russia,Employee Workstation,HTTPS,443,951,447531,327,2.0,SIEM,6.3,Yes,0.0
+INC1884,2026-08-14 13:55:33,Malware,Medium,Iran,Database Server,HTTPS,443,1013,415813,154,1.0,Anomaly Detection (ML),18.5,Yes,0.0
+INC1885,2026-08-14 14:46:51,sql injection,Medium,Brazil,Web Server,HTTP,80,972,907455,56,1.0,Manual Review,46.8,No,409.95
+INC1886,2026-08-14 17:13:32,Malware,High,Vietnam,Employee Workstation,HTTP,80,2123,1856347,193,2.0,SIEM,2.8,Yes,0.0
+INC1887,2026-08-15 03:47:55,Ransomware,Critical,Brazil,Cloud Storage,SSH,22,2608,2889293,1034,0.0,IDS,14.0,No,3304.13
+INC1888,2026-08-15 15:00:07,Phishing,Low,North Korea,Employee Workstation,SMTP,25,126,62440,19,2.0,Antivirus,17.7,No,6.83
+INC1889,2026-08-15 18:07:23,DDoS,Medium,Germany,Web Server,TCP,8080,40422,4745534,1850,1.0,Manual Review,64.4,Yes,0.0
+INC1890,2026-08-15 22:27:34,DDoS,Critical,Russia,Web Server,TCP,1433,214080,23831406,1292,2.0,Manual Review,9.2,No,0.0
+INC1891,2026-08-16 00:12:31,DDoS,Medium,China,Cloud Storage,TCP,445,51546,3698060,1453,1.0,Firewall,21.1,No,0.0
+INC1892,2026-08-16 01:15:23,Ransomware,High,Russia,Database Server,TCP,8080,8838,11021624,2539,6.0,Manual Review,54.4,No,326.04
+INC1893,2026-08-16 03:17:29,Ransomware,High,North Korea,Database Server,TCP,8080,4178,4775960,1976,3.0,Manual Review,103.3,No,1304.32
+INC1894,2026-08-16 03:42:43,Ransomware,High,Vietnam,Employee Workstation,TCP,3389,4114,5010989,1950,7.0,Firewall,9.5,No,292.46
+INC1895,2026-08-16 10:14:07,SQL Injection,High,Germany,Database Server,TCP,3389,241,135596,66,0.0,Anomaly Detection (ML),6.0,Yes,0.0
+INC1896,2026-08-16 21:04:38,DDoS,Critical,Russia,Web Server,UDP,123,28565,3027770,1652,2.0,SIEM,1.4,Yes,0.0
+INC1897,2026-08-17 06:44:08,Zero-Day Exploit,Critical,India,Email Server,HTTP,80,3397,1765055,200,3.0,Manual Review,26.5,No,470.88
+INC1898,2026-08-17 14:03:13,Phishing,Low,Iran,Employee Workstation,HTTPS,443,200,88032,3,1.0,IDS,9.8,No,16.19
+INC1899,2026-08-17 17:42:41,DDoS,Medium,Nigeria,IoT Devices,UDP,1900,211333,21626320,1372,4.0,Firewall,12.2,Yes,0.0
+INC1900,2026-08-17 23:07:36,SQL Injection,Medium,Brazil,Application Server,HTTP,80,545,667026,68,2.0,Antivirus,22.0,Yes,0.0
+INC1901,2026-08-18 01:25:50,Ransomware,High,Vietnam,Database Server,TCP,3389,12980,15880106,747,7.0,Anomaly Detection (ML),2.6,No,2730.08
+INC1902,2026-08-18 05:09:28,Malware,Medium,USA,Employee Workstation,HTTPS,443,1607,1311074,126,1.0,Antivirus,23.2,Yes,0.0
+INC1903,2026-08-18 05:46:12,Phishing,Medium,Brazil,Cloud Storage,HTTPS,443,210,120238,57,3.0,Manual Review,54.9,No,13.67
+INC1904,2026-08-18 09:12:10,Phishing,High,North Korea,Email Server,SMTP,25,329,259479,25,1.0,IDS,,No,10.56
+INC1905,2026-08-18 21:06:02,Brute Force,High,North Korea,Application Server,SSH,22,1978,202136,393,139.0,Anomaly Detection (ML),1.7,No,11.83
+INC1906,2026-08-18 23:57:06,DDoS,High,North Korea,VPN Gateway,UDP,53,23613,2540742,1495,1.0,Firewall,23.2,Yes,0.0
+INC1907,2026-08-19 03:08:06,Brute Force,Medium,China,IoT Devices,TCP,8080,1105,142863,308,133.0,Antivirus,16.2,Yes,0.0
+INC1908,2026-08-19 03:54:39,Ransomware,Critical,Iran,Employee Workstation,HTTPS,443,19688,20703352,681,3.0,Manual Review,48.0,No,317.45
+INC1909,2026-08-19 12:00:35,Zero-Day Exploit,Critical,India,Application Server,TCP,8080,2295,2538856,135,1.0,Manual Review,16.4,No,678.43
+INC1910,2026-08-19 16:05:10,Phishing,Medium,Russia,Employee Workstation,SMTP,25,34,31487,25,1.0,Firewall,13.9,Yes,0.0
+INC1911,2026-08-19 16:11:28,SQL Injection,Critical,USA,Web Server,HTTPS,443,391,242919,73,0.0,Firewall,14.0,Yes,0.0
+INC1912,2026-08-19 22:29:30,Brute Force,Medium,Vietnam,VPN Gateway,SSH,22,10478,999877,389,119.0,Anomaly Detection (ML),3.0,Yes,0.0
+INC1913,2026-08-20 14:34:17,Man-in-the-Middle,High,North Korea,VPN Gateway,HTTP,80,2056,1168262,757,0.0,SIEM,9.9,No,123.07
+INC1914,2026-08-20 21:08:57,Phishing,Medium,Iran,Employee Workstation,SMTP,25,91,48050,33,2.0,SIEM,4.2,Yes,0.0
+INC1915,2026-08-21 03:32:25,Brute Force,Medium,Nigeria,Application Server,SSH,22,1779,214077,499,144.0,SIEM,2.3,No,14.09
+INC1916,2026-08-21 17:36:40,Malware,High,Vietnam,Employee Workstation,HTTPS,443,1472,534154,295,5.0,Manual Review,47.7,No,131.41
+INC1917,2026-08-21 19:52:38,Malware,Medium,China,Employee Workstation,HTTPS,443,1595,927480,219,1.0,IDS,17.7,Yes,0.0
+INC1918,2026-08-22 00:44:22,Zero-Day Exploit,Critical,India,Web Server,UDP,123,1413,1347776,128,5.0,Anomaly Detection (ML),1.4,No,1137.81
+INC1919,2026-08-22 00:57:17,sql injection,High,Vietnam,Database Server,TCP,445,729,811949,114,1.0,SIEM,12.1,No,59.0
+INC1920,2026-08-22 02:20:18,Brute Force,Medium,Brazil,VPN Gateway,SSH,22,1243,167903,709,128.0,IDS,17.6,Yes,0.0
+INC1921,2026-08-22 02:43:11,Brute Force,Medium,Iran,Application Server,SSH,22,2078,319300,923,134.0,IDS,12.1,Yes,0.0
+INC1922,2026-08-22 03:18:11,Ransomware,Critical,Russia,Cloud Storage,TCP,3389,20169,17532909,692,6.0,Firewall,9.9,No,1692.61
+INC1923,2026-08-22 08:37:43,SQL Injection,High,India,Database Server,HTTP,80,675,341569,98,2.0,Antivirus,4.3,Yes,0.0
+INC1924,2026-08-22 23:06:58,SQL Injection,Critical,India,Web Server,HTTPS,443,1353,918223,20,0.0,Manual Review,56.6,No,169.5
+INC1925,2026-08-22 23:27:19,Brute Force,Medium,Vietnam,VPN Gateway,SSH,22,4119,851726,450,132.0,Anomaly Detection (ML),5.3,No,27.5
+INC1926,2026-08-23 00:23:07,SQL Injection,Critical,China,Application Server,HTTPS,443,572,427118,48,2.0,Firewall,9.7,Yes,0.0
+INC1927,2026-08-23 01:27:20,Brute Force,High,Vietnam,VPN Gateway,SSH,22,1538,147641,420,141.0,Anomaly Detection (ML),2.3,Yes,0.0
+INC1928,2026-08-23 01:53:07,SQL Injection,Medium,India,Application Server,HTTPS,443,297,268951,119,0.0,Anomaly Detection (ML),7.3,Yes,0.0
+INC1929,2026-08-23 03:55:44,Malware,High,North Korea,Employee Workstation,HTTPS,443,2000,743630,210,1.0,Anomaly Detection (ML),2.3,Yes,0.0
+INC1930,2026-08-23 04:24:55,Ransomware,High,Russia,Database Server,SSH,22,4501,3807943,712,2.0,Manual Review,50.0,No,724.8
+INC1931,2026-08-23 04:54:24,Brute Force,High,Vietnam,Application Server,SSH,22,3252,697487,1726,119.0,Anomaly Detection (ML),9.1,Yes,0.0
+INC1932,2026-08-23 06:34:26,Ransomware,Critical,China,Database Server,HTTPS,443,2579,3387101,954,3.0,SIEM,2.1,No,805.53
+INC1932,2026-08-23 06:34:26,Ransomware,Critical,China,Database Server,HTTPS,443,2579,3387101,954,3.0,SIEM,2.1,No,805.53
+INC1933,2026-08-23 13:07:29,SQL Injection,Critical,North Korea,Web Server,HTTP,80,2050,2240107,40,2.0,Antivirus,17.1,Yes,0.0
+INC1934,2026-08-23 18:56:02,DDoS,Medium,,VPN Gateway,UDP,161,62116,6506922,3396,0.0,IDS,11.4,Yes,0.0
+INC1935,2026-08-23 20:40:48,SQL Injection,High,USA,Web Server,HTTP,80,328,254127,81,4.0,IDS,5.7,Yes,0.0
+INC1936,2026-08-23 21:32:43,DDoS,High,India,Database Server,HTTP,80,126569,14321119,3863,1.0,Anomaly Detection (ML),4.2,Yes,0.0
+INC1937,2026-08-24 03:14:04,DDoS,Critical,India,Web Server,TCP,3389,145820,12930878,3319,2.0,Firewall,5.0,Yes,0.0
+INC1938,2026-08-24 05:52:26,Brute Force,High,China,VPN Gateway,SSH,22,3873,702655,626,118.0,IDS,8.7,Yes,0.0
+INC1939,2026-08-24 10:50:40,Brute Force,Medium,Brazil,VPN Gateway,SSH,22,763,115900,580,131.0,Firewall,5.5,Yes,0.0
+INC1940,2026-08-24 17:43:14,Phishing,Critical,Nigeria,Employee Workstation,HTTPS,443,110,47863,17,1.0,Anomaly Detection (ML),19.2,Yes,0.0
+INC1941,2026-08-24 23:02:24,Brute Force,Low,Brazil,VPN Gateway,SSH,22,1855,189757,380,129.0,Manual Review,46.4,Yes,0.0
+INC1942,2026-08-25 13:06:41,Malware,High,North Korea,Database Server,HTTPS,443,1986,1301162,273,1.0,SIEM,3.2,Yes,0.0
+INC1943,2026-08-25 15:49:36,DDoS,High,USA,Web Server,ICMP,0,48617,4965054,1589,1.0,Firewall,6.5,Yes,0.0
+INC1944,2026-08-25 16:08:05,DDoS,Medium,China,Database Server,UDP,1900,123489,10104958,497,1.0,Antivirus,,Yes,0.0
+INC1945,2026-08-25 17:17:42,DDoS,Critical,,VPN Gateway,TCP,8080,46810,4966966,8137,2.0,SIEM,1.1,Yes,0.0
+INC1946,2026-08-26 10:18:33,Malware,High,Russia,Employee Workstation,HTTPS,443,4419,1497976,293,5.0,IDS,14.6,Yes,0.0
+INC1947,2026-08-26 11:50:01,SQL Injection,High,Nigeria,Web Server,HTTPS,443,758,569264,62,1.0,IDS,7.8,Yes,0.0
+INC1948,2026-08-26 23:52:56,DDoS,High,North Korea,Cloud Storage,HTTP,80,40477,3743008,2606,1.0,IDS,17.4,Yes,0.0
+INC1949,2026-08-27 00:07:45,DDoS,High,China,Web Server,HTTP,80,29368,2091760,3739,0.0,Anomaly Detection (ML),5.8,No,0.0
+INC1950,2026-08-28 00:03:32,Ransomware,High,North Korea,Cloud Storage,TCP,8080,11177,10296379,895,4.0,Antivirus,11.7,No,309.54
+INC1951,2026-08-28 04:22:46,Ransomware,High,China,Cloud Storage,HTTPS,443,10012,12436946,473,6.0,IDS,26.3,No,369.28
+INC1952,2026-08-28 18:23:36,Malware,Medium,USA,Email Server,HTTPS,443,2975,1848229,340,1.0,IDS,7.6,No,86.06
+INC1953,2026-08-29 02:48:32,SQL Injection,High,Brazil,Database Server,HTTPS,443,861,684659,349,4.0,IDS,4.4,Yes,0.0
+INC1954,2026-08-29 02:50:34,Zero-Day Exploit,High,China,VPN Gateway,TCP,3389,2201,2682673,308,2.0,Manual Review,18.0,No,402.19
+INC1955,2026-08-29 12:25:05,Malware,High,China,Cloud Storage,HTTP,80,947,487971,240,2.0,Manual Review,23.3,Yes,0.0
+INC1956,2026-08-29 14:45:58,Man-in-the-Middle,High,China,Employee Workstation,UDP,161,5715,2255002,266,1.0,,4.8,No,135.24
+INC1957,2026-08-29 18:04:22,DDoS,High,Nigeria,VPN Gateway,TCP,1433,69000,8827010,1739,3.0,Firewall,6.7,Yes,0.0
+INC1958,2026-08-29 20:38:03,SQL Injection,High,China,Application Server,HTTPS,443,2750,2434565,71,1.0,IDS,6.9,Yes,0.0
+INC1959,2026-08-29 23:41:52,Ransomware,Critical,China,Employee Workstation,TCP,3389,2974,3090271,492,5.0,Anomaly Detection (ML),1.8,No,334.97
+INC1960,2026-08-30 03:46:51,Ransomware,Critical,Russia,Cloud Storage,HTTP,80,10484,12935411,684,5.0,SIEM,5.8,Yes,0.0
+INC1961,2026-08-30 06:08:16,Ransomware,Critical,Germany,Employee Workstation,TCP,8080,2952,2831563,1707,4.0,Antivirus,10.7,Yes,0.0
+INC1962,2026-08-30 19:42:24,DDoS,High,China,Web Server,UDP,161,101857,11473983,4260,1.0,IDS,9.3,No,0.0
+INC1963,2026-08-30 20:10:08,DDoS,High,Iran,Web Server,UDP,1900,63380,5007381,1962,1.0,Manual Review,45.1,Yes,0.0
+INC1964,2026-08-30 20:52:11,DDoS,Critical,Germany,VPN Gateway,ICMP,0,145773,11208366,1228,1.0,Antivirus,6.0,Yes,0.0
+INC1965,2026-08-30 23:55:02,SQL Injection,High,Brazil,Application Server,HTTPS,443,1419,1219862,131,3.0,Antivirus,8.9,Yes,0.0
+INC1966,2026-08-31 01:23:14,Brute Force,High,India,Employee Workstation,SSH,22,2656,397779,440,121.0,Anomaly Detection (ML),4.0,Yes,0.0
+INC1967,2026-08-31 02:11:06,Man-in-the-Middle,Low,USA,Email Server,HTTPS,443,2746,1178683,140,1.0,Anomaly Detection (ML),5.7,No,49.91
+INC1968,2026-08-31 08:09:07,Malware,High,Russia,Email Server,HTTP,80,521,249475,300,3.0,Firewall,1.3,Yes,0.0
+INC1969,2026-08-31 10:53:41,Phishing,Medium,Vietnam,Employee Workstation,SMTP,25,61,45142,8,1.0,SIEM,4.2,Yes,0.0
+INC1970,2026-08-31 14:26:04,DDoS,Critical,USA,VPN Gateway,UDP,123,212300,15758054,725,2.0,SIEM,2.4,Yes,0.0
+INC1971,2026-08-31 18:08:27,Phishing,High,Germany,Employee Workstation,SMTP,25,316,162606,15,3.0,Firewall,10.2,Yes,0.0
+INC1972,2026-08-31 20:44:46,Phishing,Medium,India,Email Server,SMTP,25,127,87502,14,2.0,SIEM,15.3,Yes,0.0
+INC1973,2026-08-31 22:25:30,DDoS,High,China,Web Server,UDP,161,36414,4010843,3207,2.0,Firewall,9.1,Yes,0.0
+INC1974,2026-09-01 00:03:13,DDoS,Medium,Russia,Web Server,UDP,123,56191,4143094,3175,1.0,SIEM,5.5,Yes,0.0
+INC1975,2026-09-01 02:16:46,Zero-Day Exploit,Critical,China,Web Server,HTTPS,443,1156,709350,217,0.0,Manual Review,48.3,No,536.32
+INC1976,2026-09-01 04:44:12,Zero-Day Exploit,Critical,China,Application Server,UDP,1900,828,812587,332,2.0,Anomaly Detection (ML),2.7,No,634.48
+INC1977,2026-09-01 08:06:30,Phishing,Low,India,Employee Workstation,SMTP,25,115,65310,39,4.0,Manual Review,74.1,No,10.67
+INC1978,2026-09-01 12:00:33,Man-in-the-Middle,Medium,Iran,VPN Gateway,UDP,161,4695,2103188,127,0.0,IDS,20.9,Yes,0.0
+INC1979,2026-09-01 16:27:08,Phishing,Low,Nigeria,Email Server,HTTPS,443,44,18827,69,3.0,SIEM,7.6,Yes,0.0
+INC1980,2026-09-02 01:26:07,SQL Injection,High,Germany,Web Server,HTTP,80,1274,1224234,150,1.0,Antivirus,9.6,No,558.91
+INC1981,2026-09-02 02:37:22,Ransomware,Critical,Russia,Cloud Storage,HTTPS,443,4761,5387693,324,4.0,Firewall,4.3,No,385.5
+INC1982,2026-09-02 06:48:32,Ransomware,Critical,Russia,Cloud Storage,TCP,3389,12670,14163548,513,9.0,Firewall,5.9,Yes,0.0
+INC1983,2026-09-02 08:05:55,SQL Injection,High,Iran,Web Server,HTTPS,443,881,525346,125,3.0,IDS,44.2,No,101.43
+INC1984,2026-09-02 08:11:54,Brute Force,Low,India,Employee Workstation,SSH,22,3683,455197,1010,128.0,Firewall,4.6,Yes,0.0
+INC1985,2026-09-02 10:56:15,SQL Injection,High,Iran,Database Server,HTTPS,443,1097,946452,92,0.0,SIEM,2.3,Yes,0.0
+INC1986,2026-09-02 23:34:06,Zero-Day Exploit,Critical,Russia,Email Server,UDP,53,1574,1681392,223,3.0,Antivirus,11.1,No,290.46
+INC1987,2026-09-03 13:15:04,Malware,Critical,India,Employee Workstation,UDP,123,3847,2800316,357,2.0,Firewall,6.4,No,48.97
+INC1988,2026-09-03 19:44:21,Malware,Medium,Russia,Application Server,HTTPS,443,3955,2335861,456,3.0,Antivirus,8.7,No,22.62
+INC1989,2026-09-04 02:18:33,DDoS,High,Russia,IoT Devices,UDP,53,86981,8936041,1057,1.0,IDS,9.2,Yes,0.0
+INC1990,2026-09-04 04:25:05,Ransomware,Critical,North Korea,Cloud Storage,TCP,445,8543,9376991,413,6.0,SIEM,5.5,No,755.44
+INC1991,2026-09-04 08:15:36,Phishing,Medium,Germany,Email Server,SMTP,25,56,28722,13,1.0,IDS,6.0,No,43.55
+INC1992,2026-09-04 13:57:49,Malware,Medium,Nigeria,Application Server,HTTPS,443,3869,2308956,270,3.0,SIEM,20.2,No,77.67
+INC1993,2026-09-05 01:13:51,DDoS,Medium,India,Web Server,UDP,161,151783,13881231,848,2.0,SIEM,11.5,Yes,0.0
+INC1994,2026-09-05 02:31:58,Ransomware,Critical,North Korea,Employee Workstation,TCP,8080,4764,4819677,2856,3.0,Anomaly Detection (ML),2.6,Yes,0.0
+INC1995,2026-09-05 03:08:54,Brute Force,Medium,India,VPN Gateway,SSH,22,2340,277242,490,165.0,IDS,20.8,Yes,0.0
+INC1996,2026-09-05 03:55:01,Brute Force,Medium,Russia,VPN Gateway,SSH,22,2657,422180,1148,125.0,SIEM,4.1,Yes,0.0
+INC1997,2026-09-05 11:29:16,Phishing,Critical,Nigeria,Employee Workstation,SMTP,25,175,72258,26,2.0,IDS,2.4,Yes,0.0
+INC1998,2026-09-05 12:50:47,Phishing,Low,Germany,Employee Workstation,HTTPS,443,63,44586,23,1.0,Firewall,9.4,Yes,0.0
+INC1999,2026-09-05 19:40:42,Zero-Day Exploit,High,India,Database Server,SSH,22,1690,2070917,59,3.0,SIEM,8.3,No,2589.49
+INC2000,2026-09-06 00:34:26,ZERO-DAY EXPLOIT ,Critical,China,Database Server,SSH,22,404,429095,428,2.0,Manual Review,77.3,No,845.25
+INC2001,2026-09-06 05:01:03,Brute Force,Medium,Brazil,Employee Workstation,TCP,8080,1898,272702,302,123.0,Manual Review,118.6,No,58.94
+INC2002,2026-09-06 06:13:43,Brute Force,High,China,VPN Gateway,SSH,22,618,101716,249,116.0,Antivirus,16.7,Yes,0.0
+INC2003,2026-09-06 07:18:50,Ransomware,High,Russia,Cloud Storage,TCP,8080,3680,5267361,638,4.0,Antivirus,22.9,Yes,0.0
+INC2004,2026-09-06 18:22:43,DDoS,Critical,China,Application Server,UDP,161,116259,10592022,1794,0.0,IDS,16.3,No,0.0
+INC2005,2026-09-06 19:28:01,DDoS,Critical,Nigeria,IoT Devices,UDP,161,13577,1465094,3745,3.0,Firewall,,Yes,0.0
+INC2006,2026-09-07 04:59:30,SQL Injection,High,China,Database Server,TCP,3389,1367,1329391,82,1.0,Anomaly Detection (ML),1.4,Yes,0.0
+INC2007,2026-09-07 06:24:05,Malware,Medium,China,Cloud Storage,HTTP,80,2438,1918997,94,1.0,Manual Review,161.5,Yes,0.0
+INC2008,2026-09-07 12:29:46,Phishing,Medium,North Korea,Email Server,HTTPS,443,129,93800,27,3.0,Anomaly Detection (ML),5.0,Yes,0.0
+INC2009,2026-09-07 22:34:15,Malware,Low,Germany,Employee Workstation,HTTP,80,1943,676270,153,0.0,Firewall,5.3,Yes,0.0
+INC2010,2026-09-08 00:01:01,Zero-Day Exploit,Critical,China,Cloud Storage,HTTP,80,1763,2084854,148,3.0,Firewall,4.5,No,179.95
+INC2011,2026-09-08 17:22:54,SQL Injection,High,Iran,Web Server,HTTP,80,373,385535,28,2.0,SIEM,,Yes,0.0
+INC2012,2026-09-08 20:06:14,Zero-Day Exploit,Critical,Iran,IoT Devices,HTTP,80,906,624189,94,0.0,Antivirus,4.5,Yes,0.0
+INC2013,2026-09-09 02:48:12,Brute Force,Medium,Vietnam,VPN Gateway,TCP,8080,3245,607502,1050,127.0,Firewall,10.7,Yes,0.0
+INC2014,2026-09-09 12:30:17,Phishing,High,Brazil,Email Server,HTTPS,443,131,82293,14,3.0,Anomaly Detection (ML),4.6,Yes,0.0
+INC2015,2026-09-09 16:51:25,SQL Injection,High,China,Database Server,HTTPS,443,344,314095,219,2.0,Antivirus,28.6,No,167.33
+INC2016,2026-09-09 22:31:58,DDoS,High,USA,Web Server,HTTPS,443,156932,15793835,1279,4.0,Firewall,10.2,Yes,0.0
+INC2017,2026-09-09 22:36:40,Man-in-the-Middle,Medium,Vietnam,VPN Gateway,TCP,8080,1374,422327,451,3.0,Firewall,4.8,No,90.85
+INC2018,2026-09-10 05:55:11,DDOS ,High,Russia,IoT Devices,ICMP,0,137036,12861960,1005,2.0,IDS,11.0,No,0.0
+INC2019,2026-09-10 06:12:05,Brute Force,Medium,Russia,Database Server,SSH,22,8559,1070157,1119,112.0,Anomaly Detection (ML),2.7,Yes,0.0
+INC2020,2026-09-10 06:24:33,Phishing,High,Vietnam,Email Server,SMTP,25,90,57665,44,2.0,Anomaly Detection (ML),7.0,No,22.28
+INC2021,2026-09-10 15:10:47,Phishing,Medium,Vietnam,Email Server,HTTPS,443,107,92741,17,1.0,IDS,4.8,Yes,0.0
+INC2022,2026-09-10 17:00:30,SQL Injection,Low,Vietnam,Application Server,TCP,3389,91,68296,157,1.0,IDS,25.9,Yes,0.0
+INC2023,2026-09-10 17:28:25,Malware,Low,Russia,Database Server,HTTP,80,1925,1354458,192,2.0,Anomaly Detection (ML),6.1,Yes,0.0
+INC2024,2026-09-11 12:55:04,Malware,Critical,USA,Application Server,HTTPS,443,1431,1077091,338,0.0,SIEM,5.1,Yes,0.0
+INC2025,2026-09-11 14:42:12,Phishing,Low,Vietnam,Employee Workstation,HTTP,80,47,22492,27,3.0,,12.1,No,8.06
+INC2026,2026-09-11 19:15:17,Brute Force,Medium,Germany,VPN Gateway,SSH,22,5340,722883,564,129.0,Anomaly Detection (ML),6.9,Yes,0.0
+INC2027,2026-09-11 19:25:34,Malware,High,Vietnam,Application Server,TCP,1433,4926,4586121,53,3.0,Anomaly Detection (ML),,Yes,0.0
+INC2028,2026-09-11 21:17:09,Phishing,Critical,Iran,Employee Workstation,SMTP,25,249,161049,32,2.0,Firewall,1.0,Yes,0.0
+INC2029,2026-09-12 00:04:50,DDoS,Medium,Nigeria,Email Server,UDP,123,101840,8001125,1652,4.0,Anomaly Detection (ML),2.9,No,0.0
+INC2030,2026-09-12 01:02:49,Ransomware  ,High,Iran,Email Server,HTTPS,443,8578,8739679,1202,4.0,IDS,7.0,Yes,0.0
+INC2031,2026-09-12 05:52:28,Ransomware,Critical,Russia,Application Server,HTTPS,443,6780,8474879,1860,4.0,Manual Review,115.7,No,188.4
+INC2032,2026-09-12 23:17:20,DDoS,High,Russia,Application Server,TCP,1433,40233,3737608,3782,0.0,Antivirus,12.8,Yes,0.0
+INC2033,2026-09-13 05:11:43,Ransomware,Critical,North Korea,Employee Workstation,SSH,22,16469,17941185,1178,4.0,SIEM,3.2,Yes,0.0
+INC2034,2026-09-13 22:35:09,SQL Injection,High,China,Database Server,HTTP,80,188,108993,97,2.0,IDS,4.7,Yes,0.0
+INC2035,2026-09-14 01:17:32,Ransomware,Critical,China,Employee Workstation,HTTPS,443,12946,14238603,673,7.0,Antivirus,27.8,No,1512.9
+INC2036,2026-09-14 02:56:50,Brute Force,Low,China,Employee Workstation,SSH,22,5406,913732,299,129.0,SIEM,9.2,Yes,0.0
+INC2037,2026-09-14 08:50:30,Malware,Critical,North Korea,Web Server,HTTPS,443,6092,3766123,322,2.0,IDS,6.5,Yes,0.0
+INC2038,2026-09-14 13:11:01,Phishing,Medium,China,Email Server,HTTPS,443,86,51441,23,1.0,Anomaly Detection (ML),1.5,Yes,0.0
+INC2039,2026-09-14 22:51:45,SQL Injection,Critical,Russia,Database Server,HTTP,80,488,374078,54,0.0,Anomaly Detection (ML),6.3,No,73.39
+INC2040,2026-09-14 23:14:47,Zero-Day Exploit,Medium,Russia,Cloud Storage,TCP,8080,2833,3481414,153,4.0,SIEM,3.5,No,298.96
+INC2041,2026-09-14 23:18:45,Man-in-the-Middle,High,China,VPN Gateway,UDP,161,3451,1094284,476,0.0,IDS,19.2,Yes,0.0
+INC2042,2026-09-15 02:07:59,Malware,Medium,Iran,Employee Workstation,TCP,445,722,523708,251,3.0,Manual Review,55.9,No,25.33
+INC2043,2026-09-15 09:34:01,Phishing,Low,Russia,Email Server,SMTP,25,99,70313,27,2.0,Antivirus,16.1,Yes,0.0
+INC2044,2026-09-15 14:49:24,Phishing,Medium,Nigeria,Employee Workstation,HTTP,80,63,32689,60,2.0,Antivirus,16.4,Yes,0.0
+INC2045,2026-09-15 16:05:27,Phishing,Critical,Iran,Email Server,SMTP,25,141,68131,36,1.0,Firewall,4.1,No,18.14
+INC2046,2026-09-15 16:46:36,Phishing,Low,Russia,Employee Workstation,SMTP,25,38,27452,8,1.0,Manual Review,67.9,No,26.18
+INC2047,2026-09-16 00:29:16,Malware,Medium,Iran,Cloud Storage,HTTP,80,1560,1195943,231,1.0,Manual Review,92.1,Yes,0.0
+INC2048,2026-09-16 03:25:18,DDoS,High,Iran,Web Server,ICMP,0,41404,4281221,551,2.0,Firewall,3.5,Yes,0.0
+INC2049,2026-09-16 16:09:55,Phishing,Low,Brazil,Employee Workstation,SMTP,25,14,9698,50,3.0,IDS,8.6,No,15.09
+INC2050,2026-09-16 21:28:51,Phishing,Low,China,Employee Workstation,HTTPS,443,167,163362,19,3.0,Antivirus,4.6,Yes,0.0
+INC2051,2026-09-17 02:13:32,Brute Force,Medium,India,VPN Gateway,SSH,22,1983,349991,885,,,14.0,Yes,0.0
+INC2052,2026-09-17 07:43:59,Man-in-the-Middle,Medium,Vietnam,VPN Gateway,HTTPS,443,5154,3246240,602,0.0,Antivirus,23.9,Yes,0.0
+INC2053,2026-09-17 11:55:40,Malware,High,Russia,Employee Workstation,HTTPS,443,653,569352,191,4.0,Antivirus,21.0,Yes,0.0
+INC2054,2026-09-17 12:39:06,Malware,Medium,Brazil,Email Server,HTTPS,443,2758,1959576,106,0.0,Manual Review,32.8,Yes,0.0
+INC2055,2026-09-17 13:01:35,Malware,Medium,Brazil,Employee Workstation,HTTP,80,3386,1914709,553,1.0,Manual Review,22.1,Yes,0.0
+INC2056,2026-09-17 18:40:42,Malware,High,USA,Email Server,HTTP,80,4265,3334347,190,2.0,Firewall,11.7,Yes,0.0
+INC2057,2026-09-17 19:16:07,Malware,Critical,Vietnam,Employee Workstation,HTTPS,443,1564,535898,190,0.0,IDS,3.4,Yes,0.0
+INC2058,2026-09-17 23:25:56,DDoS,Medium,China,Application Server,HTTPS,443,112650,7503710,2869,2.0,Firewall,7.0,No,0.0
+INC2059,2026-09-18 10:40:26,Phishing,Low,India,Email Server,SMTP,25,219,178105,22,1.0,SIEM,1.7,Yes,0.0
+INC2060,2026-09-18 11:32:42,Phishing,Medium,Nigeria,Employee Workstation,HTTPS,443,149,89574,10,2.0,SIEM,4.6,No,12.81
+INC2061,2026-09-18 12:56:58,SQL Injection,Medium,,Application Server,HTTPS,443,581,281527,212,4.0,Firewall,11.2,Yes,0.0
+INC2062,2026-09-18 14:30:18,Malware,Low,China,Employee Workstation,HTTP,80,1007,350898,147,1.0,Firewall,10.6,No,85.79
+INC2063,2026-09-18 16:48:33,Phishing,High,China,Employee Workstation,SMTP,25,60,30826,15,2.0,Manual Review,61.5,Yes,0.0
+INC2064,2026-09-18 19:07:01,Zero-Day Exploit,Critical,Vietnam,Database Server,HTTPS,443,931,998814,77,1.0,Firewall,5.1,Yes,0.0
+INC2065,2026-09-19 00:38:45,DDoS,High,India,Email Server,UDP,1900,55539,5688647,1650,5.0,IDS,19.7,Yes,0.0
+INC2066,2026-09-19 02:48:01,DDoS,Medium,Russia,Application Server,UDP,53,192421,14918925,3444,2.0,Antivirus,55.0,No,0.0
+INC2067,2026-09-19 03:13:40,Ransomware,High,USA,Database Server,SSH,22,5139,5068030,337,4.0,Antivirus,,No,266.92
+INC2068,2026-09-19 03:56:35,Brute Force,Medium,North Korea,VPN Gateway,SSH,22,1444,202079,158,132.0,Antivirus,20.6,No,10.55
+INC2069,2026-09-19 10:41:09,Malware,High,Brazil,Web Server,HTTPS,443,1008,507666,525,,IDS,8.4,Yes,0.0
+INC2070,2026-09-19 23:04:00,DDoS,Medium,China,Web Server,HTTPS,443,106996,8753608,4108,2.0,IDS,4.7,Yes,0.0
+INC2071,2026-09-20 03:28:23,Ransomware,Critical,Brazil,Cloud Storage,HTTPS,443,4655,4164141,1917,5.0,IDS,3.6,Yes,0.0
+INC2072,2026-09-20 04:00:01,DDoS,High,Vietnam,Web Server,TCP,445,155109,10407977,1118,3.0,SIEM,3.8,No,0.0
+INC2073,2026-09-20 06:14:30,Ransomware,Critical,Russia,Employee Workstation,TCP,3389,10820,12047467,760,7.0,Firewall,15.7,No,83.85
+INC2074,2026-09-20 06:20:09,Ransomware,Critical,North Korea,Employee Workstation,TCP,1433,8169,7436542,1301,3.0,IDS,10.5,Yes,0.0
+INC2075,2026-09-20 20:56:59,DDoS,Medium,USA,Web Server,TCP,445,181142,14788980,1399,1.0,Antivirus,20.7,Yes,0.0
+INC2076,2026-09-21 01:07:34,Zero-Day Exploit,Critical,Vietnam,Email Server,HTTPS,443,3582,2823695,210,1.0,Manual Review,43.1,No,567.31
+INC2077,2026-09-21 05:52:52,Malware,High,Iran,Application Server,HTTPS,443,2128,820670,84,1.0,Antivirus,13.1,Yes,0.0
+INC2078,2026-09-21 08:01:08,Malware,Critical,Nigeria,Application Server,UDP,1900,1525,1024680,200,3.0,IDS,4.8,Yes,0.0
+INC2079,2026-09-21 08:31:51,Phishing,Low,Iran,Employee Workstation,HTTPS,443,128,84214,24,0.0,IDS,27.1,No,12.33
+INC2080,2026-09-21 13:08:38,Phishing,Low,India,Email Server,HTTPS,443,57,40283,29,2.0,Firewall,6.7,Yes,0.0
+INC2081,2026-09-21 15:12:48,Phishing,Medium,North Korea,Employee Workstation,SMTP,25,43,20428,12,2.0,SIEM,5.0,Yes,0.0
+INC2082,2026-09-21 16:26:57,Man-in-the-Middle,Medium,Iran,Employee Workstation,TCP,1433,1001,348079,253,3.0,SIEM,6.6,No,53.8
+INC2083,2026-09-21 18:03:29,Phishing,Low,China,Employee Workstation,HTTPS,443,212,182147,8,0.0,IDS,15.9,Yes,0.0
+INC2084,2026-09-21 21:08:22,DDoS,High,Russia,Web Server,UDP,1900,118474,8031796,1196,2.0,Manual Review,62.9,No,0.0
+INC2085,2026-09-22 10:22:18,Ransomware,Critical,North Korea,Employee Workstation,HTTPS,443,1893,2599636,1546,5.0,Anomaly Detection (ML),12.8,No,258.24
+INC2086,2026-09-22 13:19:41,SQL Injection,High,Vietnam,Application Server,HTTP,80,730,527781,134,0.0,Firewall,5.2,Yes,0.0
+INC2087,2026-09-22 19:28:38,DDoS,Medium,Brazil,Web Server,ICMP,0,34644,3615814,3652,6.0,SIEM,,Yes,0.0
+INC2088,2026-09-22 20:48:52,Man-in-the-Middle,High,China,Employee Workstation,HTTP,80,4539,2825908,550,1.0,IDS,10.6,Yes,0.0
+INC2089,2026-09-23 01:56:42,Zero-Day Exploit,Critical,China,Cloud Storage,TCP,1433,3567,2896069,182,2.0,Antivirus,,No,556.22
+INC2090,2026-09-23 05:00:07,Malware,High,USA,Application Server,HTTPS,443,3401,1222610,81,0.0,Anomaly Detection (ML),,Yes,0.0
+INC2091,2026-09-23 19:16:32,DDoS,High,Russia,Web Server,HTTP,80,30566,3150168,1806,3.0,Firewall,6.2,No,0.0
+INC2092,2026-09-23 22:29:46,Zero-Day Exploit,Critical,China,Cloud Storage,HTTP,80,508,558913,128,2.0,Manual Review,50.5,No,111.98
+INC2093,2026-09-24 18:36:46,Man-in-the-Middle,High,Germany,Employee Workstation,HTTPS,443,2400,946950,619,0.0,Anomaly Detection (ML),7.6,Yes,0.0
+INC2094,2026-09-25 00:57:50,Man-in-the-Middle,High,USA,Cloud Storage,HTTP,80,1217,454531,149,2.0,Antivirus,17.6,Yes,0.0
+INC2095,2026-09-25 01:16:32,Malware,Medium,China,Application Server,HTTP,80,2875,2037856,345,1.0,Anomaly Detection (ML),3.6,Yes,0.0
+INC2096,2026-09-25 01:37:20,Malware,High,Russia,Cloud Storage,HTTP,80,2158,743639,389,2.0,Manual Review,50.5,Yes,0.0
+INC2097,2026-09-25 12:11:49,Phishing  ,Medium,India,Email Server,HTTPS,443,128,55593,62,2.0,Anomaly Detection (ML),10.3,Yes,0.0
+INC2098,2026-09-25 14:08:44,Phishing,Low,Nigeria,Employee Workstation,SMTP,25,54,36744,15,2.0,Firewall,6.1,No,38.29
+INC2099,2026-09-25 15:17:13,Malware,High,Iran,Web Server,TCP,8080,1249,467928,1112,0.0,Manual Review,115.0,Yes,0.0
+INC2100,2026-09-26 00:50:05,Malware,Medium,Germany,IoT Devices,TCP,8080,2123,1395719,116,2.0,SIEM,6.1,Yes,0.0
+INC2101,2026-09-26 02:53:13,Ransomware,Critical,Iran,Application Server,HTTPS,443,3752,4403287,1936,10.0,Anomaly Detection (ML),1.1,No,127.73
+INC2102,2026-09-27 00:23:24,Brute Force,Medium,Iran,Employee Workstation,SSH,22,4023,846611,529,142.0,Manual Review,175.8,No,18.8
+INC2103,2026-09-27 00:34:50,SQL Injection,Critical,Iran,Database Server,HTTP,80,1376,850230,55,1.0,SIEM,2.1,No,149.17
+INC2104,2026-09-27 08:19:01,Man-in-the-Middle,Medium,India,Cloud Storage,HTTP,80,1750,725301,646,1.0,Antivirus,24.9,No,31.76
+INC2105,2026-09-27 16:34:29,Man-in-the-Middle,Medium,Iran,VPN Gateway,HTTP,80,2872,2027626,224,2.0,Manual Review,35.1,No,55.1
+INC2106,2026-09-27 20:13:23,DDoS,Medium,Russia,Web Server,HTTP,80,68063,6585082,2022,1.0,IDS,5.4,Yes,0.0
+INC2107,2026-09-27 21:39:07,DDoS,High,Iran,Web Server,UDP,123,29174,3260110,3265,0.0,Firewall,11.1,Yes,0.0
+INC2108,2026-09-27 22:28:31,DDoS,High,China,Web Server,ICMP,0,54259,3732087,1187,2.0,Anomaly Detection (ML),1.2,Yes,0.0
+INC2109,2026-09-28 01:38:48,Ransomware,Critical,USA,Employee Workstation,TCP,8080,4818,6272346,789,6.0,Manual Review,28.9,No,163.37
+INC2110,2026-09-28 02:49:34,Brute Force,Medium,Brazil,Employee Workstation,TCP,8080,4060,546096,175,132.0,,20.8,Yes,0.0
+INC2111,2026-09-28 03:56:31,Zero-Day Exploit,Medium,USA,Cloud Storage,UDP,123,702,804572,352,1.0,Anomaly Detection (ML),4.0,Yes,0.0
+INC2112,2026-09-28 10:11:35,Phishing,Medium,Nigeria,Email Server,SMTP,25,54,24805,22,0.0,IDS,21.0,No,29.52
+INC2113,2026-09-28 13:16:00,Zero-Day Exploit,Critical,Nigeria,Web Server,HTTPS,443,2239,1887074,101,2.0,IDS,6.4,No,904.41
+INC2114,2026-09-28 22:44:11,SQL Injection,Medium,USA,Web Server,HTTPS,443,236,181216,63,0.0,Antivirus,19.9,Yes,0.0
+INC2115,2026-09-29 06:17:41,Malware,Critical,Russia,Employee Workstation,HTTPS,443,1067,441101,505,2.0,IDS,,Yes,0.0
+INC2116,2026-09-29 07:11:23,Brute Force,Medium,USA,Employee Workstation,SSH,22,1721,256835,1949,112.0,SIEM,3.2,No,15.56
+INC2117,2026-09-29 16:55:34,Malware,Medium,North Korea,Employee Workstation,UDP,53,1507,1071085,142,0.0,IDS,22.9,Yes,0.0
+INC2118,2026-09-29 23:30:15,Man-in-the-Middle,High,Russia,VPN Gateway,HTTP,80,7054,2110124,311,3.0,IDS,24.7,No,112.75
+INC2119,2026-09-30 00:28:05,DDoS,High,Vietnam,Database Server,HTTP,80,74382,6542625,1376,3.0,Firewall,7.7,No,0.0
+INC2120,2026-09-30 02:12:59,Brute Force,Low,China,VPN Gateway,SSH,22,2398,394843,558,124.0,Antivirus,19.3,No,76.46
+INC2121,2026-09-30 06:15:16,Phishing,Medium,North Korea,Employee Workstation,SMTP,25,25,18264,19,1.0,Antivirus,25.9,Yes,0.0
+INC2122,2026-09-30 10:06:12,Phishing,Low,Vietnam,Employee Workstation,HTTPS,443,70,54690,20,0.0,IDS,29.1,No,41.65
+INC2123,2026-09-30 11:48:56,Phishing,Medium,China,Email Server,SMTP,25,187,99159,10,5.0,SIEM,5.2,Yes,0.0
+INC2124,2026-09-30 13:16:25,Phishing,Low,North Korea,Email Server,HTTP,80,225,113704,10,1.0,Firewall,4.7,Yes,0.0
+INC2125,2026-09-30 14:51:59,Phishing,Low,Russia,Employee Workstation,SMTP,25,109,79457,35,2.0,IDS,10.5,Yes,0.0
+INC2126,2026-09-30 17:29:28,Man-in-the-Middle,Medium,Russia,IoT Devices,TCP,445,1789,1151420,266,1.0,Firewall,13.3,Yes,0.0
+INC2127,2026-10-01 03:24:01,Brute Force,Medium,Russia,Database Server,SSH,22,5951,582882,1156,105.0,SIEM,20.4,Yes,0.0
+INC2128,2026-10-01 05:16:09, Brute Force,Low,North Korea,VPN Gateway,TCP,1433,1904,241739,787,145.0,IDS,8.4,Yes,0.0
+INC2129,2026-10-01 09:20:17,Malware,Low,Russia,Email Server,TCP,445,2962,1642750,143,1.0,Manual Review,59.5,Yes,0.0
+INC2130,2026-10-01 09:22:29,Phishing,Medium,Iran,Employee Workstation,HTTPS,443,69,58653,47,1.0,Anomaly Detection (ML),3.6,Yes,0.0
+INC2131,2026-10-01 15:25:19,Zero-Day Exploit,Critical,China,Application Server,TCP,445,645,817270,76,0.0,IDS,14.9,Yes,0.0
+INC2132,2026-10-01 21:45:42,DDoS,Medium,China,VPN Gateway,HTTP,80,225503,18489175,2153,3.0,Anomaly Detection (ML),4.7,Yes,0.0
+INC2133,2026-10-01 23:17:22,DDoS,High,Russia,Web Server,UDP,123,222259,22107124,1279,3.0,Antivirus,4.9,Yes,0.0
+INC2134,2026-10-02 07:40:56,Man-in-the-Middle,Medium,Russia,Employee Workstation,UDP,161,3817,1972579,257,1.0,Antivirus,50.2,Yes,0.0
+INC2135,2026-10-02 09:19:46,DDoS,Medium,Nigeria,Web Server,TCP,1433,78561,5493427,998,0.0,Manual Review,108.7,Yes,0.0
+INC2136,2026-10-02 12:25:42,Phishing,High,Iran,Employee Workstation,SMTP,25,54,42132,30,1.0,Manual Review,84.6,No,11.97
+INC2137,2026-10-02 16:19:38,Phishing,Low,Russia,Email Server,SMTP,25,144,99064,68,1.0,Antivirus,12.9,Yes,0.0
+INC2138,2026-10-02 18:55:54,Phishing,Medium,Russia,Employee Workstation,SMTP,25,167,126130,17,1.0,IDS,11.0,No,26.72
+INC2139,2026-10-02 19:29:05,SQL Injection,High,Germany,Database Server,HTTPS,443,879,823452,453,0.0,Firewall,4.6,Yes,0.0
+INC2140,2026-10-02 22:46:06,DDoS,High,Iran,Application Server,UDP,161,39647,4212487,968,1.0,Anomaly Detection (ML),5.0,Yes,0.0
+INC2141,2026-10-03 01:41:56,Ransomware,High,China,Database Server,TCP,8080,5285,4936960,655,6.0,Anomaly Detection (ML),2.9,No,516.33
+INC2142,2026-10-03 22:57:06,DDoS,Medium,USA,Web Server,TCP,1433,78026,7720855,3428,0.0,Antivirus,23.4,Yes,0.0
+INC2143,2026-10-04 01:01:17,DDoS,Medium,Russia,Application Server,TCP,445,123577,9805445,1229,2.0,IDS,7.4,Yes,0.0
+INC2144,2026-10-04 03:57:42,Ransomware,Critical,China,Employee Workstation,HTTP,80,6686,8414974,855,10.0,Antivirus,4.7,No,314.81
+INC2145,2026-10-04 23:23:38,Zero-Day Exploit,Critical,USA,Application Server,TCP,8080,1055,1366421,225,0.0,Anomaly Detection (ML),4.1,No,566.4
+INC2146,2026-10-05 00:44:02,Zero-Day Exploit,Critical,Russia,Database Server,TCP,445,1636,1108833,57,2.0,SIEM,0.6,No,385.86
+INC2147,2026-10-05 04:49:52,Brute Force,Low,Russia,Employee Workstation,SSH,22,1426,212070,608,115.0,IDS,17.4,Yes,0.0
+INC2148,2026-10-05 04:56:40,Brute Force,Medium,,VPN Gateway,SSH,22,4183,659488,1324,131.0,Manual Review,29.6,Yes,0.0
+INC2149,2026-10-05 12:27:11,Phishing,Medium,USA,Email Server,SMTP,25,255,163057,21,,SIEM,6.6,Yes,0.0
+INC2150,2026-10-05 18:10:48,DDoS,Medium,Iran,Database Server,TCP,445,148705,8336213,4456,4.0,IDS,6.6,Yes,0.0
+INC2151,2026-10-06 07:25:40,Man-in-the-Middle,Medium,Iran,VPN Gateway,HTTPS,443,1121,747707,190,2.0,Firewall,8.2,Yes,0.0
+INC2152,2026-10-06 08:57:01,Man-in-the-Middle,Low,North Korea,Application Server,TCP,1433,7848,5342511,804,4.0,Manual Review,62.2,No,273.14
+INC2153,2026-10-06 14:09:33,Phishing,Low,North Korea,Employee Workstation,HTTP,80,63,46770,6,3.0,Anomaly Detection (ML),5.0,Yes,0.0
+INC2154,2026-10-06 17:08:25,Malware,Medium,Vietnam,Email Server,HTTP,80,9075,4717414,127,2.0,Firewall,11.0,Yes,0.0
+INC2155,2026-10-07 02:14:52,Malware,Critical,North Korea,Employee Workstation,HTTPS,443,1316,497219,190,3.0,SIEM,2.6,Yes,0.0
+INC2156,2026-10-07 03:21:15,Brute Force,Medium,Iran,Employee Workstation,SSH,22,9235,1257663,547,135.0,Firewall,5.7,No,14.49
+INC2157,2026-10-07 13:15:13,Phishing,High,Russia,Employee Workstation,HTTP,80,160,80991,14,2.0,SIEM,17.0,Yes,0.0
+INC2158,2026-10-07 22:29:50,DDoS,High,Nigeria,Web Server,TCP,1433,117642,9892917,3388,2.0,IDS,,Yes,0.0
+INC2159,2026-10-08 07:41:00,SQL Injection,High,USA,Database Server,HTTP,80,417,272453,133,1.0,IDS,17.4,Yes,0.0
+INC2160,2026-10-08 07:44:45,Malware,High,Nigeria,Employee Workstation,HTTPS,443,3200,2507923,400,0.0,Antivirus,10.1,Yes,0.0
+INC2161,2026-10-08 08:01:52,Phishing,Low,China,Cloud Storage,SMTP,25,25,20356,5,5.0,Firewall,,Yes,0.0
+INC2162,2026-10-08 15:05:37,Phishing,Medium,Nigeria,Email Server,SMTP,25,162,79286,23,1.0,IDS,7.8,Yes,0.0
+INC2163,2026-10-08 16:37:24,DDoS,High,Nigeria,IoT Devices,TCP,3389,106932,11822669,2029,1.0,Anomaly Detection (ML),3.9,No,0.0
+INC2164,2026-10-08 20:48:08,Zero-Day Exploit,Critical,India,Application Server,HTTPS,443,518,309269,161,2.0,Anomaly Detection (ML),2.3,Yes,0.0
+INC2165,2026-10-09 02:06:10,Ransomware,High,Nigeria,Database Server,HTTPS,443,4757,4562731,1673,3.0,Firewall,8.6,No,414.12
+INC2166,2026-10-09 04:54:16,Brute Force,High,China,Web Server,SSH,22,2901,586056,269,131.0,IDS,17.1,No,24.79
+INC2167,2026-10-09 05:28:35,Brute Force,Low,Brazil,VPN Gateway,TCP,445,3394,408312,567,133.0,Manual Review,125.1,Yes,0.0
+INC2168,2026-10-09 13:15:34,Phishing,Low,India,Cloud Storage,HTTPS,443,197,145612,27,1.0,Anomaly Detection (ML),15.2,No,144.79
+INC2169,2026-10-09 17:15:29,Man-in-the-Middle,High,Iran,Employee Workstation,TCP,8080,1993,1025265,379,1.0,Firewall,22.1,Yes,0.0
+INC2170,2026-10-09 21:24:27,DDoS,High,Russia,IoT Devices,ICMP,0,192881,14484419,2705,0.0,SIEM,4.4,Yes,0.0
+INC2171,2026-10-10 00:58:51,Brute Force,High,Iran,VPN Gateway,HTTPS,443,1606,310968,464,141.0,Antivirus,14.2,Yes,0.0
+INC2172,2026-10-10 01:59:21,Zero-Day Exploit,High,China,Cloud Storage,TCP,1433,3825,3761499,72,2.0,Antivirus,7.6,No,167.41
+INC2173,2026-10-10 02:34:15,Brute Force,Medium,Vietnam,VPN Gateway,TCP,3389,1282,163392,415,148.0,Antivirus,9.1,Yes,0.0
+INC2174,2026-10-10 03:10:48,Zero-Day Exploit,High,China,VPN Gateway,HTTP,80,2037,2148510,175,0.0,Firewall,4.0,Yes,0.0
+INC2175,2026-10-10 04:24:55,Brute Force,Low,USA,IoT Devices,SSH,22,1362,259283,252,144.0,SIEM,1.9,Yes,0.0
+INC2176,2026-10-10 13:06:18,Phishing,Medium,North Korea,Email Server,SMTP,25,53,31817,81,0.0,Antivirus,13.6,Yes,0.0
+INC2177,2026-10-10 17:45:11,Malware,Medium,India,Employee Workstation,TCP,8080,1192,527180,172,0.0,IDS,25.4,Yes,0.0
+INC2178,2026-10-10 18:04:54,Malware,Medium,Vietnam,IoT Devices,TCP,8080,574,330360,195,0.0,SIEM,8.9,Yes,0.0
+INC2179,2026-10-10 19:28:40,DDoS,High,Brazil,Web Server,UDP,161,96322,11708582,1987,2.0,Anomaly Detection (ML),17.0,Yes,0.0
+INC2180,2026-10-11 00:39:06,DDoS,High,China,Web Server,HTTP,80,190177,19222135,2024,3.0,Firewall,14.7,Yes,0.0
+INC2181,2026-10-11 01:29:03,DDoS,Medium,Vietnam,VPN Gateway,ICMP,0,159745,13834542,467,0.0,Manual Review,30.5,Yes,0.0
+INC2182,2026-10-11 06:42:03,Malware,High,North Korea,Employee Workstation,HTTP,80,1329,926831,227,2.0,Antivirus,13.1,Yes,0.0
+INC2183,2026-10-11 09:15:19,DDoS,Low,India,Application Server,HTTPS,443,196520,12631285,1240,5.0,SIEM,4.9,Yes,0.0
+INC2184,2026-10-11 10:31:18,Malware,Critical,Brazil,Email Server,HTTPS,443,948,626598,592,4.0,Antivirus,19.3,No,88.89
+INC2185,2026-10-11 14:06:36,SQL Injection,Critical,China,Web Server,HTTP,80,471,564152,107,0.0,Firewall,12.9,No,197.79
+INC2186,2026-10-11 14:56:36,Malware,Critical,Vietnam,Employee Workstation,TCP,1433,3512,1445840,114,4.0,IDS,12.7,No,47.79
+INC2187,2026-10-12 05:13:36,Ransomware,High,USA,Employee Workstation,HTTPS,443,6696,6977870,1363,4.0,SIEM,5.2,No,490.6
+INC2188,2026-10-12 10:27:34,Phishing,Medium,Iran,Employee Workstation,SMTP,25,59,25077,37,2.0,IDS,31.7,No,14.4
+INC2188,2026-10-12 10:27:34,Phishing,Medium,Iran,Employee Workstation,SMTP,25,59,25077,37,2.0,IDS,31.7,No,14.4
+INC2189,2026-10-12 12:19:18,Phishing,Low,Russia,Email Server,HTTPS,443,173,126951,32,2.0,SIEM,6.2,Yes,0.0
+INC2190,2026-10-12 15:42:56,Malware,Medium,Russia,Employee Workstation,HTTP,80,1277,915567,117,3.0,Firewall,6.2,Yes,0.0
+INC2191,2026-10-12 22:48:15,Malware,Critical,China,Web Server,TCP,445,1337,486805,154,3.0,Anomaly Detection (ML),1.3,No,38.82
+INC2192,2026-10-13 02:47:40,Malware,High,Russia,Employee Workstation,HTTPS,443,2523,1808007,569,1.0,Anomaly Detection (ML),4.0,Yes,0.0
+INC2193,2026-10-13 09:08:02,Phishing,Low,Iran,Employee Workstation,HTTPS,443,27,18838,14,1.0,Antivirus,21.1,Yes,0.0
+INC2194,2026-10-13 21:31:09,DDoS,Medium,Nigeria,VPN Gateway,HTTP,80,327704,37995238,1832,1.0,Manual Review,67.0,No,0.0
+INC2195,2026-10-14 00:21:28,Ransomware,Critical,Vietnam,Cloud Storage,SSH,22,9122,10276239,1497,5.0,SIEM,7.5,Yes,0.0
+INC2196,2026-10-14 06:23:11,Brute Force,Low,Vietnam,VPN Gateway,TCP,8080,6763,904212,597,110.0,SIEM,4.6,Yes,0.0
+INC2197,2026-10-14 07:29:06,DDoS,Medium,USA,VPN Gateway,UDP,161,184812,12488189,1502,1.0,Firewall,9.4,Yes,0.0
+INC2198,2026-10-14 10:17:16,Phishing,Medium,Nigeria,Employee Workstation,SMTP,25,25,18405,9,1.0,SIEM,2.0,No,44.55
+INC2199,2026-10-14 10:21:02,Phishing,Low,Nigeria,Employee Workstation,SMTP,25,261,222615,10,1.0,IDS,4.7,Yes,0.0
+INC2200,2026-10-14 14:03:46,Malware,High,Russia,Application Server,HTTPS,443,1871,971574,390,1.0,IDS,14.9,No,216.63
+INC2201,2026-10-14 17:35:33,Malware,Medium,North Korea,Employee Workstation,HTTPS,443,1756,1185890,184,3.0,SIEM,5.6,No,26.43
+INC2202,2026-10-14 20:26:59,DDoS,Low,Russia,Web Server,UDP,123,141329,14451403,756,1.0,IDS,2.5,Yes,0.0
+INC2203,2026-10-14 20:44:27,Malware,High,Nigeria,IoT Devices,HTTP,80,1161,515660,358,0.0,SIEM,10.3,Yes,0.0
+INC2204,2026-10-14 21:52:19,Zero-Day Exploit,Critical,North Korea,Database Server,HTTP,80,1868,1138242,106,3.0,IDS,5.0,Yes,0.0
+INC2205,2026-10-15 02:47:05,Malware,Critical,Brazil,Employee Workstation,UDP,1900,1845,615532,57,1.0,Anomaly Detection (ML),2.7,Yes,0.0
+INC2206,2026-10-15 04:48:43,Phishing,Low,,Email Server,HTTPS,443,72,44623,23,1.0,IDS,24.9,No,13.41
+INC2207,2026-10-15 04:51:36,Brute Force,Medium,China,Employee Workstation,SSH,22,7824,1148669,206,124.0,IDS,10.7,Yes,0.0
+INC2208,2026-10-15 07:05:58,Malware,High,Iran,Employee Workstation,HTTPS,443,1019,350238,389,4.0,Anomaly Detection (ML),2.4,Yes,0.0
+INC2209,2026-10-15 12:28:14,Phishing,Medium,North Korea,Employee Workstation,SMTP,25,22,13467,29,0.0,IDS,9.7,Yes,0.0
+INC2210,2026-10-16 03:39:47,DDoS,High,Iran,Web Server,HTTP,80,74535,5395819,3656,3.0,IDS,,Yes,0.0
+INC2211,2026-10-16 05:11:54,Phishing,Medium,Russia,Employee Workstation,HTTPS,443,67,59559,47,1.0,Antivirus,7.4,Yes,0.0
+INC2212,2026-10-16 05:54:20,Phishing,Critical,Iran,Email Server,HTTPS,443,80,53850,24,1.0,SIEM,6.7,No,36.82
+INC2213,2026-10-16 09:05:38,Brute Force,Critical,Nigeria,VPN Gateway,SSH,22,1392,129352,677,135.0,Anomaly Detection (ML),3.6,Yes,0.0
+INC2214,2026-10-16 12:25:39,Phishing,Medium,Brazil,Employee Workstation,HTTP,80,347,223870,56,3.0,SIEM,15.9,No,54.54
+INC2215,2026-10-16 13:21:21,DDoS,High,Russia,Application Server,UDP,1900,46122,3871491,2124,0.0,Anomaly Detection (ML),5.1,Yes,0.0
+INC2216,2026-10-17 01:21:41,Zero-Day Exploit,Critical,Russia,Application Server,HTTPS,443,936,504850,47,1.0,Antivirus,3.9,No,182.71
+INC2217,2026-10-17 03:24:15,Ransomware,Critical,India,Employee Workstation,HTTP,80,17688,15413042,649,4.0,Anomaly Detection (ML),3.9,Yes,0.0
+INC2218,2026-10-17 20:21:04,DDoS,Medium,India,Cloud Storage,ICMP,0,81913,5531603,1540,1.0,SIEM,15.9,Yes,0.0
+INC2219,2026-10-17 23:09:02, Brute Force,High,China,Employee Workstation,SSH,22,638,63471,313,119.0,Firewall,9.7,Yes,0.0
+INC2220,2026-10-18 01:00:56,Zero-Day Exploit,Critical,Russia,Cloud Storage,TCP,3389,3244,4352669,110,2.0,Manual Review,21.3,No,250.49
+INC2221,2026-10-18 15:21:37,Phishing,Medium,Vietnam,Employee Workstation,SMTP,25,84,55076,62,2.0,IDS,14.0,Yes,0.0
+INC2222,2026-10-18 20:12:33,DDoS,Critical,India,Application Server,TCP,445,35995,2681582,6138,2.0,Antivirus,,Yes,0.0
+INC2223,2026-10-18 23:59:33,DDoS,High,USA,Web Server,HTTP,80,98290,7331742,6238,0.0,Manual Review,14.4,Yes,0.0
+INC2224,2026-10-19 00:17:56,Brute Force,Low,China,Web Server,TCP,1433,3455,613136,844,127.0,SIEM,3.7,Yes,0.0
+INC2225,2026-10-19 02:12:17, Brute Force,High,Iran,VPN Gateway,SSH,22,3514,584803,594,135.0,IDS,3.7,Yes,0.0
+INC2226,2026-10-19 12:32:19,Phishing,Medium,USA,Email Server,SMTP,25,87,38578,77,4.0,Firewall,25.2,Yes,0.0
+INC2227,2026-10-19 20:48:43,DDOS ,High,China,VPN Gateway,TCP,3389,107563,12043469,2278,1.0,Manual Review,31.2,No,0.0
+INC2228,2026-10-19 21:38:37,DDoS,High,China,Application Server,TCP,8080,94462,7178403,1463,0.0,Antivirus,8.1,Yes,0.0
+INC2229,2026-10-19 22:24:30,Zero-Day Exploit,High,Russia,IoT Devices,HTTPS,443,1969,1327265,148,1.0,SIEM,7.1,Yes,0.0
+INC2230,2026-10-19 22:33:16,Zero-Day Exploit,Critical,North Korea,Web Server,TCP,445,1882,1189685,76,2.0,SIEM,1.0,No,371.75
+INC2231,2026-10-20 06:23:43,Phishing,Critical,USA,Email Server,HTTPS,443,32,28141,35,2.0,IDS,4.0,No,20.47
+INC2232,2026-10-20 06:34:05,Phishing,Low,China,Employee Workstation,HTTP,80,100,58993,10,1.0,IDS,8.6,Yes,0.0
+INC2233,2026-10-20 09:21:37,Malware,Critical,USA,Employee Workstation,UDP,123,1597,695311,157,3.0,Antivirus,7.5,Yes,0.0
+INC2234,2026-10-20 10:39:17,Malware,Medium,China,Employee Workstation,UDP,53,2453,874814,622,2.0,SIEM,6.1,No,69.08
+INC2235,2026-10-20 11:07:25,SQL Injection,Medium,China,Database Server,HTTPS,443,798,682362,166,3.0,Antivirus,20.1,Yes,0.0
+INC2236,2026-10-20 22:56:27,ddos,Medium,Germany,VPN Gateway,HTTP,80,54416,5065738,1277,2.0,Antivirus,17.2,Yes,0.0
+INC2237,2026-10-21 03:33:03,Ransomware,High,Vietnam,Employee Workstation,HTTPS,443,8997,8747112,757,2.0,IDS,6.4,No,2002.8
+INC2238,2026-10-21 12:17:07,Malware,Medium,India,Employee Workstation,HTTPS,443,3635,2462970,87,2.0,SIEM,4.0,Yes,0.0
+INC2239,2026-10-21 13:39:30,Phishing,Low,USA,Email Server,SMTP,25,221,148302,41,1.0,Anomaly Detection (ML),9.2,No,22.35
+INC2240,2026-10-21 14:31:55,SQL Injection,Critical,Brazil,Web Server,HTTPS,443,2030,1336782,73,1.0,IDS,4.6,Yes,0.0
+INC2241,2026-10-21 17:01:14,SQL Injection,Critical,Russia,Database Server,HTTP,80,1122,984941,102,2.0,IDS,8.5,Yes,0.0
+INC2242,2026-10-22 06:25:46,SQL Injection,High,Russia,Web Server,HTTP,80,1054,548736,128,3.0,SIEM,7.7,Yes,0.0
+INC2243,2026-10-22 10:03:01,DDoS,Medium,USA,VPN Gateway,HTTP,80,36588,3214084,5787,0.0,Anomaly Detection (ML),9.4,Yes,0.0
+INC2244,2026-10-22 19:22:42,SQL Injection,High,USA,Database Server,TCP,8080,1662,1319701,90,2.0,Firewall,13.2,No,127.7
+INC2245,2026-10-22 19:36:40,Man-in-the-Middle,High,Russia,Email Server,UDP,53,1045,595923,771,3.0,Antivirus,15.9,Yes,0.0
+INC2246,2026-10-23 03:23:03,Brute Force,Critical,USA,Employee Workstation,SSH,22,948,153783,1144,122.0,Antivirus,12.4,Yes,0.0
+INC2247,2026-10-23 04:06:36,Ransomware,Critical,Russia,Employee Workstation,SSH,22,3540,4183491,2243,2.0,Anomaly Detection (ML),1.3,No,1307.46
+INC2248,2026-10-23 08:25:09,Man-in-the-Middle,Low,China,Employee Workstation,HTTPS,443,1179,555709,1109,1.0,Firewall,8.3,No,289.67
+INC2249,2026-10-23 11:28:06,SQL Injection,High,USA,Web Server,HTTP,80,706,718732,97,1.0,Manual Review,78.4,Yes,0.0
+INC2250,2026-10-23 13:55:24,Malware,Medium,India,Employee Workstation,HTTPS,443,800,498507,313,4.0,Firewall,2.8,Yes,0.0
+INC2251,2026-10-23 19:16:04,DDoS,High,China,Application Server,TCP,3389,290610,35609816,836,2.0,Antivirus,14.7,Yes,0.0
+INC2252,2026-10-23 21:24:06,DDoS,Medium,Russia,VPN Gateway,TCP,445,39266,2715865,1032,2.0,Anomaly Detection (ML),2.2,Yes,0.0
+INC2253,2026-10-23 22:10:38,DDoS,Critical,China,Database Server,TCP,3389,76642,8925147,2246,2.0,SIEM,3.9,Yes,0.0
+INC2254,2026-10-23 23:55:53,Zero-Day Exploit,Critical,Vietnam,Cloud Storage,HTTPS,443,1751,1614790,170,0.0,SIEM,3.7,No,140.51
+INC2255,2026-10-24 21:03:30,DDoS,Medium,Russia,IoT Devices,ICMP,0,192784,19820792,2444,0.0,Antivirus,10.0,Yes,0.0
+INC2256,2026-10-24 23:50:25,Zero-Day Exploit,Critical,Germany,VPN Gateway,HTTP,80,433,259059,104,3.0,Manual Review,34.5,No,230.55
+INC2257,2026-10-25 00:52:47,Brute Force,Low,Germany,Application Server,SSH,22,3037,396916,301,117.0,Antivirus,23.9,Yes,0.0
+INC2258,2026-10-25 02:09:46,Ransomware,Critical,India,Database Server,SSH,22,5915,7760899,1874,3.0,SIEM,4.1,No,81.99
+INC2259,2026-10-25 03:33:18,DDoS,Medium,Iran,Cloud Storage,ICMP,0,219166,17202933,5731,0.0,Antivirus,31.2,Yes,0.0
+INC2260,2026-10-25 03:55:13,Malware,Critical,China,Application Server,HTTPS,443,1420,609497,592,3.0,Anomaly Detection (ML),2.3,No,93.68
+INC2261,2026-10-25 04:27:09,Brute Force,High,China,Employee Workstation,SSH,22,1795,344940,304,144.0,IDS,,Yes,0.0
+INC2262,2026-10-25 08:37:04,DDoS,Medium,North Korea,VPN Gateway,ICMP,0,78343,9664423,1182,3.0,Anomaly Detection (ML),7.1,Yes,0.0
+INC2263,2026-10-25 08:45:48,SQL Injection,High,North Korea,Application Server,HTTPS,443,221,204156,77,2.0,SIEM,4.1,Yes,0.0
+INC2264,2026-10-25 19:17:25,Zero-Day Exploit,High,Russia,Application Server,TCP,8080,3543,4814149,152,2.0,Antivirus,46.3,Yes,0.0
+INC2265,2026-10-25 20:34:23,DDoS,Low,India,Application Server,UDP,123,14849,943752,1283,2.0,Firewall,14.8,No,0.0
+INC2266,2026-10-25 23:34:31,Brute Force,High,China,IoT Devices,TCP,445,1763,236767,592,119.0,IDS,5.6,Yes,0.0
+INC2267,2026-10-26 00:22:46,Malware,High,Vietnam,Employee Workstation,HTTP,80,1514,1070909,69,1.0,IDS,10.0,No,178.95
+INC2268,2026-10-26 02:51:32,Brute Force,Medium,China,VPN Gateway,SSH,22,3705,728770,2106,123.0,Antivirus,8.3,Yes,0.0
+INC2269,2026-10-26 04:37:18,Brute Force,Medium,USA,Application Server,SSH,22,7692,741637,265,145.0,Anomaly Detection (ML),3.6,Yes,0.0
+INC2270,2026-10-27 00:10:08,Brute Force,Critical,Nigeria,VPN Gateway,SSH,22,2308,264155,627,119.0,Antivirus,10.0,Yes,0.0
+INC2271,2026-10-27 03:22:27,Brute Force,Medium,China,Web Server,SSH,22,2330,267467,303,121.0,Firewall,15.6,Yes,0.0
+INC2272,2026-10-27 04:06:12,Zero-Day Exploit,High,China,Database Server,TCP,1433,838,489364,104,2.0,Antivirus,12.8,No,587.73
+INC2273,2026-10-27 11:15:14,Malware,High,India,Employee Workstation,HTTP,80,1692,946960,380,0.0,Anomaly Detection (ML),4.8,Yes,0.0
+INC2274,2026-10-27 16:31:51,Phishing,Medium,China,Employee Workstation,HTTPS,443,135,87287,18,0.0,Anomaly Detection (ML),14.0,Yes,0.0
+INC2275,2026-10-27 18:58:53,Man-in-the-Middle,Medium,Nigeria,VPN Gateway,TCP,3389,12070,7733790,422,1.0,Firewall,17.3,Yes,0.0
+INC2276,2026-10-27 19:10:02,Malware,Medium,Germany,Employee Workstation,HTTPS,443,2170,941929,234,2.0,Manual Review,115.6,Yes,0.0
+INC2276,2026-10-27 19:10:02,Malware,Medium,Germany,Employee Workstation,HTTPS,443,2170,941929,234,2.0,Manual Review,115.6,Yes,0.0
+INC2277,2026-10-28 03:57:28,SQL Injection,Critical,China,Web Server,HTTP,80,351,307997,28,1.0,Antivirus,4.4,Yes,0.0
+INC2278,2026-10-28 11:23:42,Phishing,Low,USA,Email Server,HTTPS,443,96,73766,46,1.0,SIEM,21.2,Yes,0.0
+INC2279,2026-10-28 13:38:29,Phishing,Medium,North Korea,Email Server,HTTPS,443,116,99618,13,1.0,IDS,35.7,Yes,0.0
+INC2280,2026-10-28 14:30:54,Phishing,Medium,India,Employee Workstation,SMTP,25,155,140637,9,0.0,Firewall,7.9,Yes,0.0
+INC2281,2026-10-28 18:10:06,Malware,High,India,Employee Workstation,TCP,8080,1780,554758,484,1.0,Anomaly Detection (ML),3.0,Yes,0.0
+INC2282,2026-10-28 19:25:24,Malware,Medium,Iran,Application Server,HTTP,80,1862,1072450,441,3.0,Firewall,13.9,Yes,0.0
+INC2283,2026-10-28 20:08:56,Phishing,Medium,India,Cloud Storage,HTTPS,443,71,60075,29,2.0,Antivirus,16.0,No,19.2
+INC2284,2026-10-28 20:21:07,DDoS,Critical,China,Application Server,UDP,161,173190,16712736,1253,0.0,Firewall,9.2,Yes,0.0
+INC2285,2026-10-28 22:15:09,DDoS,High,Vietnam,Email Server,ICMP,0,170168,15935808,1823,2.0,Firewall,4.1,Yes,0.0
+INC2286,2026-10-28 23:32:57,Zero-Day Exploit,Critical,Germany,Database Server,HTTPS,443,1468,1071610,126,1.0,Firewall,,No,76.0
+INC2287,2026-10-29 03:32:35,Brute Force,Low,,IoT Devices,SSH,22,1590,290522,1200,138.0,Antivirus,6.5,Yes,0.0
+INC2288,2026-10-29 08:02:56,SQL Injection,High,China,Database Server,HTTP,80,717,382912,90,2.0,IDS,15.0,Yes,0.0
+INC2289,2026-10-29 18:54:52,Phishing,Medium,Germany,Email Server,HTTPS,443,166,112320,8,,IDS,18.1,No,22.57
+INC2290,2026-10-29 19:34:51,Phishing,Low,Brazil,Employee Workstation,HTTPS,443,85,45882,32,1.0,Anomaly Detection (ML),2.0,No,21.1
+INC2291,2026-10-30 02:28:23,Phishing,Low,Vietnam,Employee Workstation,SMTP,25,160,74985,31,1.0,Firewall,7.5,No,13.06
+INC2292,2026-10-30 05:47:27,Malware,Low,Russia,IoT Devices,HTTPS,443,3469,1312554,68,0.0,Firewall,11.1,Yes,0.0
+INC2293,2026-10-30 08:08:40,Man-in-the-Middle,Critical,North Korea,VPN Gateway,HTTP,80,5824,3326483,320,1.0,Firewall,11.5,Yes,0.0
+INC2294,2026-10-30 10:13:46,Phishing,High,,Employee Workstation,SMTP,25,347,194688,6,0.0,Anomaly Detection (ML),4.0,Yes,0.0
+INC2295,2026-10-30 10:15:12,Malware,High,,Cloud Storage,HTTPS,443,1867,1252725,396,4.0,Anomaly Detection (ML),5.5,No,36.93
+INC2296,2026-10-30 18:23:08,Phishing,Low,Nigeria,Email Server,HTTPS,443,92,64939,11,0.0,SIEM,2.6,No,39.04
+INC2297,2026-10-30 18:32:43,SQL Injection,High,Vietnam,Database Server,HTTP,80,448,274051,216,3.0,SIEM,3.5,Yes,0.0
+INC2298,2026-10-30 23:44:11,DDoS,High,Iran,Web Server,ICMP,0,32496,2652847,900,0.0,Firewall,,Yes,0.0
+INC2299,2026-10-31 03:55:39,SQL Injection,High,USA,Web Server,HTTPS,443,1430,1787080,54,1.0,Anomaly Detection (ML),1.8,Yes,0.0
+INC2300,2026-10-31 04:19:41,Ransomware,Critical,Russia,Employee Workstation,SSH,22,3946,4847148,550,5.0,SIEM,8.3,No,2375.79
+INC2301,2026-10-31 11:30:58,Malware,Low,Brazil,Employee Workstation,HTTPS,443,1231,407765,281,3.0,IDS,9.6,Yes,0.0
+INC2302,2026-10-31 21:37:44,DDoS,Medium,China,Web Server,UDP,53,56943,5138778,3375,2.0,SIEM,11.3,No,0.0
+INC2303,2026-10-31 23:22:18,Ransomware,Critical,Russia,Employee Workstation,TCP,3389,10016,12413621,1637,4.0,Antivirus,12.7,No,451.14
+INC2304,2026-11-01 05:04:46,Ransomware,Critical,China,Application Server,SSH,22,5769,7167155,846,2.0,IDS,10.8,Yes,0.0
+INC2305,2026-11-01 06:13:39,Zero-Day Exploit,Critical,USA,Web Server,TCP,8080,551,384630,103,0.0,Anomaly Detection (ML),3.8,No,143.43
+INC2306,2026-11-01 10:58:02,Malware,High,Russia,Employee Workstation,HTTPS,443,933,682131,193,4.0,Manual Review,118.6,Yes,0.0
+INC2307,2026-11-01 14:04:04,Phishing,Medium,Nigeria,Email Server,HTTPS,443,63,39236,6,1.0,Antivirus,9.3,No,17.88
+INC2308,2026-11-01 18:54:12,DDoS,Critical,Vietnam,Application Server,UDP,53,50660,4066679,3969,2.0,IDS,7.6,Yes,0.0
+INC2309,2026-11-01 19:56:35,DDoS,Critical,,Cloud Storage,UDP,1900,58791,4029658,6148,1.0,IDS,1.7,No,0.0
+INC2310,2026-11-01 22:04:10,DDoS,High,Russia,Cloud Storage,ICMP,0,45350,3799587,1637,1.0,SIEM,8.8,Yes,0.0
+INC2311,2026-11-01 22:34:58,Brute Force,Medium,Brazil,Employee Workstation,TCP,1433,1574,285757,1677,108.0,SIEM,7.6,Yes,0.0
+INC2312,2026-11-02 04:49:54,Brute Force,High,China,Web Server,SSH,22,3922,462872,1042,141.0,Manual Review,8.5,Yes,0.0
+INC2313,2026-11-02 10:37:17,Malware,Medium,Iran,Employee Workstation,HTTPS,443,1372,781912,262,1.0,Firewall,5.3,Yes,0.0
+INC2314,2026-11-02 12:59:14,Malware,Medium,India,Employee Workstation,TCP,445,5289,2656278,129,1.0,Manual Review,56.3,Yes,0.0
+INC2315,2026-11-02 15:26:11,Phishing,Medium,Russia,Email Server,SMTP,25,60,41918,9,0.0,IDS,13.5,Yes,0.0
+INC2316,2026-11-03 01:56:30,DDoS,Medium,Iran,Application Server,ICMP,0,58716,3872804,2596,0.0,Antivirus,10.8,Yes,0.0
+INC2317,2026-11-03 03:18:26,Malware,Medium,Russia,Cloud Storage,HTTPS,443,1762,780730,694,1.0,IDS,5.1,No,21.45
+INC2318,2026-11-03 04:11:37,Man-in-the-Middle,High,India,Cloud Storage,HTTP,80,2950,1478086,121,6.0,Anomaly Detection (ML),1.3,No,65.63
+INC2319,2026-11-03 05:27:52,Ransomware,Critical,North Korea,Cloud Storage,HTTPS,443,9773,12196803,1263,9.0,Firewall,5.8,No,813.74
+INC2320,2026-11-03 07:33:04,Brute Force,High,Russia,VPN Gateway,SSH,22,4360,613399,598,135.0,SIEM,7.3,Yes,0.0
+INC2321,2026-11-03 10:43:10,Man-in-the-Middle,Medium,Germany,Web Server,UDP,53,1711,859676,325,1.0,Antivirus,33.8,No,26.93
+INC2322,2026-11-03 10:52:19,Phishing,High,USA,Employee Workstation,SMTP,25,127,89623,19,0.0,Antivirus,42.1,Yes,0.0
+INC2323,2026-11-03 11:21:20,Malware,High,Russia,Employee Workstation,HTTPS,443,6042,3852656,247,1.0,Antivirus,9.0,Yes,0.0
+INC2324,2026-11-03 13:14:28,Phishing,Medium,Russia,Employee Workstation,SMTP,25,156,127061,13,0.0,Anomaly Detection (ML),5.3,Yes,0.0
+INC2325,2026-11-03 13:38:42,DDoS,High,North Korea,IoT Devices,ICMP,0,169509,19099399,7543,1.0,SIEM,6.6,Yes,0.0
+INC2326,2026-11-03 14:15:26,Phishing,Medium,USA,Employee Workstation,SMTP,25,39,24662,22,3.0,,73.7,Yes,0.0
+INC2327,2026-11-03 21:48:44,SQL Injection,Critical,North Korea,Database Server,HTTP,80,469,526129,48,1.0,IDS,8.6,Yes,0.0
+INC2328,2026-11-03 22:49:05,DDoS,Medium,North Korea,VPN Gateway,ICMP,0,80462,6825264,2106,1.0,Anomaly Detection (ML),2.8,Yes,0.0
+INC2329,2026-11-04 00:50:52,SQL Injection,High,Russia,Web Server,HTTP,80,1191,729532,73,1.0,IDS,18.3,Yes,0.0
+INC2330,2026-11-04 04:51:09,Zero-Day Exploit,Critical,Vietnam,Database Server,HTTPS,443,1807,1688739,111,2.0,Firewall,23.3,Yes,0.0
+INC2331,2026-11-04 22:32:20,SQL Injection,Medium,North Korea,Database Server,HTTP,80,289,262039,102,1.0,Antivirus,41.4,Yes,0.0
+INC2332,2026-11-04 22:47:33,DDoS,Critical,Iran,Web Server,TCP,445,184825,18605103,2827,1.0,Anomaly Detection (ML),2.7,Yes,0.0
+INC2333,2026-11-04 23:10:22,Zero-Day Exploit,Critical,Brazil,Web Server,HTTP,80,515,612649,410,5.0,IDS,6.5,No,141.17
+INC2334,2026-11-05 00:47:52,DDoS,Critical,China,Application Server,TCP,3389,43559,3372628,3190,1.0,Antivirus,8.9,Yes,0.0
+INC2335,2026-11-05 01:10:57,SQL Injection,High,Nigeria,Application Server,HTTP,80,1001,1070063,226,0.0,Firewall,3.5,Yes,0.0
+INC2336,2026-11-05 02:41:23,Malware,Low,India,Web Server,TCP,8080,2074,1780235,511,5.0,SIEM,5.0,Yes,0.0
+INC2337,2026-11-05 06:17:20,Phishing,High,China,Employee Workstation,HTTP,80,103,77150,7,1.0,Anomaly Detection (ML),2.5,Yes,0.0
+INC2338,2026-11-05 06:51:31,Zero-Day Exploit,Critical,Iran,Web Server,UDP,1900,2388,1821816,126,0.0,Manual Review,28.6,No,290.24
+INC2339,2026-11-05 06:57:44,Malware,Medium,Iran,Employee Workstation,TCP,3389,2777,1365687,178,2.0,Anomaly Detection (ML),2.0,Yes,0.0
+INC2340,2026-11-05 12:33:26,Brute Force,Low,China,Application Server,SSH,22,4328,929886,629,128.0,SIEM,4.3,Yes,0.0
+INC2341,2026-11-05 19:16:48,Zero-Day Exploit,Critical,Russia,Cloud Storage,UDP,161,547,616755,148,0.0,SIEM,2.3,No,122.75
+INC2342,2026-11-05 22:10:07,Malware,High,,Employee Workstation,TCP,445,3611,1919176,161,0.0,Firewall,13.5,No,20.19
+INC2343,2026-11-06 01:17:52,DDoS,Medium,North Korea,Web Server,UDP,1900,71306,8058058,837,3.0,Firewall,5.4,Yes,0.0
+INC2344,2026-11-06 04:00:55,Malware,High,India,Employee Workstation,TCP,8080,917,286077,382,0.0,Manual Review,42.6,No,12.55
+INC2345,2026-11-06 04:59:59,Brute Force,Medium,China,Employee Workstation,SSH,22,1148,146639,694,134.0,Firewall,10.7,Yes,0.0
+INC2346,2026-11-06 08:14:42,Man-in-the-Middle,Medium,Vietnam,VPN Gateway,HTTP,80,2620,1259931,396,1.0,Manual Review,21.1,Yes,0.0
+INC2347,2026-11-06 08:24:49,PHISHING ,High,Russia,Cloud Storage,SMTP,25,66,41608,5,1.0,IDS,7.9,No,20.35
+INC2348,2026-11-06 13:48:37,Phishing,Low,China,Employee Workstation,HTTP,80,65,37075,31,1.0,Firewall,4.4,Yes,0.0
+INC2349,2026-11-06 14:16:12,Phishing,Critical,China,Email Server,HTTP,80,207,113858,42,1.0,IDS,5.7,Yes,0.0
+INC2349,2026-11-06 14:16:12,Phishing,Critical,China,Email Server,HTTP,80,207,113858,42,1.0,IDS,5.7,Yes,0.0
+INC2350,2026-11-06 19:00:44,Man-in-the-Middle,Medium,Russia,VPN Gateway,TCP,1433,1807,727609,127,0.0,IDS,7.2,Yes,0.0
+INC2351,2026-11-06 21:45:35,DDoS,Medium,India,VPN Gateway,ICMP,0,70130,4799712,1234,1.0,Firewall,8.1,Yes,0.0
+INC2352,2026-11-06 22:20:48,Zero-Day Exploit,High,Brazil,Cloud Storage,SSH,22,2564,3505231,194,2.0,IDS,4.9,Yes,0.0
+INC2353,2026-11-07 01:08:03,Ransomware,High,Iran,Database Server,TCP,8080,10077,10063294,813,7.0,Firewall,11.0,No,1026.42
+INC2354,2026-11-07 02:15:03,Ransomware,Critical,India,Employee Workstation,TCP,3389,5697,6530048,533,4.0,Firewall,1.7,No,290.17
+INC2355,2026-11-07 02:57:51,Zero-Day Exploit,Critical,China,VPN Gateway,HTTPS,443,1572,1424925,83,2.0,Antivirus,8.9,No,104.24
+INC2356,2026-11-07 03:50:34,Ransomware,High,India,Cloud Storage,TCP,1433,8419,8428397,915,3.0,SIEM,1.5,No,278.13
+INC2357,2026-11-07 05:39:49,Malware,Medium,Russia,Database Server,HTTP,80,751,684045,118,1.0,Anomaly Detection (ML),2.8,No,73.58
+INC2358,2026-11-07 15:52:57,DDoS,High,Brazil,Web Server,UDP,123,89995,8938962,2068,3.0,SIEM,5.6,Yes,0.0
+INC2359,2026-11-07 20:16:04,DDoS,Medium,China,Web Server,TCP,1433,96785,7482521,3390,0.0,Anomaly Detection (ML),4.7,No,0.0
+INC2360,2026-11-07 21:25:15,DDoS,High,Iran,IoT Devices,UDP,161,72480,6415813,2421,3.0,Firewall,8.9,Yes,0.0
+INC2361,2026-11-08 00:43:51,Brute Force,Low,Brazil,VPN Gateway,SSH,22,2521,333811,177,114.0,Antivirus,29.0,Yes,0.0
+INC2362,2026-11-08 03:40:53,Ransomware,Critical,North Korea,Application Server,HTTPS,443,8425,9509684,1443,6.0,Firewall,5.0,No,674.42
+INC2363,2026-11-08 04:30:46,DDoS,High,Russia,Application Server,UDP,161,124017,8395959,1569,3.0,Firewall,3.5,No,0.0
+INC2364,2026-11-08 12:48:53,Malware,High,Germany,Employee Workstation,HTTP,80,2913,2197729,490,0.0,Firewall,7.7,No,343.28
+INC2365,2026-11-08 18:56:26,SQL Injection,Medium,Russia,Application Server,TCP,445,907,1164946,82,4.0,Firewall,17.3,Yes,0.0
+INC2366,2026-11-09 02:09:54,DDoS,Critical,USA,VPN Gateway,ICMP,0,140548,16235502,4859,2.0,Firewall,2.1,Yes,0.0
+INC2367,2026-11-09 03:06:03,Brute Force,Medium,USA,VPN Gateway,SSH,22,3086,560787,766,131.0,IDS,4.4,Yes,0.0
+INC2368,2026-11-09 03:15:23,Malware,Medium,China,Database Server,TCP,3389,822,421283,310,0.0,Antivirus,12.4,No,58.66
+INC2369,2026-11-09 10:38:26,Phishing,Low,India,Email Server,SMTP,25,33,25154,37,1.0,SIEM,9.9,Yes,0.0
+INC2370,2026-11-09 15:19:10,Phishing,Medium,Nigeria,Employee Workstation,HTTPS,443,51,26625,61,2.0,Manual Review,73.7,No,6.64
+INC2371,2026-11-09 16:32:53,Phishing,Medium,Vietnam,Employee Workstation,SMTP,25,93,42233,12,1.0,Firewall,10.0,Yes,0.0
+INC2372,2026-11-09 17:42:37,Malware,Critical,Vietnam,Database Server,HTTP,80,1565,647286,340,2.0,Anomaly Detection (ML),2.1,Yes,0.0
+INC2373,2026-11-09 22:43:02,SQL Injection,Critical,Russia,Web Server,HTTP,80,1040,1108480,112,,Manual Review,14.9,Yes,0.0
+INC2374,2026-11-09 23:20:56,Malware,Critical,China,Email Server,HTTP,80,2540,950130,155,0.0,Anomaly Detection (ML),2.8,No,60.42
+INC2375,2026-11-09 23:41:36,DDoS,Critical,Nigeria,Web Server,UDP,53,38258,2941785,3296,1.0,Anomaly Detection (ML),6.5,Yes,0.0
+INC2376,2026-11-10 01:32:43,Brute Force  ,Medium,India,VPN Gateway,SSH,22,2556,226573,515,139.0,Antivirus,22.4,Yes,0.0
+INC2377,2026-11-10 03:58:31,Brute Force,Low,USA,VPN Gateway,SSH,22,925,178089,331,128.0,SIEM,13.7,Yes,0.0
+INC2378,2026-11-10 04:00:11,SQL Injection,High,USA,Database Server,HTTPS,443,347,308414,12,2.0,Anomaly Detection (ML),1.8,Yes,0.0
+INC2379,2026-11-10 21:47:32,DDoS,High,Germany,Web Server,HTTP,80,46994,4673941,3277,1.0,Anomaly Detection (ML),4.7,Yes,0.0
+INC2380,2026-11-11 01:12:13,Phishing,Low,Iran,Employee Workstation,SMTP,25,196,169156,21,3.0,SIEM,13.9,Yes,0.0
+INC2381,2026-11-11 05:04:30,Brute Force,Medium,,VPN Gateway,SSH,22,2609,283203,362,120.0,Antivirus,15.9,Yes,0.0
+INC2382,2026-11-11 06:54:48,Man-in-the-Middle,Medium,Brazil,VPN Gateway,HTTP,80,2520,1450616,1081,0.0,Manual Review,83.1,No,310.97
+INC2383,2026-11-11 09:11:48,Phishing,High,North Korea,Employee Workstation,HTTP,80,120,81200,22,0.0,SIEM,7.4,No,24.97
+INC2383,2026-11-11 09:11:48,Phishing,High,North Korea,Employee Workstation,HTTP,80,120,81200,22,0.0,SIEM,7.4,No,24.97
+INC2384,2026-11-11 09:54:33,Phishing,Medium,Russia,Employee Workstation,SMTP,25,125,79831,20,2.0,SIEM,8.5,No,56.65
+INC2385,2026-11-11 10:44:35,Phishing,Medium,India,Email Server,HTTPS,443,127,101802,17,0.0,IDS,16.0,Yes,0.0
+INC2386,2026-11-11 15:07:31,Malware,Medium,Brazil,Email Server,HTTP,80,1880,1249758,515,1.0,IDS,13.0,Yes,0.0
+INC2387,2026-11-11 16:50:02,Phishing,Medium,Iran,Email Server,SMTP,25,80,30992,22,,Firewall,14.3,No,24.45
+INC2388,2026-11-11 18:31:00,DDoS,High,Brazil,Email Server,UDP,1900,56780,5162903,7242,3.0,Manual Review,36.6,No,0.0
+INC2389,2026-11-11 20:30:56,DDoS,Critical,China,Web Server,HTTP,80,58026,5239115,4176,3.0,Antivirus,12.1,Yes,0.0
+INC2390,2026-11-12 05:44:43,Malware,High,Germany,Employee Workstation,HTTP,80,4892,3773393,147,1.0,SIEM,8.5,Yes,0.0
+INC2391,2026-11-12 07:01:06,Phishing,Low,Russia,Email Server,SMTP,25,39,33612,11,2.0,Antivirus,20.3,No,71.3
+INC2392,2026-11-12 21:00:42,Zero-Day Exploit,High,North Korea,Database Server,UDP,123,1736,1195931,227,2.0,Manual Review,38.0,No,206.61
+INC2393,2026-11-12 23:17:26,Zero-Day Exploit,High,North Korea,Email Server,TCP,8080,458,454152,178,0.0,Anomaly Detection (ML),5.5,Yes,0.0
+INC2394,2026-11-13 04:59:49,DDoS,High,Nigeria,Cloud Storage,HTTP,80,64189,4326871,649,2.0,Manual Review,55.3,No,0.0
+INC2395,2026-11-13 08:17:22,Malware,Medium,North Korea,Employee Workstation,HTTPS,443,1542,1223963,450,4.0,Anomaly Detection (ML),2.9,Yes,0.0
+INC2396,2026-11-13 09:26:13,Phishing,High,China,Employee Workstation,SMTP,25,180,92703,24,2.0,SIEM,3.3,Yes,0.0
+INC2397,2026-11-13 11:44:35,Malware,Low,Nigeria,Employee Workstation,TCP,3389,1293,473398,504,1.0,Antivirus,27.4,Yes,0.0
+INC2398,2026-11-13 11:49:38,Malware,High,,Web Server,TCP,8080,2894,1338116,440,1.0,SIEM,8.4,Yes,0.0
+INC2399,2026-11-13 13:10:38,Phishing,Low,Nigeria,Employee Workstation,HTTPS,443,116,81550,8,1.0,SIEM,2.0,Yes,0.0
+INC2400,2026-11-13 14:09:30,SQL Injection,Medium,Russia,Web Server,HTTP,80,664,587429,121,3.0,IDS,38.2,No,92.64
+INC2401,2026-11-14 00:10:17,Ransomware,High,Nigeria,Employee Workstation,TCP,3389,33310,49524067,1337,5.0,Anomaly Detection (ML),6.1,No,2724.33
+INC2402,2026-11-14 00:54:13,DDoS,High,North Korea,IoT Devices,TCP,3389,147910,13556326,4860,3.0,Manual Review,58.1,No,0.0
+INC2403,2026-11-14 01:28:05,Brute Force,Low,China,VPN Gateway,SSH,22,5849,753255,1624,116.0,SIEM,22.1,Yes,0.0
+INC2404,2026-11-14 06:16:54,Phishing,Medium,Brazil,Email Server,SMTP,25,149,100942,16,4.0,Firewall,10.1,Yes,0.0
+INC2405,2026-11-14 11:16:47,Malware,High,India,Cloud Storage,HTTPS,443,3061,1683036,229,3.0,Anomaly Detection (ML),7.4,No,43.51
+INC2406,2026-11-14 12:44:18,ddos,High,Vietnam,Cloud Storage,UDP,53,256370,18310201,2534,0.0,IDS,18.5,Yes,0.0
+INC2407,2026-11-14 13:37:50,DDoS,High,China,IoT Devices,UDP,161,76626,4790411,1254,1.0,Firewall,11.3,Yes,0.0
+INC2408,2026-11-14 16:57:33,Malware,High,USA,Employee Workstation,HTTPS,443,2024,927265,351,0.0,Firewall,6.4,Yes,0.0
+INC2409,2026-11-14 18:52:52,SQL Injection,High,China,Database Server,TCP,8080,190,190127,131,2.0,Manual Review,20.9,Yes,0.0
+INC2410,2026-11-14 21:41:33,DDoS,High,Germany,Web Server,HTTP,80,54468,4207172,1001,4.0,IDS,,Yes,0.0
+INC2411,2026-11-15 00:48:41,Zero-Day Exploit,Critical,India,Application Server,HTTPS,443,669,655581,165,1.0,Manual Review,39.7,No,445.56
+INC2412,2026-11-15 02:12:30,Brute Force,Medium,Brazil,Employee Workstation,SSH,22,3453,438097,256,125.0,Manual Review,63.8,No,14.74
+INC2413,2026-11-15 02:26:45,Ransomware,High,Vietnam,Employee Workstation,SSH,22,15058,16753268,980,4.0,Manual Review,123.2,No,261.47
+INC2414,2026-11-15 07:01:12,Man-in-the-Middle,Medium,Russia,Cloud Storage,TCP,445,1875,1016322,1121,2.0,SIEM,7.0,Yes,0.0
+INC2415,2026-11-15 08:09:46,DDoS,Low,Iran,Web Server,UDP,1900,494079,44798333,2648,2.0,IDS,7.5,No,0.0
+INC2416,2026-11-15 13:59:06,Brute Force,Medium,China,VPN Gateway,SSH,22,4444,887874,152,120.0,Anomaly Detection (ML),2.8,Yes,0.0
+INC2417,2026-11-16 02:00:40,Zero-Day Exploit,Critical,China,Cloud Storage,HTTPS,443,1000,1001922,122,1.0,Firewall,4.9,No,146.6
+INC2418,2026-11-16 02:30:03,Malware,Critical,USA,IoT Devices,TCP,8080,2654,1920921,137,1.0,Firewall,2.1,No,24.0
+INC2419,2026-11-16 03:39:26,Zero-Day Exploit,Critical,China,Application Server,TCP,3389,882,1181692,419,1.0,Anomaly Detection (ML),2.7,No,149.14
+INC2420,2026-11-16 09:14:57,Man-in-the-Middle,High,Russia,VPN Gateway,HTTPS,443,1375,585151,854,2.0,IDS,18.9,No,138.09
+INC2421,2026-11-16 16:37:52,Malware,Medium,Russia,Employee Workstation,HTTPS,443,1039,818807,236,1.0,IDS,4.9,Yes,0.0
+INC2422,2026-11-16 23:53:30,DDoS,Medium,Russia,Web Server,HTTP,80,102687,7955308,971,3.0,IDS,15.3,Yes,0.0
+INC2423,2026-11-17 00:24:25,Phishing,Medium,Nigeria,Email Server,SMTP,25,233,131567,6,2.0,Anomaly Detection (ML),21.0,Yes,0.0
+INC2424,2026-11-17 01:53:04,Ransomware,Critical,Russia,Employee Workstation,HTTPS,443,20482,17383830,286,2.0,Manual Review,48.2,No,323.59
+INC2425,2026-11-17 03:15:49,Zero-Day Exploit,Critical,North Korea,Application Server,HTTPS,443,1376,1549639,161,1.0,IDS,6.2,No,505.84
+INC2426,2026-11-17 04:56:42,Malware,High,USA,Employee Workstation,TCP,8080,850,652354,70,2.0,SIEM,17.2,Yes,0.0
+INC2427,2026-11-17 09:28:10,Malware,Medium,India,Cloud Storage,TCP,3389,941,748718,228,3.0,SIEM,7.7,Yes,0.0
+INC2428,2026-11-17 12:08:03,Phishing,Medium,China,Employee Workstation,HTTP,80,69,52297,28,1.0,IDS,12.0,No,10.8
+INC2429,2026-11-17 12:58:02,Phishing,Medium,Brazil,Email Server,SMTP,25,25,13723,18,1.0,Firewall,12.0,No,42.38
+INC2430,2026-11-17 14:09:34,Phishing,Low,Russia,Email Server,HTTP,80,82,69999,11,2.0,SIEM,5.1,Yes,0.0
+INC2431,2026-11-17 15:34:38,Phishing,Low,North Korea,Email Server,HTTPS,443,54,33891,9,1.0,SIEM,10.5,Yes,0.0
+INC2432,2026-11-17 17:04:13,DDoS,Medium,USA,Cloud Storage,UDP,123,301584,31481633,4185,1.0,Anomaly Detection (ML),7.1,Yes,0.0
+INC2433,2026-11-17 17:14:34,Malware,Medium,Brazil,Employee Workstation,HTTPS,443,671,246225,180,0.0,Firewall,4.7,Yes,0.0
+INC2434,2026-11-18 00:58:59,DDoS,Medium,China,IoT Devices,TCP,1433,18614,1751109,1721,2.0,IDS,14.5,Yes,0.0
+INC2435,2026-11-18 12:08:59,Phishing,Low,Russia,Email Server,SMTP,25,93,68822,29,1.0,IDS,18.5,No,52.28
+INC2436,2026-11-18 13:55:11,Phishing,Medium,India,Employee Workstation,SMTP,25,164,99413,93,1.0,IDS,11.2,No,10.41
+INC2437,2026-11-18 16:57:40,Malware,Medium,Nigeria,Web Server,TCP,445,917,373055,216,0.0,Firewall,9.7,Yes,0.0
+INC2438,2026-11-18 17:11:40,SQL Injection,Critical,Germany,Database Server,HTTP,80,656,764916,96,1.0,Firewall,5.9,Yes,0.0
+INC2439,2026-11-18 18:32:54,DDoS,High,Iran,Web Server,HTTPS,443,278271,33039684,1374,2.0,Antivirus,7.8,Yes,0.0
+INC2440,2026-11-18 22:50:28,Man-in-the-Middle,Critical,North Korea,Cloud Storage,HTTPS,443,997,347675,686,0.0,Manual Review,60.7,Yes,0.0
+INC2441,2026-11-19 00:10:55,Zero-Day Exploit,High,Russia,Cloud Storage,HTTPS,443,1096,614995,166,1.0,IDS,11.6,Yes,0.0
+INC2441,2026-11-19 00:10:55,Zero-Day Exploit,High,Russia,Cloud Storage,HTTPS,443,1096,614995,166,1.0,IDS,11.6,Yes,0.0
+INC2442,2026-11-19 04:28:07,SQL Injection,Medium,USA,Database Server,HTTPS,443,1753,1071007,225,1.0,SIEM,5.3,Yes,0.0
+INC2443,2026-11-19 11:00:32,SQL Injection,Medium,North Korea,Database Server,HTTP,80,995,927237,48,1.0,Firewall,8.5,Yes,0.0
+INC2444,2026-11-19 11:54:16,Malware,Critical,Brazil,Employee Workstation,HTTPS,443,617,374723,96,4.0,SIEM,3.8,Yes,0.0
+INC2445,2026-11-19 14:29:05,Phishing,Low,China,Employee Workstation,SMTP,25,392,235208,17,0.0,Manual Review,35.7,Yes,0.0
+INC2446,2026-11-19 14:33:57,Malware,High,India,Employee Workstation,TCP,1433,1176,366056,427,3.0,IDS,12.8,No,50.72
+INC2447,2026-11-20 00:36:25,SQL Injection,High,Germany,Database Server,HTTP,80,294,215067,221,0.0,IDS,9.5,No,191.83
+INC2448,2026-11-20 07:34:52,Man-in-the-Middle,High,Russia,IoT Devices,HTTPS,443,1065,424138,409,2.0,Firewall,5.1,Yes,0.0
+INC2449,2026-11-20 11:12:06,DDoS,Medium,India,Web Server,UDP,123,129903,14902306,7823,0.0,Manual Review,48.4,Yes,0.0
+INC2450,2026-11-20 11:30:11,SQL Injection,Critical,Russia,Web Server,HTTP,80,2569,1741688,66,1.0,SIEM,11.8,No,97.91
+INC2451,2026-11-20 11:48:29,Man-in-the-Middle,Medium,Brazil,Email Server,UDP,161,6417,3297718,148,1.0,IDS,28.5,Yes,0.0
+INC2452,2026-11-20 14:17:00,Malware,Medium,China,Cloud Storage,TCP,445,2286,1089083,314,1.0,Antivirus,6.0,Yes,0.0
+INC2453,2026-11-21 04:40:00,Ransomware,High,China,Employee Workstation,SSH,22,1429,1405369,1486,7.0,Firewall,10.1,Yes,0.0
+INC2454,2026-11-21 04:52:05,Malware,Medium,China,Employee Workstation,HTTPS,443,2540,1285496,433,1.0,Manual Review,44.0,Yes,0.0
+INC2455,2026-11-21 19:03:08,Zero-Day Exploit,High,USA,Web Server,TCP,445,232,150550,181,0.0,Firewall,10.7,Yes,0.0
+INC2456,2026-11-22 00:02:03,DDoS,Medium,USA,Web Server,UDP,161,26006,1726915,3722,1.0,SIEM,14.4,Yes,0.0
+INC2457,2026-11-22 01:01:49,Ransomware,Critical,USA,Cloud Storage,TCP,3389,15494,21430249,1934,3.0,SIEM,1.2,No,910.56
+INC2458,2026-11-23 02:49:05,Brute Force,Medium,USA,VPN Gateway,SSH,22,1777,323127,310,114.0,Manual Review,71.0,Yes,0.0
+INC2459,2026-11-23 08:08:30,Malware,Medium,Russia,Database Server,TCP,8080,941,774779,245,3.0,Firewall,12.5,Yes,0.0
+INC2460,2026-11-23 11:48:44,Man-in-the-Middle,Medium,Brazil,VPN Gateway,TCP,8080,4684,1559230,808,0.0,SIEM,8.7,No,138.22
+INC2461,2026-11-23 20:46:33,SQL Injection,Critical,USA,Database Server,HTTPS,443,979,1151847,114,0.0,SIEM,3.1,Yes,0.0
+INC2462,2026-11-23 21:13:04,Malware,Medium,Russia,Database Server,TCP,445,1213,512502,218,1.0,Firewall,4.5,Yes,0.0
+INC2463,2026-11-23 23:02:53,DDoS,High,North Korea,Application Server,UDP,53,118058,8420462,2071,1.0,SIEM,5.0,Yes,0.0
+INC2464,2026-11-24 06:54:18,Phishing,Low,Russia,Cloud Storage,SMTP,25,130,87381,50,3.0,Antivirus,12.1,No,7.93
+INC2465,2026-11-24 11:19:17,DDoS,Low,Nigeria,Application Server,ICMP,0,49849,5299676,1867,0.0,IDS,7.9,No,0.0
+INC2466,2026-11-24 14:48:30,Phishing,Medium,Vietnam,Employee Workstation,SMTP,25,52,49792,44,5.0,SIEM,10.2,Yes,0.0
+INC2467,2026-11-24 18:09:04,SQL Injection,Medium,Brazil,Web Server,HTTP,80,1140,609526,42,1.0,Antivirus,11.4,No,55.9
+INC2468,2026-11-24 20:31:06,DDoS,High,Vietnam,Web Server,ICMP,0,90242,6959566,1635,1.0,IDS,6.2,Yes,0.0
+INC2469,2026-11-25 18:44:50,Man-in-the-Middle,High,Nigeria,Web Server,TCP,3389,1928,812567,1239,1.0,IDS,4.0,Yes,0.0
+INC2470,2026-11-25 18:56:59,Phishing,Medium,Russia,Employee Workstation,HTTPS,443,78,65994,17,2.0,Anomaly Detection (ML),,Yes,0.0
+INC2471,2026-11-25 19:35:29,Phishing,High,Nigeria,Email Server,SMTP,25,134,88089,23,0.0,Manual Review,128.2,No,15.04
+INC2472,2026-11-25 23:33:20,Zero-Day Exploit,Critical,China,Web Server,HTTP,80,957,531415,111,2.0,SIEM,4.9,No,324.9
+INC2473,2026-11-26 04:44:35,Brute Force,Medium,Brazil,VPN Gateway,SSH,22,2445,446993,255,117.0,Anomaly Detection (ML),3.2,Yes,0.0
+INC2474,2026-11-26 07:54:30,Man-in-the-Middle,Medium,Brazil,VPN Gateway,HTTPS,443,5833,2137915,695,0.0,Manual Review,124.3,Yes,0.0
+INC2475,2026-11-26 16:12:54,Phishing,Medium,North Korea,Employee Workstation,SMTP,25,62,46349,18,1.0,IDS,18.9,Yes,0.0
+INC2476,2026-11-27 01:02:49,Brute Force,Medium,Vietnam,VPN Gateway,SSH,22,1775,337027,365,119.0,IDS,24.0,No,28.21
+INC2477,2026-11-27 02:42:09,DDoS,High,China,VPN Gateway,HTTP,80,46881,5049382,862,3.0,Anomaly Detection (ML),6.1,Yes,0.0
+INC2478,2026-11-27 09:47:18,Man-in-the-Middle,Critical,China,VPN Gateway,TCP,445,1900,669444,260,1.0,Manual Review,39.9,Yes,0.0
+INC2479,2026-11-27 12:24:22,SQL Injection,High,Iran,Web Server,HTTPS,443,609,555344,40,2.0,Antivirus,23.3,Yes,0.0
+INC2480,2026-11-27 14:46:50,Malware,Medium,Iran,Employee Workstation,HTTPS,443,1371,1018707,419,3.0,IDS,19.2,No,41.64
+INC2481,2026-11-27 21:46:30,DDoS,Medium,China,IoT Devices,UDP,161,37951,2344211,648,2.0,Antivirus,12.9,Yes,0.0
+INC2482,2026-11-27 23:16:46,Brute Force,Critical,Brazil,VPN Gateway,SSH,22,4092,638310,438,167.0,Firewall,1.8,No,11.48
+INC2483,2026-11-28 02:27:15,DDoS,High,Iran,Application Server,HTTP,80,98881,10614223,1771,2.0,SIEM,2.7,Yes,0.0
+INC2484,2026-11-28 02:34:16,Zero-Day Exploit,Critical,China,Web Server,HTTPS,443,993,1038555,123,0.0,SIEM,7.3,No,125.05
+INC2485,2026-11-28 03:00:26,Brute Force,Medium,China,Application Server,SSH,22,1588,212451,368,159.0,SIEM,6.2,Yes,0.0
+INC2486,2026-11-28 12:05:38,Man-in-the-Middle,High,USA,Cloud Storage,TCP,8080,4980,2404923,204,2.0,SIEM,2.9,Yes,0.0
+INC2487,2026-11-28 21:38:54,DDoS,Critical,Nigeria,Web Server,HTTPS,443,52254,3834144,5240,0.0,IDS,6.8,Yes,0.0
+INC2488,2026-11-28 22:58:23,DDoS,Critical,,Application Server,UDP,53,75772,7607232,3257,1.0,IDS,7.5,Yes,0.0
+INC2489,2026-11-29 02:04:15,Brute Force,High,Brazil,VPN Gateway,SSH,22,7497,943209,371,109.0,IDS,10.5,Yes,0.0
+INC2490,2026-11-29 05:52:33,Brute Force,High,Brazil,Employee Workstation,SSH,22,5151,817583,602,134.0,Anomaly Detection (ML),17.3,Yes,0.0
+INC2491,2026-11-29 08:29:47,Phishing,Medium,USA,Employee Workstation,SMTP,25,127,52930,11,1.0,Firewall,12.7,No,51.58
+INC2492,2026-11-29 17:44:46,Malware,Medium,Russia,Employee Workstation,HTTPS,443,713,561867,149,1.0,Firewall,38.5,Yes,0.0
+INC2493,2026-11-30 03:27:53,Ransomware,High,USA,Cloud Storage,HTTPS,443,22236,26619749,436,6.0,Anomaly Detection (ML),1.8,Yes,0.0
+INC2494,2026-11-30 10:37:09,Malware,High,North Korea,Application Server,TCP,8080,2250,1668867,317,1.0,SIEM,7.0,No,5.59
+INC2495,2026-11-30 10:59:59,Phishing,Low,Nigeria,Email Server,SMTP,25,65,47440,49,1.0,Antivirus,19.3,Yes,0.0
+INC2496,2026-11-30 14:02:09,Phishing,Medium,Nigeria,Email Server,HTTP,80,67,33527,32,2.0,Manual Review,50.2,No,10.9
+INC2497,2026-11-30 16:13:21,Phishing,Low,Iran,Employee Workstation,SMTP,25,444,264004,29,0.0,Firewall,16.2,No,20.13
+INC2498,2026-11-30 16:27:13,SQL Injection,High,North Korea,Web Server,HTTP,80,1834,1580624,30,0.0,Antivirus,28.1,No,139.87
+INC2499,2026-11-30 22:02:39,Zero-Day Exploit,High,China,Web Server,HTTPS,443,584,483575,258,3.0,Firewall,23.0,No,500.87
+INC2500,2026-11-30 22:07:40,ddos,High,China,Web Server,UDP,123,52138,4662072,1219,1.0,IDS,12.8,Yes,0.0
